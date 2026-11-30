@@ -6,10 +6,15 @@
 > Claude agent. Agents: read this whole file before running an experiment, follow **§10 Agent
 > protocol**, and log every result in **§11**.
 >
-> Status: **collecting arrivals, Passio's predictions 1-30 min ahead (`predictions.csv`, since 2026-10-12) and
-> weather/traffic context; E00, E01, E04, E15, E18, E19 done.** Owner goal since 2026-10-17: the **10 minute shrink** (3 min at >= 30 min ahead, 2 min at >= 20 min, 1 min below; it replaced the 10% rule of 2026-10-12, E19). Created 2026-10-08,
-> revised the same day after an objective review (§13). Ship target: **Fri Nov 20, 2026**, before
-> Thanksgiving Break (§8). Improving the data and the model continues after shipping.
+> Status (2026-11-30): **collecting arrivals (from 2026-10-08), Passio's predictions 1-30 min ahead (`predictions.csv`,
+> from 2026-10-12: 49 service days through Nov 29) and weather/traffic context; experiments to E35 in §11.** Owner goal
+> since 2026-10-17: the **10 minute shrink** (3 min at >= 30 min ahead, 2 min at >= 20 min, 1 min below; it replaced the
+> 10% rule of 2026-10-12, E19). **No model has passed the ship gate (§6.6)**: the best, `deep_safe`, beats Passio up to
+> 30 min on 28 unseen November days but is more than 10% worse on four routes (E35). The ship target Fri Nov 20 passed
+> with nothing shipped; the app keeps Passio's live time (since Nov 20 the website shows Passio's filler times as
+> estimates, DC-031). Standings: `docs/GOAL-AND-METHOD.md` 3.0; proposed next timeline (owner to approve): GOAL-AND-METHOD
+> 5.5 (shadow tests Nov 30 to Dec 11 and Jan 4 to 22, gate decision Jan 25 to 29). Created 2026-10-08, revised the same
+> day after an objective review (§13).
 
 Related files (read, don't duplicate): `docs/DATA.md` (CSV schemas, detector, context data), `docs/ALGORITHMS.md`
 (math of the existing models), `docs/BACKTEST.md` (latest backtest report), browsable data + viewer:
@@ -24,8 +29,9 @@ this file) and `docs/DATA-GUIDE.md` (every file and column with the numbers so f
 ## 0. Summary
 
 - **Collection:** ~180 arrivals per service hour in the daytime and ~300 in the 4-7 PM peak, when the night
-  routes join; a full day should be **~4,000-4,500 rows** (re-measure after the first complete day). A clean
-  4-week dataset exists around **Nov 5**: the earliest honest "ship" evaluation.
+  routes join; a class weekday logs a median of **4,019 arrivals** (3,656 to 4,538), a weekend day about 900
+  (Oct 10 to Nov 29, 150,137 rows on 51 days). Four clean weeks existed by Nov 8; 49 days of Passio's predictions by
+  Nov 29 (`docs/GOAL-AND-METHOD.md` 3.0, 5.6).
 - **Context:** weather (Chicago Midway observations + campus-point model data, 2018 to today) and typical traffic
   (City of Chicago Traffic Tracker, 2018 to Apr 2026) are collected and joined to every arrival (§3.4).
   Rain and snow slow Hyde Park traffic by only ~2-4.5 % (E15), so weather is a **secondary** factor; same-day
@@ -35,8 +41,8 @@ this file) and `docs/DATA-GUIDE.md` (every file and column with the numbers so f
   winner into the live site** (§9).
 - **The live site ignores the learned model today.** Pages builds from `main`; `learned.json` only lives on the
   `data` branch. Shipping a model is a deliberate, gated step (§9).
-- **The app does not wait on the model.** It works with Passio and the schedule. If no model passes the ship gate
-  (§6.6) by Nov 12, ship without it and keep improving.
+- **The app does not wait on the model.** It works with Passio and the schedule. No model passed the ship gate
+  (§6.6) by Nov 12, so the app shipped without one and work goes on (E35; GOAL-AND-METHOD 5.5).
 
 ## 1. What we are predicting
 
@@ -211,9 +217,9 @@ Weather effects need **wet days**, not just rows: a weather slice is only report
 | Tier | Definition (all must hold) | Calendar time | Expected | Unlocks |
 |---|---|---|---|---|
 | **T0 Pilot** | >= 200 real rows | 1 day | **done 2026-10-08** | code runs on real data (E00) |
-| **T1 Minimum** | every running segment n >= 50; weekday segment x daypart n >= 20 for 80% of buckets; 2 weekends incl. night routes | 2 weeks | ~Oct 22 | M2, M3 daypart, M5, M11, M13; first weekly report |
-| **T2 Ship** | 4 full weeks (20 weekdays, 8 weekend days); weekday-hour buckets n >= 20 for 80% of (segment, hour); holdout >= 10 days; **>= 10 wet service days** | 4-5 weeks | **~Nov 5 to Nov 12** | ship gate (§6.6), M6, M10, M14 re-estimated, intervals |
-| **T3 Good** | 8-10 weeks incl. Thanksgiving Break (Nov 23-27), reading period and finals (Dec 5-11), first snow days; hour-of-week n >= 20 for most buckets | to mid-Dec | ~Dec 15 | M9 trial, calendar regimes, first snow estimates |
+| **T1 Minimum** | every running segment n >= 50; weekday segment x daypart n >= 20 for 80% of buckets; 2 weekends incl. night routes | 2 weeks | **days reached ~Oct 22** (two weeks of arrivals incl. the weekends of Oct 10-11 and 17-18; bucket counts not rechecked) | M2, M3 daypart, M5, M11, M13; first weekly report |
+| **T2 Ship** | 4 full weeks (20 weekdays, 8 weekend days); weekday-hour buckets n >= 20 for 80% of (segment, hour); holdout >= 10 days; **>= 10 wet service days** | 4-5 weeks | ~Nov 5 to Nov 12; **days reached Nov 8** (20 weekdays + 8 weekend days of Passio predictions from Oct 12; about 14 days with measurable rain at Midway by Nov 29; the bucket rule not rechecked); gate not passed (E35) | ship gate (§6.6), M6, M10, M14 re-estimated, intervals |
+| **T3 Good** | 8-10 weeks incl. Thanksgiving Break (Nov 23-27), reading period and finals (Dec 5-11), first snow days; hour-of-week n >= 20 for most buckets | to mid-Dec | ~Dec 15; **in progress**: Thanksgiving Break seen (Nov 21 to 29); reading period, finals and first snow still to come | M9 trial, calendar regimes, first snow estimates |
 | **T4 Ideal** | a full academic year: 3 quarters + breaks + summer; >= 2 occurrences of every calendar regime; >= 10 snow days incl. accumulating snow | 12 months | ~Oct 2027 | seasonal / weather models per regime |
 
 Ongoing beyond T4: **never stop collecting.** Train on a rolling window (e.g. the last 8 weeks weighted up, plus
@@ -330,7 +336,7 @@ A failed gate keeps the current source for that output; logged as "not yet". No 
 | E06 | M2 Passio bias + M5 previous-bus + M13 fleet index | T1 | adopt if significant at T1, re-check at T2 |
 | E07 | M11 headway / wait model | T1 | calibration of P(next bus in N min) |
 | E08 | M7 dwell model (incl. rain) | T1 | adopt if Q5 MAE improves |
-| E09 | **Ship evaluation**: M3/M4/M5/M10/M13/M14 on 4+ weeks, full §6 protocol, gate §6.6 | T2 | ship candidate RK-1 or "not yet" |
+| E09 | **Ship evaluation**: M3/M4/M5/M10/M13/M14 on 4+ weeks, full §6 protocol, gate §6.6 | T2 | ship candidate RK-1 or "not yet": **not yet** (done as the data repo bench: step 13 on 2026-11-11, `deep_safe` lost on 45 of 67 flagged slices; E35 on 2026-11-30, rule 3 fails on four routes) |
 | E10 | M6 kNN analog | T2 | adopt if it beats E09's winner |
 | E11 | M12 conformal vs log-normal intervals | T2 | pick the interval method |
 | E12 | M8 Kalman on real raw polls | E03 + 2 weeks | short-lead ETA gain? |
@@ -349,6 +355,8 @@ A failed gate keeps the current source for that output; logged as "not yet". No 
 | E32b | Refresh E32 every week or two until Dec 1 (tables file section 8; needs headless Edge, so not in the data repo's weekly refresh): do the 3 high flags hold, and do the Nov 6+ rates settle with more days | data to Dec 1 | display_flags.csv refreshed (flags to `resolved` or kept), then `tools/flag_lines.py` |
 | E32c | Score each KNOWN GAP fix on the replay before the owner decides: implement it on a branch, rerun replay.py + measure.py on Oct 10 to the newest day, report ghost times, false hides, risky legs and churn per line against today, and update the gap case with `make_fixtures.py --expect` | owner's pick of fixes | DONE 2026-11-11 for the owner's answers 1, 3, 5, 6, 7 (E32 row; tables file section 9; `compare.py`, `replay.py --web`); still open: 2 (GONE before a trip start), the off-line service runs (offroute_loop, offroute_fcm times), sliding times (parked_rolling, parked_now) |
 | E32d | Port `web/tests/data-display.js` to the Kit (replay `display_episodes.json` through `LiveState.applying`, compare with the web's stored answers) so iOS display rules are held to the same episodes | none (CI only) | `DisplayEpisodesTests` in StraightBussingKit; ios.yml green |
+| E35 | The bench on November, out of sample: test Nov 2 to 29 (28 days), refit weekly and frozen on Oct 12 to Nov 1; standings of Passio and the timetable by period from the daily summary | 4+ weeks after E26 | **done 2026-11-30** (section 11) |
+| E36 | **Shadow test 1** (proposal, GOAL-AND-METHOD 5.5): freeze ONE candidate (model, settings, training days Oct 12 to Nov 29, nothing chosen on later days), score it every day Nov 30 to Dec 11 (12 days) like E35, never shown to riders; reading period and finals as their own slices; every flagged slice | owner's OK on the proposal; decisions GOAL-AND-METHOD 1.4 items 3 and 4 | gate check (§6.6) on unseen days; then shadow test 2 on the winter timetable Jan 4 to 22 |
 
 ## 8. Timeline to ship before December
 
@@ -362,6 +370,14 @@ Dates are targets; the gates in §6.6 decide. Calendar dates from the 2026-27 Co
 | Nov 13 to Nov 20 | **Integrate + QA** | Deploy RK-1 via §9 if it passed; QA on a real iPhone; **ship by Fri Nov 20**. Thanksgiving Break (Mon-Fri Nov 23-27) has light, irregular service: a quiet week to watch the release, not to launch into. |
 | Nov 30 to Dec 12 | **Post-ship** | Weekly monitoring (§6.7). Reading period Dec 5-7 and finals Dec 8-11 are their own regimes; winter break starts Dec 12 (Winter Quarter begins Jan 4). |
 | Winter quarter on | **Sharpen** | T3 experiments (E13, E14, snow in E16); recalibrate at the quarter boundary; keep collecting toward T4. |
+
+**Outcome (checked 2026-11-30).** Collect + clean: done, and collection goes on. First models: not E05 to E08 one by one
+but the data repo's bench (E26, 2026-11-01: boosted trees and small networks on every situation at once). Select: no
+RK-1 by Nov 12 (bench step 13: `deep_safe` lost on 45 of 67 flagged slices). Integrate + QA: nothing deployed (on
+Nov 20 the website got the filler rule instead: Passio's filler times shown as estimates, DC-031). Rerun on November
+(E35): still no candidate through the gate. The next plan (shadow tests Nov 30 to Dec 11 and Jan 4 to 22, a gate
+decision Jan 25 to 29, shipping from Feb 1 at the earliest) is a **proposal** in `docs/GOAL-AND-METHOD.md` 5.5 for
+the owner to approve; E36 is its first step.
 
 ## 9. Deploying a winning model (not built yet)
 
@@ -470,7 +486,7 @@ reviewed change, owner's go-ahead):
 - Are some stops request-only at night (no row when skipped)? Affects Q4 and the night-route models.
 - Does the academic calendar (class changes at :50 to :10) show up in dwell and run times? E08, E14.
 - How different is campus weather from Midway's (lake effect)? Compare `wx_*` with `gr_*` once wet days accumulate.
-- Permission from UChicago Transportation is still unresolved (`.claude/rules/project.md`); collection stays low-volume, public-data-only.
+- Permission from UChicago Transportation / Passio: granted 2026-10-11 (`.claude/rules/project.md`; permission is not endorsement). Collection stays low-volume and public-data-only.
 
 ## 13. Review log (objective review, 2026-10-08)
 

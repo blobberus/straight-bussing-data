@@ -2,7 +2,9 @@
 
 This guide explains every data file and column for someone who has never seen them, and what the data collected
 so far says. No coding needed: the CSV files open in Excel, Google Sheets or Numbers. Numbers in this guide: data
-up to **Tuesday, October 13, 2026, 4:20 PM** (collection started Thursday, October 8, 5 AM).
+up to **Sunday, November 29, 2026**, the last full service day (collection started Thursday, October 8, 5 AM). The
+counts come from `python tools/data_breakdown.py` and the coverage per line from `tools/collection_flags.py`, so
+anyone can redo them on a later day.
 
 - **How the data is collected**, in a page: **`docs/HOW-DATA-IS-COLLECTED.md`**.
 - **The accuracy goal**, in a page: **`docs/ACCURACY-GOAL-PLAIN.md`**.
@@ -19,11 +21,12 @@ up to **Tuesday, October 13, 2026, 4:20 PM** (collection started Thursday, Octob
 
 | File | Where | One row is | Use it for | So far |
 |---|---|---|---|---|
-| `arrivals.csv` | `data` branch of this repo, `data/ground_truth/` | one bus arriving at one stop | the truth: when buses really came | 13,876 rows, Oct 8 to 13 |
-| `predictions.csv` | same folder | one arrival x one "how far ahead" (1 to 30 min) | **checking** predictions against the goal | 23,915 rows, Oct 12 12:20 PM to Oct 13 |
-| `eta-<day>.csv.gz` | Releases page, "Prediction data archive" | one minute x one bus x one stop it reaches in the next 45 min | **training** a better algorithm | Oct 10, 11, 12 (Passio from Oct 12) |
-| `data/eta/summary.csv` | `data` branch | one day x predictor x lead range x route | the daily scoreboard | Oct 10 to 12 |
-| `bus_changes.csv` | `data` branch, `data/ground_truth/` | one moment a line lost or gained a bus | finding the 2 to 1 bus transitions and the predictions around them | from Oct 30 (about 40 to 55 drops a weekday, 30 to 45 of them lasting) |
+| `arrivals.csv` | `data` branch of this repo, `data/ground_truth/` | one bus arriving at one stop | the truth: when buses really came | 156,951 rows, Oct 8 to Nov 29 (34 MB; moves to `archive/` when it reaches 40 MB, not yet) |
+| `predictions.csv` | same folder, plus `archive/predictions-*.csv` (the file moves there each time it reaches 40 MB: Oct 29, Nov 20) | one arrival x one "how far ahead" (1 to 30 min) | **checking** predictions against the goal | 666,571 rows in the three files, Oct 12 12:20 PM to Nov 29 |
+| `eta-<day>.csv.gz` | Releases page, "Prediction data archive" | one minute x one bus x one stop it reaches in the next 45 min | **training** a better algorithm | 51 days, Oct 10 to Nov 29 (Passio from Oct 12) |
+| `data/eta/summary.csv` | `data` branch | one day x predictor x lead range x route | the daily scoreboard | 51 days, Oct 10 to Nov 29 (Passio on 49, from Oct 12) |
+| `bus_changes.csv` | `data` branch, `data/ground_truth/` | one moment a line lost or gained a bus | finding the 2 to 1 bus transitions and the predictions around them | 1,882 rows, Oct 30 to Nov 29 (a normal weekday: about 48 drops, 39 of them lasting) |
+| `gtfs_versions.csv` (+ `gtfs/`) | `data` branch, `data/ground_truth/` | one version of the public timetable the collector ran with, and the timetable itself | knowing which timetable a day was collected and scored against | from Nov 1: one version so far (15 lines, 93 stops, 487 trips); for earlier days use the Releases page's `gtfs-<day>.zip` |
 | `transitions.csv` (+ spots, summary, windows) | main repo, `data/labeled/transitions/` | one bus leaving or joining a line, labeled (break, shift end, another line, off the map; from the garage, a break, another line) with where it happened and where it went | which buses go on break, where and when; testing predictions in transition time | Oct 10 to Nov 10: 2,250 events (about 40 leaves and 39 joins a weekday that are not layovers) |
 | `odd_episodes.csv` (+ `odd_summary.csv`, `../flags/transition_flags.csv`) | main repo, `data/labeled/transitions/` | one odd episode around a transition (a bus vanishing from the feed mid-route, jumping, under another line's label, lingering or off its line not in service, reporting after hours; Passio keeping times for a bus that left or none for one that joined; the timetable's buses or hours not matching the feed), with the line, bus, spot, minutes, the transition window and what Passio showed | which lines and buses misbehave at transition times (and which episodes to keep out of training labels); the summary has the rate per line and bus inside vs outside the windows, before vs after Nov 6 | Oct 10 to Nov 10: 5,815 episodes, 22 codes, 40 line flags (RouteKnower E30) |
 | `large_misses.csv.gz` (+ `line_summary.csv`, `stop_hotspots.csv`, `weekly_trend.csv`, `slices.csv`, `../flags/prediction_flags.csv`) | main repo, `data/labeled/prediction_misses/` | one Passio time that was off by more than twice the goal's allowed error (2 min at 5 to 15 min ahead, 4 at 20, 5 at 30), with the direction (the bus came earlier than shown: a rider can miss it; or later), the minutes to the nearest bus count change, no timetable time and how far behind the bus was; the tables give the rates per line, lead, stop, hour and week and the stops with no time 5 min ahead | which lines and stops Passio gets far wrong, and which way (every model scores these as their own slices); since Oct 27 about 6 PM the bus beats the shown time on Central, 53rd Street Express, East and the Downtown Campus Connector | Oct 12 to Nov 10: 154,106 large misses of 236,889 times at the goal leads, 37 line flags (RouteKnower E31) |
@@ -31,7 +34,7 @@ up to **Tuesday, October 13, 2026, 4:20 PM** (collection started Thursday, Octob
 | `flagged_lines.csv` (+ `docs/FLAGGED-LINES.md`) | main repo, `data/labeled/flags/` | one flagged line x one problem (odd behavior at transition times, large prediction misses, what the display showed, gaps or mistakes in the collected data itself), with where and when (stops, hours, buses), the line's number against all lines, the evidence and what an agent must do | **before** training or scoring a model (each flag is its own slice) or changing how the app shows buses; the README says what every agent must do | from 2026-11-11 (RouteKnower E30, E31, E32; since 2026-11-13 `tools/collection_flags.py`; merged by `tools/flag_lines.py`) |
 | `service_seen.json` | main repo, `web/data/` (the app can read it) | one line x one day type: the listed hours, when its buses are really seen starting and ending (line and Bus 1, Bus 2, ... in the order they first report: median, 10th to 90th percentile, days), their breaks; plus every usual move of a bus from one line to another (when, where, which label it carries on the way) | when service really starts and ends against the timetable; which bus leaves which line for which other line, and when | Oct 10 to Nov 10: 14 lines, 32 transition patterns; the reasoning is inside the file (`tools/build_service_seen.py`) |
 | `hidden_buses.csv` | main repo, `data/labeled/hidden_buses/` | one stretch in which the app's display rules hid a bus or its times (off its route, idle, gone, or reshown after a hide) while Passio still published times for it: the line, bus, minutes, stops with times, whether those times came true and whether the bus came to serve within 15 min | checking every hide (did it hide a bus about to serve?), and knowing which Passio times riders did not see | Oct 10 to Nov 10: 1,698 episodes (RouteKnower E33); the `#` lines at the top explain the file; refreshed weekly in the data repo |
-| `alerts.csv` | `data` branch, `data/ground_truth/` | one version of one announcement by the operator (detour, reduced service, phone help) | explaining odd days and big misses | from Oct 14 (3 announcements in the feed that evening) |
+| `alerts.csv` | `data` branch, `data/ground_truth/` | one version of one announcement by the operator (detour, reduced service, phone help) | explaining odd days and big misses | 51 versions of 16 announcements, Oct 14 to Nov 29 |
 | per-day / per-route copies, `latest.csv` | [github.com/blobberus/straight-bussing-data](https://github.com/blobberus/straight-bussing-data) | as `arrivals.csv` | browsing in GitHub | synced every 30 min |
 
 **Where it comes from:** the shuttles' public live tracking feed (Passio, the same data the official app uses).
@@ -41,21 +44,93 @@ only: nothing about riders.
 
 ## How much, and is every station and line collected?
 
-**Rows per service day** (a service day runs 4 AM to 4 AM):
+**Rows per week** (Monday to Sunday; a service day runs 4 AM to 4 AM, so a bus at 1 AM counts for the day before).
+In all, **156,951 rows on 53 service days**, Thursday October 8 to Sunday November 29:
 
-| Thu Oct 8 | Fri Oct 9 | Sat Oct 10 | Sun Oct 11 | Mon Oct 12 | Tue Oct 13 (to 4:20 PM) |
-|---:|---:|---:|---:|---:|---:|
-| 3,558 | 3,256 | 815 | 611 | 3,469 | 2,167 |
+| Week of | Days | Rows | A weekday (median) | Saturday | Sunday | Note |
+|---|---:|---:|---:|---:|---:|---|
+| Oct 5 | 4 | 8,654 | 3,407 | 1,040 | 800 | from Thu Oct 8; Oct 8 and 9 lack the later GPS rows (below) |
+| Oct 12 | 7 | 21,686 | 4,017 | 1,048 | 744 | |
+| Oct 19 | 7 | 21,657 | 3,973 | 1,084 | 871 | |
+| Oct 26 | 7 | 22,003 | 4,166 | 932 | 782 | |
+| Nov 2 | 7 | 21,695 | 4,010 | 768 | 1,033 | |
+| Nov 9 | 7 | 21,913 | 3,971 | 939 | 728 | |
+| Nov 16 | 7 | 23,061 | 4,286 | 951 | 756 | the busiest week |
+| Nov 23 | 7 | 16,282 | (break) | 727 | 746 | Thanksgiving Break: Mon to Wed 4,535, 4,306, 4,466; Thu 732, Fri 770 |
+
+**A normal day** (Thanksgiving Break's weekdays left out): a weekday has about **4,000 rows** (median 4,014 over 32
+weekdays), a Saturday about 950, a Sunday about 770:
+
+| | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Rows (median) | 3,978 | 4,091 | 4,128 | 3,822 | 4,009 | 945 | 769 |
+| Days | 6 | 6 | 6 | 7 | 7 | 8 | 8 |
 
 Weekends are small because only the evening routes (North, South, East, Central; South Loop Shuttle on
 Saturdays) run. On weekdays the busiest hours are 7 to 10 AM and 4 to 7 PM.
 
-**Lines:** 14 of the 15 lines in the official timetable have rows. The 15th, "Move In Charter", has no trips
-scheduled this term. Rows per line: Apostolic/Drexel 1,791 · 53rd Street Express 1,662 · Downtown Campus Connector
-1,530 · Midway Metra 1,487 · Red Line/Arts Block 1,378 · Friend Center/Metra 1,340 · East 1,102 · Central 965 ·
-Apostolic 937 · Drexel 653 · North 502 · South 426 · Regents Express 75 · South Loop Shuttle 28.
+**Thanksgiving Break (Mon to Fri, November 23 to 27)** is set apart in every table that compares days. The buses
+ran a full weekday on Monday to Wednesday (all 13 weekday lines, the same rows as a normal weekday). On Thursday
+and Friday only the evening lines ran, as on a weekend: the operator's announcement "Thanksgiving Holiday Shuttle
+Schedule" said the medical center shuttles, Midway Metra, 53rd Street Express, Downtown Campus Connector and Red
+Line/Arts Block would not run and the evening lines would come every 30 minutes. The weekends around the break looked
+like normal weekends. Monday, November 30 was still running when these numbers were taken (2,877 rows by 5:41 PM)
+and is not counted.
 
-**Stations:** all **91** stations in the timetable have rows (23 buses, 419 trip numbers so far).
+**Lines:** 14 of the 15 lines in the official timetable have rows. The 15th, "Move In Charter", has no trips
+scheduled this term.
+
+| Line | Rows | Share | A normal weekday (median) | Stations with rows |
+|---|---:|---:|---:|---:|
+| Apostolic/Drexel | 22,422 | 14.3% | 620 | 12 |
+| Red Line/Arts Block | 19,618 | 12.5% | 568 | 11 |
+| Downtown Campus Connector | 18,213 | 11.6% | 518 | 14 |
+| Midway Metra | 15,358 | 9.8% | 441 | 15 |
+| 53rd Street Express | 14,708 | 9.4% | 428 | 16 |
+| Central | 12,019 | 7.7% | 200 | 14 |
+| Friend Center/Metra | 11,807 | 7.5% | 340 | 12 |
+| East | 10,736 | 6.8% | 184 | 13 |
+| South | 9,453 | 6.0% | 178 | 16 |
+| Apostolic | 8,887 | 5.7% | 248 | 10 |
+| Drexel | 6,356 | 4.0% | 190 | 7 |
+| North | 5,571 | 3.5% | 100 | 7 |
+| Regents Express | 1,388 | 0.9% | 44 | 7 |
+| South Loop Shuttle | 415 | 0.3% | 29 (Fridays only) | 5 |
+
+Central, East, North and South also run every evening of the weekend, so their weekday medians are only part of
+their rows.
+
+**Stations:** all **93** stations in the timetable have rows. The timetable had 91 until October 25, when it added
+Kimbark Garage and 61st & Kimbark (Apostolic and Apostolic/Drexel); both have rows from October 26.
+
+**Buses and trips:** **24 buses** so far (21 on a normal weekday, 6 on a weekend day; bus 4319 first appeared on
+October 28) and 440 trip numbers.
+
+**How the rows were detected** (the `source` column, explained below) and how that changed over time:
+
+| Week of | Rows | `transition` | `proximity` | `pass` | `gps` | `approach` | Rows (not `gps`) with a Passio time |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Oct 5 | 8,654 | 67.3% | 28.0% | 2.7% | 1.7% | 0.4% | 93% |
+| Oct 12 | 21,686 | 58.8% | 25.1% | 7.4% | 8.0% | 0.6% | 92% |
+| Oct 19 | 21,657 | 60.3% | 21.1% | 8.1% | 9.9% | 0.6% | 91% |
+| Oct 26 | 22,003 | 57.9% | 23.1% | 8.7% | 9.7% | 0.6% | 86% |
+| Nov 2 | 21,695 | 57.9% | 22.3% | 8.7% | 10.6% | 0.6% | 84% |
+| Nov 9 | 21,913 | 58.9% | 24.0% | 8.0% | 8.5% | 0.6% | 83% |
+| Nov 16 | 23,061 | 61.3% | 23.8% | 6.8% | 7.6% | 0.5% | 83% |
+| Nov 23 | 16,282 | 64.4% | 20.1% | 7.2% | 7.3% | 0.9% | 82% |
+| **All** | **156,951** | **60.2%** | **23.2%** | **7.6%** | **8.5%** | **0.6%** | **86%** |
+
+- **`pass`** rows (stops Passio never named) started on October 13 and **`gps`** rows (buses whose Passio entry was
+  frozen) on October 17; both were then rebuilt from the kept GPS for October 10 on (DC-002, DC-003). **`approach`**
+  rows started on November 18 and were rebuilt for October 10 on the same day (DC-030). October 8 and 9 have none
+  of the three (no GPS was kept then), which is why that first week looks different. On weekends `pass` rows are a
+  larger share (13%, against 7.5% on weekdays) because Passio skips the night lines' stops nobody requested.
+- **Fewer rows have a Passio time since October 28** (91 to 93% a week before, 82 to 86% after; 96 to 98% on weekend
+  days before, 71 to 75% after). This is Passio's side, not the collector: on Tuesday, October 27 at 5:38 PM Passio
+  changed its feed. Since then the times it sends for a bus's own trip start with the next lap's first stop, and the
+  stops just ahead of the bus are listed under the next trip or left out, so often no time was shown for the stop the
+  bus reached. Many of the times it does send are now just the time of the stop before plus 2 seconds, not forecasts
+  of their own. Details: DC-031 in `docs/DATA-COLLECTION-LOG.md` and `docs/PASSIO-FEED-ISSUES.md`.
 
 **But not every visit was logged.** Checked against the buses' raw GPS tracks on Monday, October 12 (a bus "drove
 past a stop" when its track came within 40 m of it, moving the route's direction):
