@@ -64,7 +64,8 @@ jobs:
           sleep 1140
           # A failed dispatch is tried again (1, 2, 4, 5, 5 min apart): on 2026-11-05 GitHub's API answered 500 for
           # minutes, the single try failed and the chain (and the watchdog) stopped for 2 hours (app repo DC-023).
-          # The waiting check runs before every try, so a run GitHub created despite an error is never doubled.
+          # A run GitHub created despite an error is not doubled by the next try: the concurrency group keeps at most one
+          # run waiting, and a newer one replaces it.
           # A dispatch that goes through is then watched for 6 min (19 + 6 = the 25 min this step slept before), while
           # the new run waits behind this one (same concurrency group): GitHub can accept the call and end the new run
           # without a job (startup_failure, or failure with no job). That stopped the chain 2 h 35 min on 2026-11-09 and
@@ -75,18 +76,16 @@ jobs:
               elif ($n | all(.status == "completed" and (.conclusion == "startup_failure" or .conclusion == "failure"))) then "failed"
               elif ($n | any(.status == "in_progress" or (.status == "completed" and .conclusion != "startup_failure" and .conclusion != "failure"))) then "started"
               else "wait" end'
-          # A run waiting for over 2 hours is one GitHub left behind without a job: the run dispatched Wed Nov 25, 2026
-          # 8:39 AM stayed queued for days, every later run saw "a sync is already waiting", and the chain ran only on the
-          # cron, 5 to 13 h apart (app repo DC-032). Such a run is not counted, and a warning names it (cancel it in the
-          # Actions tab). A real one waits at most the running job's 90 min.
+          # Every run dispatches its link, even when another sync is listed as waiting (until 2026-11-30 it then skipped
+          # it): the concurrency group keeps at most one run waiting, so a second link never makes a second chain, but a
+          # waiting run that GitHub never ran stopped the chain until the cron, 3 to 7 h five times Nov 20 to 25 and
+          # 5 days from Nov 25 8:39 AM (a dispatched run that stayed queued without a job; app repo DC-032). A run
+          # waiting over 2 h is named in a warning: cancel it in the Actions tab.
           waiting_q='[.[] | select(.status == "queued" or .status == "pending" or .status == "waiting" or .status == "requested")]'
+          stale=$(gh run list -R "${{ github.repository }}" -w sync.yml -L 20 --json databaseId,status,createdAt \
+            --jq "$waiting_q | map(select((.createdAt | fromdateiso8601) < (now - 7200)) | .databaseId | tostring) | join(\" \")" || echo "")
+          if [ -n "$stale" ]; then echo "::warning title=Sync chain::run(s) $stale waited over 2 h without a job (GitHub left them behind); cancel them in the Actions tab"; fi
           for try in 1 2 3 4 5 6; do
-            stale=$(gh run list -R "${{ github.repository }}" -w sync.yml -L 20 --json databaseId,status,createdAt \
-              --jq "$waiting_q | map(select((.createdAt | fromdateiso8601) < (now - 7200)) | .databaseId | tostring) | join(\" \")" || echo "")
-            if [ -n "$stale" ]; then echo "::warning title=Sync chain::run(s) $stale waited over 2 h without a job (GitHub left them behind): not counted; cancel them in the Actions tab"; fi
-            waiting=$(gh run list -R "${{ github.repository }}" -w sync.yml -L 20 --json status,createdAt \
-              --jq "$waiting_q | map(select((.createdAt | fromdateiso8601) >= (now - 7200))) | length" || echo 0)
-            if [ "${waiting:-0}" -gt 0 ]; then echo "a sync is already waiting: no new link"; exit 0; fi
             export SINCE=$(date -u +%s)
             if gh workflow run sync.yml -R "${{ github.repository }}" --ref main; then
               echo "next sync dispatched (try $try); watching that GitHub starts it"
