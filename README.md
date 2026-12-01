@@ -41,7 +41,7 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-01 06:21 UTC · 161,258 arrivals · 54 service days · newest arrival 2026-12-01 00:08:08 (Chicago time)_
+_Last sync: 2026-12-01 07:13 UTC · 161,258 arrivals · 54 service days · newest arrival 2026-12-01 00:08:08 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
