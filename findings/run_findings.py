@@ -6,7 +6,8 @@ collected and revise it. Give me an updating xlsx file to reference for other ag
 Each run:
  1. fetches every archived service day from the app repo's releases (`data-archive-YYYY-MM`: raw-polls, pred-updates,
     gtfs; only days whose raw polls are archived) into --dl (kept between runs by the workflow cache), plus the data
-    branch's arrivals.csv / alerts.csv / bus_changes.csv;
+    branch's arrivals.csv (joined with its rotated parts archive/arrivals-*.csv into one file) / alerts.csv /
+    bus_changes.csv;
  2. reruns the app repo's own scripts on all of it (read-only checkout, --live): RouteKnower E29
     `experiments/routeknower/E29-scripts/transitions.py` (every bus count transition, labeled) and E28
     `experiments/routeknower/E28-scripts/endofservice.py` (where buses linger at the end of a trip or shift);
@@ -115,6 +116,42 @@ def download(url, dest):
     raise SystemExit(f"could not download {url}")
 
 
+def join_csv(parts, dest, key="epoch"):
+    """CSV files -> one file dest with the newest part's header, oldest part first. A part with the same header is
+    copied line by line; one with another header that still has `key` is mapped by column name (missing columns
+    blank); one without it is skipped with a warning. -> data rows written."""
+    parts = [p for p in parts if p.exists()]
+    if not parts:
+        raise SystemExit(f"no {dest.name} to fetch")
+    with open(parts[-1], encoding="utf-8", newline="") as f:
+        head = f.readline()
+    cols = next(csv.reader([head]))
+    rows = 0
+    tmp = dest.with_suffix(dest.suffix + ".part")
+    with open(tmp, "w", encoding="utf-8", newline="") as out:
+        out.write(head.rstrip("\r\n") + "\n")
+        for p in parts:
+            with open(p, encoding="utf-8", newline="") as f:
+                h = f.readline()
+                if h.strip() == head.strip():
+                    for ln in f:
+                        if ln.strip():
+                            out.write(ln if ln.endswith("\n") else ln + "\n")
+                            rows += 1
+                    continue
+                have = next(csv.reader([h]), [])
+                if key not in have:
+                    log(f"::warning title=Findings::skipped {p.name}: no {key} column")
+                    continue
+                log(f"  {p.name}: other columns than {parts[-1].name}, mapped by name")
+                w = csv.DictWriter(out, fieldnames=cols, extrasaction="ignore", lineterminator="\n")
+                for r in csv.DictReader(f, fieldnames=have):
+                    w.writerow(r)
+                    rows += 1
+    tmp.replace(dest)
+    return rows
+
+
 def fetch(dl, src_data):
     """Archived days into dl (files already there are kept), the data branch's CSVs copied. -> sorted days."""
     dl.mkdir(parents=True, exist_ok=True)
@@ -128,8 +165,12 @@ def fetch(dl, src_data):
                 download(assets[n], dl / n)
                 got += 1
     gt = Path(src_data) / "data" / "ground_truth"
-    for f in ("arrivals.csv", "alerts.csv", "bus_changes.csv", "predictions.csv"):
+    for f in ("alerts.csv", "bus_changes.csv", "predictions.csv"):
         shutil.copy2(gt / f, dl / f)
+    # arrivals.csv in one piece: merge_arrivals.py --rotate-mb 40 moves it to archive/arrivals-<stamp>.csv and starts it
+    # empty (first time about Dec 8-10, 2026); every script below reads dl/arrivals.csv as the whole log
+    n = join_csv(sorted((gt / "archive").glob("arrivals-*.csv")) + [gt / "arrivals.csv"], dl / "arrivals.csv")
+    log(f"fetch: arrivals.csv {n:,} rows")
     for p in sorted((gt / "archive").glob("predictions-*.csv")):    # older predictions (E30, E31), oldest first
         shutil.copy2(p, dl / p.name)
     log(f"fetch: {len(days)} archived days, {got} new files")
