@@ -1,17 +1,17 @@
 {
- "run_utc": "2026-11-24T03:28Z",
+ "run_utc": "2026-12-01T07:55Z",
  "data_from": "2026-10-10",
- "data_to": "2026-11-22",
- "days": 44,
- "train_to": "2026-11-15",
+ "data_to": "2026-11-29",
+ "days": 51,
+ "train_to": "2026-11-22",
  "test_days": [
-  "2026-11-16",
-  "2026-11-17",
-  "2026-11-18",
-  "2026-11-19",
-  "2026-11-20",
-  "2026-11-21",
-  "2026-11-22"
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29"
  ],
  "ready_signals": [],
  "readiness_rule": {
@@ -24,18 +24,19 @@
  },
  "transitions": {
   "leave": {
-   "shift_end": 297,
-   "feed_drop": 303,
-   "route_switch": 268,
-   "layover_swap": 279,
-   "break": 361
+   "shift_end": 323,
+   "feed_drop": 330,
+   "route_switch": 301,
+   "layover_swap": 314,
+   "break": 403,
+   "unknown": 1
   },
   "add": {
-   "added_from_garage": 461,
-   "added_from_route": 241,
-   "layover_swap": 321,
-   "unknown": 150,
-   "added_from_break": 355
+   "added_from_garage": 503,
+   "added_from_route": 274,
+   "layover_swap": 356,
+   "unknown": 166,
+   "added_from_break": 393
   }
  },
  "end_of_service_source": "rebuilt this run",
@@ -50,7 +51,7 @@
    "display"
   ],
   "failed": {},
-  "active": 150
+  "active": 145
  },
  "service_seen": {
   "file": "findings/service_seen/service_seen.json",
@@ -63,19 +64,19 @@
  },
  "hidden_buses": {
   "file": "findings/hidden_buses/hidden_buses.csv",
-  "rules": "main@8e1fa77",
-  "days": 44,
+  "rules": "main@ecec1cc",
+  "days": 51,
   "from": "2026-10-10",
-  "to": "2026-11-22",
+  "to": "2026-11-29",
   "not_replayed": [],
   "all_days_replayed": true,
   "episodes": {
-   "off_route": 1545,
-   "idle": 154,
-   "gone": 251,
-   "held": 233,
-   "transitioning": 417,
-   "not_operating": 54
+   "off_route": 1678,
+   "idle": 177,
+   "gone": 266,
+   "held": 249,
+   "transitioning": 452,
+   "not_operating": 56
   }
  }
 }

@@ -38,7 +38,7 @@
  "layovers_vs_lasting": "Between trips Passio leaves a bus out of the feed for 10 to 27 min (a layover), so a short silence is not the end of service. The same 30-min rule as the collector's bus count changes (tools/bus_changes.py LASTING_S, data/ground_truth/bus_changes.csv `lasting`: a dropped bus back on its line within 30 min is a layover, lasting = 0) joins a bus's arrivals into one stint; a longer gap on the same line (up to 3 h) is a break inside the shift (listed under breaks), and a move to another line is a transition. A bus's seen end is therefore its last stop before at least 3 h without serving the line, never a layover. `bus_changes_check` says how this agrees with bus_changes.csv (live since 2026-10-30): layover drops that sit inside one stint, and lasting drops that come at a stint end in the hour before the bus's last report (the rest are mostly drops under a wrong label or of a bus that logged too few arrivals to make a stint).",
  "how_the_app_uses_it": "Planned (display-rules work, 2026-11-11): (1) end of service for the idle rule: past a line's usual last stop (the last bus's last_stop p90, today's listed hours equal to `listed`), a still bus of the line is very likely done for the day; (2) transition windows: a bus off its new line's route between a transition's leave and join (from the from line's end spot, under the label shown in label_on_the_way) is on its way to start service, not lost. The app must check `valid_until` and that today's listed hours equal `listed.spans`, and never show these learned times as a schedule. Whoever wires it documents the use in docs/ARCHITECTURE.md.",
  "refresh": "Monthly, after a timetable change, or when valid_until passes (and after a holiday or a break, which are left out). Commands: python experiments/routeknower/E28-scripts/fetch.py --out <dl> --from 2026-10-10 --to <newest complete day>; python tools/build_service_seen.py --dl <dl> --odd data/labeled/transitions/odd_episodes.csv; python tools/test_service_seen.py. About 15 s for 32 days plus the downloads. The data repo's weekly findings run (github.com/blobberus/straight-bussing-data, findings/service_seen/service_seen.json) rebuilds a candidate copy every Monday: adopt it here after a look. docs/DATA.md \"Seen service windows\".",
- "generated": "2026-11-24",
+ "generated": "2026-12-01",
  "from": "2026-10-10",
  "to": "2026-11-20",
  "days_used": 42,
@@ -49,6 +49,34 @@
   },
   {
    "day": "2026-11-22",
+   "why": "calendar: break"
+  },
+  {
+   "day": "2026-11-23",
+   "why": "calendar: break"
+  },
+  {
+   "day": "2026-11-24",
+   "why": "calendar: break"
+  },
+  {
+   "day": "2026-11-25",
+   "why": "calendar: break"
+  },
+  {
+   "day": "2026-11-26",
+   "why": "calendar: holiday"
+  },
+  {
+   "day": "2026-11-27",
+   "why": "calendar: break"
+  },
+  {
+   "day": "2026-11-28",
+   "why": "calendar: break"
+  },
+  {
+   "day": "2026-11-29",
    "why": "calendar: break"
   }
  ],

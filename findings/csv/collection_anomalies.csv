@@ -1,4 +1,24 @@
 entry,item,title,status,first line
+DC-032,,"Checkup 2026-11-30: healthy through Thanksgiving Break; the data repo's sync chain (the outside watchdog) stopped 5 days on a run GitHub left queued (fixed; the collect chain guarded too); a parked bus raised a false alarm, two backstops in lockstep left 98 s, break days went unchecked (all fixed); the timetable does not expire on Dec 1",,"Owner (2026-11-30): ""Run a data collection check and revise goal files accordingly along with data breakdown."" This"
+DC-032,1,"Collector: healthy, no gap that lost a row.",,
+DC-032,2,"DC-028's hold had its first real test, and bridged a 61-minute queue.",,Wed Nov 25 the 7:07 AM run
+DC-032,3,Database: the whole-database audit is clean.,,`python tools/db_audit.py --mirror <data repo clone>` (data branch
+DC-032,4,"Every line, Wed Nov 18 to Mon Nov 30",,(DC-027 item 3's form). Per line: arrivals on the six full weekdays (Nov 18
+DC-032,5,"Thanksgiving Break, the first holiday period in the data: the operator cut service as announced; nothing lost.",,
+DC-032,6,The timetable does not expire on Dec 1 (rider safety: checked first).,rider safety: checked first,"DC-029 read ""Passio's feed is valid Oct 31"
+DC-032,8,"The collect chain had the same weakness, not yet hit (fixed `2837f4f1`).",fixed `2837f4f1`,A collect run that never gets a job
+DC-032,9,"Sat Nov 28: two cron backstops in lockstep, 98 s without a logger, no row lost (fixed `e175cccd`).",fixed `e175cccd`,
+DC-032,10,"Wed Nov 25: a bus parked at a stop raised ""the detector may be broken"" (false alarm, fixed `2cf7deb4`).","false alarm, fixed `2cf7deb4`",
+DC-032,11,"Break and holiday days skipped every data check, not only the ones that cry wolf (fixed `42cbad07`).",fixed `42cbad07`,health.py
+DC-032,12,The rest.,,
+DC-032,13,For the owner.,,Cancel sync run `45636422735` in the data repo's Actions tab (item 7). Still open from before:
+DC-031,,"Passio fills about half its trip update times with the previous stop's time + 2 s since Oct 27, 5:38 PM (Passio's side; app fixed 2026-11-20); the same change left the stop just ahead out of many updates, so fewer arrivals have a Passio time (not a collector error)",not a collector error,"Owner (2026-11-20): ""The upcoming arrivals seem to be broken when looking at individual routes ... Shouldn't each"
+DC-031,1,What Passio sends.,,"In one trip update (one vehicle, trip id and timestamp; entries in stop_sequence order),"
+DC-031,2,"Which predictions.csv rows are filler, and how scoring sets them apart.",,The collector logs what Passio
+DC-031,3,Effect on Passio's measured accuracy,,(`goal`; one sample per arrival and lead; band B = the allowed error too
+DC-031,4,"Fewer arrivals with a Passio time: the same change, Passio's side.",,data-breakdown (2026-11-30) found
+DC-031,5,What the app does now (2026-11-20).,2026-11-20,Filler is never shown as a live time: data/live.js `parseTrips` marks it
+DC-031,6,Told to Passio.,,docs/PASSIO-FEED-ISSUES.md section 2 rewritten with these numbers (`ead8f97c`); the owner
 DC-030,,"South's Logan Center and Regents Express's Regents Park Apartments logged: the closest-approach rule (source `approach`, fixed); a week's replay adds 134 rows and changes no other row",,"Owner (2026-11-17): ""resolve all issues and things addressed to me on my behalf"". The lead decided DC-027 item 4 on"
 DC-030,1,"The rule (`Tracker._closest_row`, `tools/arrival_detector.py`; constants `APPROACH_*` in `tools/arrivals_lib.py`).","`Tracker._closest_row`, `tools/arrival_detector.py`; constants `APPROACH_*` in `tools/arrivals_lib.py`",
 DC-030,3,"What changed from DC-027's proposal, and why.",,
