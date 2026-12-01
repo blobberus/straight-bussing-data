@@ -62,6 +62,15 @@ last sighting). A missing row = **no prediction on display** at that lead (none 
 before it starts, or Passio had withdrawn it), which is itself a rider-facing count, not a data gap.
 **Scoring notes** (`experiments/routeknower/E19-*`): at a route's first stop Passio predicts the departure, so
 compare there with epoch + dwell_s; score Passio on rows from 2026-10-10 05:18 CDT on (collector fixes B1-B4).
+**Passio's filler times** (since 2026-10-27 5:38 PM CDT; DC-031): about half of Passio's trip update entries carry no
+prediction of their own but the previous listed stop's time + 2 s (sometimes 3). The collector logs what Passio
+shows, so these rows are in predictions.csv like any other: 54% of the 5-min rows and 64% of the 1-min rows from
+Oct 28 to Nov 29 (4 to 5% before). Nothing in the row marks them; tell them apart with `tools/passio_filler.py`,
+which reclassifies each row from the archived trip updates (release assets `pred-updates-<day>.jsonl.gz`) by the
+app's rule (web `core/eta.js` `markFiller`): `mark` writes a copy with one more column `passio_kind` (filler / head =
+the real time a filler run copies / normal / unknown), `goal` scores Passio as shown, without filler and filler only.
+Score both: "as shown" is what riders saw; "without filler" is Passio's own forecasts, but on fewer arrivals (a real
+time 5 min ahead for 31% of arrivals since Oct 28, 77% before). The app has skipped filler since 2026-11-20.
 
 Attribution (`Tracker._candidates`, same rules as `passio_pred_*` in arrivals.csv since 2026-10-12): this bus's own
 predictions (E01 B1; an update without a vehicle id only when no other bus has that trip id); at a loop stop only
@@ -176,7 +185,9 @@ timetable files (feed_info.txt and zip metadata left out): Passio regenerates th
 when nothing changed.
 
 `version` `first_seen` `last_seen` (epochs: the earliest logging start and the latest merge of the runs that used it)
-`first_seen_local` `last_seen_local` `feed_start` `feed_end` (Passio's feed_info dates) `routes` `stops` `trips`
+`first_seen_local` `last_seen_local` `feed_start` `feed_end` (Passio's feed_info dates of the first zip of that version:
+Passio rewrites them every day, yesterday to about 30 days ahead, so `feed_end` is not an expiry; the service calendars
+in calendar.txt run 2025-01-01 to 2027-12-31, DC-032) `routes` `stops` `trips`
 `file` (`gtfs/gtfs-<version>.zip`). `python tools/gtfs_versions.py pick --versions ... --store ... --day D` names the
 version used for most of service day D; `archive_day.py --gtfs-versions` archives each day with it (and builds that
 day's stop lists from it). **Days before 2026-11-01:** the timetable live on day D is the release's
@@ -493,15 +504,17 @@ Actions > Variables), or "Disable workflow" in the Actions tab (the keepalive st
   feed unreadable for 15 min or more, the feed in an unexpected shape, buses seen but no arrival logged, a blocked or
   failed push, many processing errors); the collected data after each merge (normally busy 10-minute slots with no
   arrival on any route, a finished day under 60% of its usual count, a route under 20% of its usual count, duplicates,
-  rows missing ids, under 50% of arrivals with Passio's prediction; paused during academic breaks and holidays,
-  data/calendar.json) and the archive (finished days missing files while their artifacts still exist); the archive
+  rows missing ids, under 50% of arrivals with Passio's prediction; the first three paused during academic breaks and
+  holidays, data/calendar.json, the row checks run every day since 2026-11-30, DC-032) and the archive (finished days missing files while their artifacts still exist); the archive
   job's own failure. From outside, the public data repo's sync chain runs `health.py watchdog` every ~30 min: buses
   in the feed but no collect run active and nothing merged for 45 min opens an issue in the data repo (a run that logs
   or pushes nothing is reported by the run itself). "Buses" in the run checks are buses in service: fresh reports
   within 600 m of a stop of their own route (status `bus_polls`), not buses Passio still lists on a trip on their way
-  to the garage (DC-022). Replayed over Oct 12 to 31 the data checks raise exactly one problem, the real
+  to the garage (DC-022); "buses seen but no arrival" counts only those that also moved 150 m since the run first saw
+  them (status `moving_polls`; a bus parked on a trip at a stop logs no row, DC-032). Replayed over Oct 12 to 31 the data checks raise exactly one problem, the real
   Oct 28 feed outage. Repo variable `HEALTH_ISSUES=off` keeps everything to annotations and job summaries.
-- **The logger's status file** (`--status-file`) also reports `bus_polls` (polls that saw a bus), `max_fail_s` and
+- **The logger's status file** (`--status-file`) also reports `bus_polls` (polls that saw a bus in service),
+  `moving_polls` (of those, polls with a bus that had moved 150 m since the run first saw it), `max_fail_s` and
   `fail_spans` (stretches of 2 min or more with no readable vehicle feed) and `schema_errors` / `schema_first` (feeds
   that parse but are not shaped like GTFS-realtime, which would otherwise read as "no buses").
 - **Off-GitHub copy.** Everything collected lives on one GitHub account; `python tools/backup.py` copies the data

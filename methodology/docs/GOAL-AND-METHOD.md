@@ -86,9 +86,18 @@ The owner asked to leave huge errors out because they come from different proble
    "Passio". That can mean (a) Passio as the feed sends it, filler included (the daily summary and E35 in 3.0;
    after October 27, 5 minutes ahead: band B 15%, too late 34%), (b) Passio with the filler times left out (23%,
    too late 22%, but a real forecast 5 minutes ahead exists for only 31% of arrivals, so it is scored on far fewer
-   of them; E34), or (c) what the app shows riders now (filler replaced by the app's estimate; not scored yet).
-   Proposed: (c), because a model only has to beat what riders see; until it is scored, report (a) and (b) side by
-   side. Owner to decide.
+   of them; E34), or (c) what the app shows riders now (filler replaced by the app's estimate). On the filler rows
+   alone E34 found the app's estimate better than the filler: 5 minutes ahead band B 7.5% -> 16.7%, too late 44% ->
+   38%; 10 minutes ahead 6.0% -> 14.5%, too late 32% -> 9%; from 15 minutes on the app mostly shows no minutes there.
+   Scored over every Passio prediction row from October 28 to November 29 (408,714 rows, E34; arrivals where
+   Passio showed nothing are not in it), (a) -> (c), band B / too late: 5 minutes ahead 15.0% / 34% -> 19.6% / 31%;
+   10 minutes 11.6% / 24% -> 13.7% / 14%; 15 minutes 12.7% / 15% -> 10.7% / 11% (Passio 13.5% on the same rows:
+   the app is 2 to 3 points worse there); 20 minutes 25.6% -> 28.1% (Passio 28.6% on the same rows); 30 minutes
+   20.1% -> 23.3% (Passio 23.2%), so from 15 minutes on the gain is only which rows get minutes. Two lines are too
+   late more often with the app than with the filler, because the timetable's ride times near the loop end are too
+   long: North (39% -> 76% at 5 minutes) and the Downtown Campus Connector (41% -> 81%); a per-line correction is
+   being fitted (E34). Proposed: (c), because a model only has to beat what riders see; report (a) and (b) next to
+   it. Owner to decide.
 4. **Do break days count as test days?** (New, November 30.) Thanksgiving Break (November 21 to 29) had
    weekday-sized service Monday to Wednesday and weekend-sized service Thursday to Sunday; Passio scored better there
    at 10 minutes and more ahead, and was too late more often under 10 minutes. Winter break (December 12 to January 3)
@@ -209,7 +218,8 @@ Block and Regents Express 20 to 30 minutes ahead. In each of those the model is 
 (South at 10 to 15 minutes: 7% vs 21%), but less often inside the window. Every learned model is worse than Passio 30
 to 45 minutes ahead. A model fitted once on October 12 to November 1 and never refitted stays within about 2 points
 of the weekly refit, so what was learned in October still helps in November, filler and all. So **no candidate
-passes yet**; `deep_safe` is the one to fix (the routes above, 30 to 45 minutes, the flagged slices).
+passes yet**: `deep_safe` also loses on 68 of the 106 flagged slices with enough samples (5.4). It is the one to
+fix (the routes above, 30 to 45 minutes, the flagged slices).
 
 **Earlier looks.** October 12 to 16 (5 days): Passio 22 / 13 / 14 / 26 / 12% within the allowed error; the first
 learned corrections (Colab trees) gained 0.3 to 1.4 points in some bins and lost 1.2 in another (RouteKnower E23c).
@@ -319,6 +329,14 @@ All of these must hold on at least 10 test days:
 
 A version that fails keeps Passio's time in the app. No exceptions near a deadline.
 
+**Status on November 30, 2026: nothing has passed, and no version has reached riders.** The best candidate,
+`deep_safe`, holds rules 1 and 2 on November's 28 unseen days but fails rule 3 on four routes (section 3.0, E35), and
+it loses on 68 of the 106 flagged slices with enough samples (18 of them high: 35 too late more often than Passio, 53
+more than 10% below Passio in band B; `experiments/routeknower/E35-flagged-nov-tables.md`). So the app keeps Passio's
+live time. Since November 20 the website no longer shows Passio's filler times as live: where Passio only sends a
+filler time, the app shows its own estimate, marked "est." (DC-031). `learned.json` has never been deployed, and the
+gated deploy path (RouteKnower section 9) is not built.
+
 ### 5.5 Timeline
 
 **What happened to the October plan** (written October 13; checked November 30):
@@ -364,7 +382,8 @@ and the gate (5.4) as they are.
   traffic.
 - **Every flagged line is a slice.** `data/labeled/flags/flagged_lines.csv` lists the lines, stops, hours and buses
   with odd transitions, large misses or display problems (137 flags on November 30). A candidate that loses on a
-  flagged slice is not shipped (5.3). On November 11 the best candidate lost on 45 of 67 slices with enough samples.
+  flagged slice is not shipped (5.3). On November 2 to 29 the best candidate lost on 68 of the 106 slices with enough
+  samples (E35; 45 of 67 on November 11).
 - **Some arrivals are still missing.** The GPS sweep (October 17) and the closest-approach rule (November 17, DC-030)
   bring the logged share to about 91 to 95% of the stops buses drive past. Still missing: buses Passio files under
   another route (about 0.5 to 7 bus-hours a weekday; not refiled, owner's decision of November 17).
