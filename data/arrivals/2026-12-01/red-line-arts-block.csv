@@ -1,0 +1,8 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796127630,2026-12-01T12:20:30Z,2026-12-01 06:20:30,1,6,380,5699,Red Line/Arts Block,672389,12648,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
+1796127704,2026-12-01T12:21:44Z,2026-12-01 06:21:44,1,6,381,5699,Red Line/Arts Block,672389,12648,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,0,,,,,,,,,transition
+1796128281,2026-12-01T12:31:21Z,2026-12-01 06:31:21,1,6,391,5699,Red Line/Arts Block,690483,4331,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,0,,,transition
+1796128566,2026-12-01T12:36:06Z,2026-12-01 06:36:06,1,6,396,5699,Red Line/Arts Block,672389,12648,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,67598,615.3,1796127704,862,0.71,0,,,transition
+1796128594,2026-12-01T12:36:34Z,2026-12-01 06:36:34,1,6,396,5699,Red Line/Arts Block,672389,12648,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,67599,199.2,1796128566,28,7.11,0,,,transition
+1796128644,2026-12-01T12:37:24Z,2026-12-01 06:37:24,1,6,397,5699,Red Line/Arts Block,672389,12648,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,8650,315.0,1796128594,50,6.3,0,1796128613,145,transition
+1796128646,2026-12-01T12:37:26Z,2026-12-01 06:37:26,1,6,397,5699,Red Line/Arts Block,690483,4331,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,69624,629.6,1796128281,365,1.72,0,,,transition
