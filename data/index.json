@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-02 06:25",
+ "synced": "2026-12-02 06:51",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 165612,
- "newest": "2026-12-01 23:56:12",
+ "rows": 165615,
+ "newest": "2026-12-02 00:01:39",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3116,7 +3116,7 @@
   },
   {
    "day": "2026-12-01",
-   "rows": 4354,
+   "rows": 4357,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-01/53rd-street-express.csv",
@@ -3135,7 +3135,7 @@
     },
     "Central": {
      "file": "data/arrivals/2026-12-01/central.csv",
-     "rows": 272,
+     "rows": 274,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
@@ -3165,7 +3165,7 @@
     },
     "North": {
      "file": "data/arrivals/2026-12-01/north.csv",
-     "rows": 102,
+     "rows": 103,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
