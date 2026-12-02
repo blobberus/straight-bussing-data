@@ -1,0 +1,2 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796227165,2026-12-02T15:59:25Z,2026-12-02 09:59:25,2,9,599,6126,Apostolic/Drexel,501457,4324,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,,,,,,0,,,pass
