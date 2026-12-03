@@ -1,0 +1,5 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796295656,2026-12-03T11:00:56Z,2026-12-03 05:00:56,3,5,300,5701,Drexel,501392,4327,8611,Drexel Garage,850 East 61st Street,41.78443,-87.60444,0,,,,,,41,1796296018,218,proximity
+1796295921,2026-12-03T11:05:21Z,2026-12-03 05:05:21,3,5,305,5701,Drexel,501392,4327,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,1,8611,1165.2,1796295656,265,5.2,19,1796295896,156,proximity
+1796295995,2026-12-03T11:06:35Z,2026-12-03 05:06:35,3,5,306,5701,Drexel,501392,4327,8613,Wyler Pavilion,South Maryland Avenue,41.7888,-87.60487,2,8612,207.8,1796295921,74,3.78,,1796295888,168,proximity
+1796296015,2026-12-03T11:06:55Z,2026-12-03 05:06:55,3,5,306,5701,Drexel,501392,4327,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,3,8613,95.8,1796295995,20,4.79,35,1796295931,188,proximity
