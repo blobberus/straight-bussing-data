@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-03 19:49 UTC · 172,054 arrivals · 57 service days · newest arrival 2026-12-03 13:42:24 (Chicago time)_
+_Last sync: 2026-12-03 20:41 UTC · 172,144 arrivals · 57 service days · newest arrival 2026-12-03 14:22:48 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-03 | 1,936 | 8 | [data/arrivals/2026-12-03/](data/arrivals/2026-12-03) |
+| 2026-12-03 | 2,026 | 8 | [data/arrivals/2026-12-03/](data/arrivals/2026-12-03) |
 | 2026-12-02 | 4,503 | 13 | [data/arrivals/2026-12-02/](data/arrivals/2026-12-02) |
 | 2026-12-01 | 4,357 | 13 | [data/arrivals/2026-12-01/](data/arrivals/2026-12-01) |
 | 2026-11-30 | 4,307 | 13 | [data/arrivals/2026-11-30/](data/arrivals/2026-11-30) |
@@ -64,12 +64,12 @@ Routes on 2026-12-03:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| 53rd Street Express | 309 | [53rd-street-express.csv](data/arrivals/2026-12-03/53rd-street-express.csv) |
-| Downtown Campus Connector | 302 | [downtown-campus-connector.csv](data/arrivals/2026-12-03/downtown-campus-connector.csv) |
-| Red Line/Arts Block | 301 | [red-line-arts-block.csv](data/arrivals/2026-12-03/red-line-arts-block.csv) |
+| 53rd Street Express | 324 | [53rd-street-express.csv](data/arrivals/2026-12-03/53rd-street-express.csv) |
+| Downtown Campus Connector | 321 | [downtown-campus-connector.csv](data/arrivals/2026-12-03/downtown-campus-connector.csv) |
+| Red Line/Arts Block | 313 | [red-line-arts-block.csv](data/arrivals/2026-12-03/red-line-arts-block.csv) |
 | Apostolic | 272 | [apostolic.csv](data/arrivals/2026-12-03/apostolic.csv) |
 | Midway Metra | 239 | [midway-metra.csv](data/arrivals/2026-12-03/midway-metra.csv) |
-| Friend Center/Metra | 208 | [friend-center-metra.csv](data/arrivals/2026-12-03/friend-center-metra.csv) |
+| Friend Center/Metra | 222 | [friend-center-metra.csv](data/arrivals/2026-12-03/friend-center-metra.csv) |
 | Drexel | 169 | [drexel.csv](data/arrivals/2026-12-03/drexel.csv) |
-| Apostolic/Drexel | 136 | [apostolic-drexel.csv](data/arrivals/2026-12-03/apostolic-drexel.csv) |
+| Apostolic/Drexel | 166 | [apostolic-drexel.csv](data/arrivals/2026-12-03/apostolic-drexel.csv) |
 <!-- SYNC:END -->
