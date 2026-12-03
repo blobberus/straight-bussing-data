@@ -1,3 +1,8 @@
 epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
 1796295022,2026-12-03T10:50:22Z,2026-12-03 04:50:22,3,4,290,5703,Midway Metra,503273,4317,8632,60th St. & Woodlawn Ave (SE Corner),East 60th Street,41.78594,-87.59653,10,,,,,,0,,,pass
 1796296229,2026-12-03T11:10:29Z,2026-12-03 05:10:29,3,5,310,5703,Midway Metra,503273,4317,8631,60th St. & Ellis (SE Corner),East 60th Street,41.78583,-87.60109,8,,,,,,0,,,pass
+1796298345,2026-12-03T11:45:45Z,2026-12-03 05:45:45,3,5,345,5703,Midway Metra,501528,4315,8658,59th St & Metra,East 59th Street,41.78792,-87.5888,1,,,,,,0,,,transition
+1796298418,2026-12-03T11:46:58Z,2026-12-03 05:46:58,3,5,346,5703,Midway Metra,501528,4315,8607,59th St & Kimbark / Lab School,East 59th Street,41.78786,-87.59451,2,8658,474.0,1796298345,73,6.49,0,,,transition
+1796298517,2026-12-03T11:48:37Z,2026-12-03 05:48:37,3,5,348,5703,Midway Metra,501528,4315,8654,59th & Ellis,East 59th Street,41.78778,-87.60105,3,8607,543.0,1796298418,99,5.48,0,1796298495,174,transition
+1796298536,2026-12-03T11:48:56Z,2026-12-03 05:48:56,3,5,348,5703,Midway Metra,501528,4315,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,4,8654,205.9,1796298517,19,10.84,0,1796298541,129,transition
+1796298598,2026-12-03T11:49:58Z,2026-12-03 05:49:58,3,5,349,5703,Midway Metra,501528,4315,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,5,8612,303.6,1796298536,62,4.9,54,1796298583,191,proximity
