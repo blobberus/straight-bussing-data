@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-04 00:07",
+ "synced": "2026-12-04 00:33",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 172995,
- "newest": "2026-12-03 17:45:31",
+ "rows": 173208,
+ "newest": "2026-12-03 18:25:55",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3258,11 +3258,11 @@
   },
   {
    "day": "2026-12-03",
-   "rows": 2877,
+   "rows": 3090,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-03/53rd-street-express.csv",
-     "rows": 426,
+     "rows": 440,
      "route_id": "4346"
     },
     "Apostolic": {
@@ -3272,12 +3272,12 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-03/apostolic-drexel.csv",
-     "rows": 318,
+     "rows": 358,
      "route_id": "6126"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-03/downtown-campus-connector.csv",
-     "rows": 454,
+     "rows": 482,
      "route_id": "5704"
     },
     "Drexel": {
@@ -3287,37 +3287,37 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-03/east.csv",
-     "rows": 38,
+     "rows": 51,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-03/friend-center-metra.csv",
-     "rows": 305,
+     "rows": 308,
      "route_id": "5700"
     },
     "Midway Metra": {
      "file": "data/arrivals/2026-12-03/midway-metra.csv",
-     "rows": 397,
+     "rows": 444,
      "route_id": "5703"
     },
     "North": {
      "file": "data/arrivals/2026-12-03/north.csv",
-     "rows": 21,
+     "rows": 28,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
      "file": "data/arrivals/2026-12-03/red-line-arts-block.csv",
-     "rows": 432,
+     "rows": 471,
      "route_id": "5699"
     },
     "Regents Express": {
      "file": "data/arrivals/2026-12-03/regents-express.csv",
-     "rows": 6,
+     "rows": 17,
      "route_id": "5715"
     },
     "South": {
      "file": "data/arrivals/2026-12-03/south.csv",
-     "rows": 39,
+     "rows": 50,
      "route_id": "1076"
     }
    }
