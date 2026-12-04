@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-04 11:47 UTC · 174,414 arrivals · 58 service days · newest arrival 2026-12-04 05:25:36 (Chicago time)_
+_Last sync: 2026-12-04 12:13 UTC · 174,488 arrivals · 58 service days · newest arrival 2026-12-04 06:06:14 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-04 | 36 | 3 | [data/arrivals/2026-12-04/](data/arrivals/2026-12-04) |
+| 2026-12-04 | 110 | 4 | [data/arrivals/2026-12-04/](data/arrivals/2026-12-04) |
 | 2026-12-03 | 4,260 | 13 | [data/arrivals/2026-12-03/](data/arrivals/2026-12-03) |
 | 2026-12-02 | 4,503 | 13 | [data/arrivals/2026-12-02/](data/arrivals/2026-12-02) |
 | 2026-12-01 | 4,357 | 13 | [data/arrivals/2026-12-01/](data/arrivals/2026-12-01) |
@@ -64,7 +64,8 @@ Routes on 2026-12-04:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| Apostolic | 20 | [apostolic.csv](data/arrivals/2026-12-04/apostolic.csv) |
-| Friend Center/Metra | 11 | [friend-center-metra.csv](data/arrivals/2026-12-04/friend-center-metra.csv) |
-| Drexel | 5 | [drexel.csv](data/arrivals/2026-12-04/drexel.csv) |
+| Apostolic | 58 | [apostolic.csv](data/arrivals/2026-12-04/apostolic.csv) |
+| Friend Center/Metra | 30 | [friend-center-metra.csv](data/arrivals/2026-12-04/friend-center-metra.csv) |
+| Drexel | 20 | [drexel.csv](data/arrivals/2026-12-04/drexel.csv) |
+| Midway Metra | 2 | [midway-metra.csv](data/arrivals/2026-12-04/midway-metra.csv) |
 <!-- SYNC:END -->
