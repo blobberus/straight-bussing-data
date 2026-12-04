@@ -1,0 +1,4 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796348180,2026-12-04T01:36:20Z,2026-12-03 19:36:20,3,19,1176,1078,Central,540718,4313,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,,,,gps
+1796348292,2026-12-04T01:38:12Z,2026-12-03 19:38:12,3,19,1178,1078,Central,540718,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,14,,,,,,0,,,transition
+1796348829,2026-12-04T01:47:09Z,2026-12-03 19:47:09,3,19,1187,1078,Central,540720,4313,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,1,8579,1034.6,1796348292,537,1.93,,1796349644,170,transition
