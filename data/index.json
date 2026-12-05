@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-05 01:32",
+ "synced": "2026-12-05 01:58",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 177821,
- "newest": "2026-12-04 19:09:49",
+ "rows": 178004,
+ "newest": "2026-12-04 19:50:25",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3329,7 +3329,7 @@
   },
   {
    "day": "2026-12-04",
-   "rows": 3443,
+   "rows": 3626,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-04/53rd-street-express.csv",
@@ -3343,17 +3343,17 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-04/apostolic-drexel.csv",
-     "rows": 463,
+     "rows": 489,
      "route_id": "6126"
     },
     "Central": {
      "file": "data/arrivals/2026-12-04/central.csv",
-     "rows": 82,
+     "rows": 108,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-04/downtown-campus-connector.csv",
-     "rows": 505,
+     "rows": 523,
      "route_id": "5704"
     },
     "Drexel": {
@@ -3363,12 +3363,12 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-04/east.csv",
-     "rows": 57,
+     "rows": 76,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-04/friend-center-metra.csv",
-     "rows": 316,
+     "rows": 335,
      "route_id": "5700"
     },
     "Midway Metra": {
@@ -3378,27 +3378,27 @@
     },
     "North": {
      "file": "data/arrivals/2026-12-04/north.csv",
-     "rows": 47,
+     "rows": 54,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
      "file": "data/arrivals/2026-12-04/red-line-arts-block.csv",
-     "rows": 514,
+     "rows": 554,
      "route_id": "5699"
     },
     "Regents Express": {
      "file": "data/arrivals/2026-12-04/regents-express.csv",
-     "rows": 25,
+     "rows": 33,
      "route_id": "5715"
     },
     "South": {
      "file": "data/arrivals/2026-12-04/south.csv",
-     "rows": 79,
+     "rows": 97,
      "route_id": "1076"
     },
     "South Loop Shuttle": {
      "file": "data/arrivals/2026-12-04/south-loop-shuttle.csv",
-     "rows": 5,
+     "rows": 7,
      "route_id": "5716"
     }
    }

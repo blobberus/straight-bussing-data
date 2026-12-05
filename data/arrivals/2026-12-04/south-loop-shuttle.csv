@@ -4,3 +4,5 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796430524,2026-12-05T00:28:44Z,2026-12-04 18:28:44,4,18,1108,5716,South Loop Shuttle,501793,4317,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,,,,,,0,,,transition
 1796431960,2026-12-05T00:52:40Z,2026-12-04 18:52:40,4,18,1132,5716,South Loop Shuttle,501793,4317,8621,Roosevelt CTA Station,3 East Roosevelt Road,41.86732,-87.62707,2,8619,11658.2,1796430524,1436,8.12,45,1796431884,190,proximity
 1796432961,2026-12-05T01:09:21Z,2026-12-04 19:09:21,4,19,1149,5716,South Loop Shuttle,501793,4317,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,8621,11283.7,1796431960,1001,11.8,0,1796432895,879,pass
+1796433385,2026-12-05T01:16:25Z,2026-12-04 19:16:25,4,19,1156,5716,South Loop Shuttle,501794,4317,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,,,,gps
+1796433461,2026-12-05T01:17:41Z,2026-12-04 19:17:41,4,19,1157,5716,South Loop Shuttle,501793,4320,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,0,,,transition
