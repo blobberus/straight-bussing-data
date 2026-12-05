@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-05 06:41",
+ "synced": "2026-12-05 07:06",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 178746,
- "newest": "2026-12-05 00:03:13",
+ "rows": 178751,
+ "newest": "2026-12-05 00:47:57",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3329,7 +3329,7 @@
   },
   {
    "day": "2026-12-04",
-   "rows": 4368,
+   "rows": 4373,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-04/53rd-street-express.csv",
@@ -3348,7 +3348,7 @@
     },
     "Central": {
      "file": "data/arrivals/2026-12-04/central.csv",
-     "rows": 219,
+     "rows": 220,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
@@ -3368,7 +3368,7 @@
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-04/friend-center-metra.csv",
-     "rows": 399,
+     "rows": 400,
      "route_id": "5700"
     },
     "Midway Metra": {
@@ -3398,7 +3398,7 @@
     },
     "South Loop Shuttle": {
      "file": "data/arrivals/2026-12-04/south-loop-shuttle.csv",
-     "rows": 26,
+     "rows": 29,
      "route_id": "5716"
     }
    }

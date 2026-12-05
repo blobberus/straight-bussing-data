@@ -398,3 +398,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796449273,2026-12-05T05:41:13Z,2026-12-04 23:41:13,4,23,1421,5700,Friend Center/Metra,,4322,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,2,,,,,,,,,gps
 1796449305,2026-12-05T05:41:45Z,2026-12-04 23:41:45,4,23,1421,5700,Friend Center/Metra,,4322,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,3,,,,,,,,,gps
 1796449330,2026-12-05T05:42:10Z,2026-12-04 23:42:10,4,23,1422,5700,Friend Center/Metra,,4322,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,,,,,,,,,gps
+1796450523,2026-12-05T06:02:03Z,2026-12-05 00:02:03,5,0,2,5700,Friend Center/Metra,499521,4322,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,12,,,,,,5,,,pass
