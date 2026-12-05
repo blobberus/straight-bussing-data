@@ -379,4 +379,12 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796442190,2026-12-05T03:43:10Z,2026-12-04 21:43:10,4,21,1303,5700,Friend Center/Metra,499521,4322,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,2,,,,,,,,,gps
 1796442215,2026-12-05T03:43:35Z,2026-12-04 21:43:35,4,21,1303,5700,Friend Center/Metra,499521,4322,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,3,,,,,,,,,gps
 1796442249,2026-12-05T03:44:09Z,2026-12-04 21:44:09,4,21,1304,5700,Friend Center/Metra,499521,4322,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,,,,,,,,,gps
-1796443493,2026-12-05T04:04:53Z,2026-12-04 22:04:53,4,22,1324,5700,Friend Center/Metra,,4322,138838,S Drexel Ave & 57th St,South Drexel Avenue,41.79114,-87.60365,5,,,,,,,,,gps
+1796443230,2026-12-05T04:00:30Z,2026-12-04 22:00:30,4,22,1320,5700,Friend Center/Metra,499521,4322,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,12,,,,,,0,1796444266,182,pass
+1796443447,2026-12-05T04:04:07Z,2026-12-04 22:04:07,4,22,1324,5700,Friend Center/Metra,499521,4322,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,3,,,,,,,,,gps
+1796443484,2026-12-05T04:04:44Z,2026-12-04 22:04:44,4,22,1324,5700,Friend Center/Metra,499521,4322,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,,,,,,,,,gps
+1796443496,2026-12-05T04:04:56Z,2026-12-04 22:04:56,4,22,1324,5700,Friend Center/Metra,499521,4322,138838,S Drexel Ave & 57th St,South Drexel Avenue,41.79114,-87.60365,5,,,,,,11,1796443383,228,proximity
+1796445708,2026-12-05T04:41:48Z,2026-12-04 22:41:48,4,22,1361,5700,Friend Center/Metra,,4322,8613,Wyler Pavilion,South Maryland Avenue,41.7888,-87.60487,1,,,,,,,,,gps
+1796445726,2026-12-05T04:42:06Z,2026-12-04 22:42:06,4,22,1362,5700,Friend Center/Metra,,4322,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,2,,,,,,,,,gps
+1796445748,2026-12-05T04:42:28Z,2026-12-04 22:42:28,4,22,1362,5700,Friend Center/Metra,,4322,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,3,,,,,,,,,gps
+1796445784,2026-12-05T04:43:04Z,2026-12-04 22:43:04,4,22,1363,5700,Friend Center/Metra,,4322,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,,,,,,,,,gps
+1796445789,2026-12-05T04:43:09Z,2026-12-04 22:43:09,4,22,1363,5700,Friend Center/Metra,,4322,138838,S Drexel Ave & 57th St,South Drexel Avenue,41.79114,-87.60365,5,,,,,,,,,gps
