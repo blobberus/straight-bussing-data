@@ -593,5 +593,5 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796438601,2026-12-05T02:43:21Z,2026-12-04 20:43:21,4,20,1243,5699,Red Line/Arts Block,690529,12648,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,67601,473.1,1796438537,64,7.39,0,1796438496,221,transition
 1796438689,2026-12-05T02:44:49Z,2026-12-04 20:44:49,4,20,1244,5699,Red Line/Arts Block,690529,12648,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,161393,69.1,1796438601,88,0.78,0,1796438550,193,pass
 1796438776,2026-12-05T02:46:16Z,2026-12-04 20:46:16,4,20,1246,5699,Red Line/Arts Block,690529,12648,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,161392,464.2,1796438689,87,5.34,0,1796438565,215,pass
-1796440546,2026-12-05T03:15:46Z,2026-12-04 21:15:46,4,21,1275,5699,Red Line/Arts Block,,12648,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
-1796440642,2026-12-05T03:17:22Z,2026-12-04 21:17:22,4,21,1277,5699,Red Line/Arts Block,,12648,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
+1796440546,2026-12-05T03:15:46Z,2026-12-04 21:15:46,4,21,1275,5699,Red Line/Arts Block,690529,12648,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
+1796440642,2026-12-05T03:17:22Z,2026-12-04 21:17:22,4,21,1277,5699,Red Line/Arts Block,690529,12648,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
