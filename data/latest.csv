@@ -1,5 +1,4 @@
 epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
-1796529865,2026-12-06T04:04:25Z,2026-12-05 22:04:25,5,22,1324,1076,South,501627,4314,8660,63rd & Ellis,East 63rd Street,41.78053,-87.60129,3,,,,,,,,,gps
 1796529897,2026-12-06T04:04:57Z,2026-12-05 22:04:57,5,22,1324,1076,South,501645,4314,8661,Cottage Grove & 63rd,South Cottage Grove Avenue,41.78057,-87.60582,4,,,,,,,,,gps
 1796529919,2026-12-06T04:05:19Z,2026-12-05 22:05:19,5,22,1325,1077,East,501701,4315,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,4,8635,334.4,1796529812,107,4.23,0,,,transition
 1796529920,2026-12-06T04:05:20Z,2026-12-05 22:05:20,5,22,1325,1075,North,501606,4313,140008,S. Drexel Ave & E 53rd St,5327 South Drexel Avenue,41.79853,-87.60374,4,8635,685.0,1796529737,183,3.74,0,,,transition
@@ -199,3 +198,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796536975,2026-12-06T06:02:55Z,2026-12-06 00:02:55,6,0,2,5716,South Loop Shuttle,501798,4320,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,,,,,,0,1796537604,1147,pass
 1796537970,2026-12-06T06:19:30Z,2026-12-06 00:19:30,6,0,19,5716,South Loop Shuttle,501798,4320,8621,Roosevelt CTA Station,3 East Roosevelt Road,41.86732,-87.62707,2,,,,,,0,1796539721,999,transition
 1796539299,2026-12-06T06:41:39Z,2026-12-06 00:41:39,6,0,41,5716,South Loop Shuttle,501798,4320,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,8621,11283.7,1796537970,1329,8.49,0,,,pass
+1796540419,2026-12-06T07:00:19Z,2026-12-06 01:00:19,6,1,60,5716,South Loop Shuttle,501798,4320,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,9593,943.4,1796539299,1120,0.84,0,,,pass
