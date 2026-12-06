@@ -22,4 +22,8 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796530817,2026-12-06T04:20:17Z,2026-12-05 22:20:17,5,22,1340,5716,South Loop Shuttle,501797,4320,8621,Roosevelt CTA Station,3 East Roosevelt Road,41.86732,-87.62707,2,,,,,,0,,,transition
 1796532014,2026-12-06T04:40:14Z,2026-12-05 22:40:14,5,22,1360,5716,South Loop Shuttle,501797,4320,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,8621,11283.7,1796530817,1197,9.43,5,,,proximity
 1796532167,2026-12-06T04:42:47Z,2026-12-05 22:42:47,5,22,1362,5716,South Loop Shuttle,501797,4320,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,9593,943.4,1796532014,153,6.37,1047,1796532012,194,pass
+1796533192,2026-12-06T04:59:52Z,2026-12-05 22:59:52,5,22,1379,5716,South Loop Shuttle,501797,4320,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,0,,,pass
 1796533411,2026-12-06T05:03:31Z,2026-12-05 23:03:31,5,23,1383,5716,South Loop Shuttle,501797,4320,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,,,,,,,,,gps
+1796535844,2026-12-06T05:44:04Z,2026-12-05 23:44:04,5,23,1424,5716,South Loop Shuttle,501797,4320,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,,,,gps
+1796536967,2026-12-06T06:02:47Z,2026-12-06 00:02:47,6,0,2,5716,South Loop Shuttle,501798,4320,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,,,,,,0,1796536107,1139,transition
+1796536975,2026-12-06T06:02:55Z,2026-12-06 00:02:55,6,0,2,5716,South Loop Shuttle,501798,4320,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,,,,,,0,1796537604,1147,pass
