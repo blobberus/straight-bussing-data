@@ -1,0 +1,5 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796515255,2026-12-06T00:00:55Z,2026-12-05 18:00:55,5,18,1080,5716,South Loop Shuttle,501793,4320,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,12,,,proximity
+1796515474,2026-12-06T00:04:34Z,2026-12-05 18:04:34,5,18,1084,5716,South Loop Shuttle,501793,4320,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,8579,1069.8,1796515255,219,5.17,0,1796517701,177,pass
+1796515474,2026-12-06T00:04:34Z,2026-12-05 18:04:34,5,18,1084,5716,South Loop Shuttle,501793,4320,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,,,,,,0,1796515420,177,transition
+1796516477,2026-12-06T00:21:17Z,2026-12-05 18:21:17,5,18,1101,5716,South Loop Shuttle,501793,4320,8621,Roosevelt CTA Station,3 East Roosevelt Road,41.86732,-87.62707,2,8619,11658.2,1796515474,1003,11.62,51,1796516426,210,proximity
