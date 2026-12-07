@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-07 05:32 UTC · 180,793 arrivals · 60 service days · newest arrival 2026-12-06 23:23:15 (Chicago time)_
+_Last sync: 2026-12-07 06:23 UTC · 180,848 arrivals · 60 service days · newest arrival 2026-12-07 00:01:50 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-06 | 947 | 4 | [data/arrivals/2026-12-06/](data/arrivals/2026-12-06) |
+| 2026-12-06 | 1,002 | 4 | [data/arrivals/2026-12-06/](data/arrivals/2026-12-06) |
 | 2026-12-05 | 1,095 | 5 | [data/arrivals/2026-12-05/](data/arrivals/2026-12-05) |
 | 2026-12-04 | 4,373 | 14 | [data/arrivals/2026-12-04/](data/arrivals/2026-12-04) |
 | 2026-12-03 | 4,260 | 13 | [data/arrivals/2026-12-03/](data/arrivals/2026-12-03) |
@@ -64,8 +64,8 @@ Routes on 2026-12-06:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| Central | 332 | [central.csv](data/arrivals/2026-12-06/central.csv) |
-| East | 311 | [east.csv](data/arrivals/2026-12-06/east.csv) |
-| South | 200 | [south.csv](data/arrivals/2026-12-06/south.csv) |
-| North | 104 | [north.csv](data/arrivals/2026-12-06/north.csv) |
+| Central | 348 | [central.csv](data/arrivals/2026-12-06/central.csv) |
+| East | 325 | [east.csv](data/arrivals/2026-12-06/east.csv) |
+| South | 217 | [south.csv](data/arrivals/2026-12-06/south.csv) |
+| North | 112 | [north.csv](data/arrivals/2026-12-06/north.csv) |
 <!-- SYNC:END -->
