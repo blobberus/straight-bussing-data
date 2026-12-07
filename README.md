@@ -41,10 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-07 06:23 UTC · 180,848 arrivals · 60 service days · newest arrival 2026-12-07 00:01:50 (Chicago time)_
+_Last sync: 2026-12-07 11:36 UTC · 180,878 arrivals · 61 service days · newest arrival 2026-12-07 05:27:03 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
+| 2026-12-07 | 30 | 2 | [data/arrivals/2026-12-07/](data/arrivals/2026-12-07) |
 | 2026-12-06 | 1,002 | 4 | [data/arrivals/2026-12-06/](data/arrivals/2026-12-06) |
 | 2026-12-05 | 1,095 | 5 | [data/arrivals/2026-12-05/](data/arrivals/2026-12-05) |
 | 2026-12-04 | 4,373 | 14 | [data/arrivals/2026-12-04/](data/arrivals/2026-12-04) |
@@ -58,14 +59,11 @@ _Last sync: 2026-12-07 06:23 UTC · 180,848 arrivals · 60 service days · newes
 | 2026-11-26 | 732 | 4 | [data/arrivals/2026-11-26/](data/arrivals/2026-11-26) |
 | 2026-11-25 | 4,466 | 13 | [data/arrivals/2026-11-25/](data/arrivals/2026-11-25) |
 | 2026-11-24 | 4,306 | 13 | [data/arrivals/2026-11-24/](data/arrivals/2026-11-24) |
-| 2026-11-23 | 4,535 | 13 | [data/arrivals/2026-11-23/](data/arrivals/2026-11-23) |
 
-Routes on 2026-12-06:
+Routes on 2026-12-07:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| Central | 348 | [central.csv](data/arrivals/2026-12-06/central.csv) |
-| East | 325 | [east.csv](data/arrivals/2026-12-06/east.csv) |
-| South | 217 | [south.csv](data/arrivals/2026-12-06/south.csv) |
-| North | 112 | [north.csv](data/arrivals/2026-12-06/north.csv) |
+| Drexel | 18 | [drexel.csv](data/arrivals/2026-12-07/drexel.csv) |
+| Friend Center/Metra | 12 | [friend-center-metra.csv](data/arrivals/2026-12-07/friend-center-metra.csv) |
 <!-- SYNC:END -->
