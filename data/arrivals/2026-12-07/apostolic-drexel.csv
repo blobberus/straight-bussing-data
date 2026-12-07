@@ -1,0 +1,3 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796659563,2026-12-07T16:06:03Z,2026-12-07 10:06:03,0,10,606,6126,Apostolic/Drexel,501457,4318,8630,Levi Hall (W),970 East 58th Street,41.78966,-87.6013,6,8609,374.2,1796658968,595,0.63,0,1796659446,183,pass
+1796659722,2026-12-07T16:08:42Z,2026-12-07 10:08:42,0,10,608,6126,Apostolic/Drexel,501457,4318,8611,Drexel Garage,850 East 61st Street,41.78443,-87.60444,7,8630,874.3,1796659563,159,5.5,34,1796659706,212,pass
