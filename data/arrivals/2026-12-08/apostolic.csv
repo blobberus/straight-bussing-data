@@ -273,9 +273,9 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796750286,2026-12-08T17:18:06Z,2026-12-08 11:18:06,1,11,678,5702,Apostolic,,4538,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,6,,,,,,,,,gps
 1796750405,2026-12-08T17:20:05Z,2026-12-08 11:20:05,1,11,680,5702,Apostolic,,4538,8630,Levi Hall (W),970 East 58th Street,41.78966,-87.6013,8,,,,,,,,,gps
 1796750931,2026-12-08T17:28:51Z,2026-12-08 11:28:51,1,11,688,5702,Apostolic,,4538,133007,Kenwood & 63rd,East 63rd Street,41.78087,-87.5929,10,,,,,,,,,gps
-1796751290,2026-12-08T17:34:50Z,2026-12-08 11:34:50,1,11,694,5702,Apostolic,,4538,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,2,,,,,,,,,gps
-1796751984,2026-12-08T17:46:24Z,2026-12-08 11:46:24,1,11,706,5702,Apostolic,,4538,8613,Wyler Pavilion,South Maryland Avenue,41.7888,-87.60487,3,,,,,,,,,gps
-1796752020,2026-12-08T17:47:00Z,2026-12-08 11:47:00,1,11,707,5702,Apostolic,,4538,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,4,,,,,,,,,gps
-1796752069,2026-12-08T17:47:49Z,2026-12-08 11:47:49,1,11,707,5702,Apostolic,,4538,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,5,,,,,,,,,gps
-1796752107,2026-12-08T17:48:27Z,2026-12-08 11:48:27,1,11,708,5702,Apostolic,,4538,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,6,,,,,,,,,gps
+1796751290,2026-12-08T17:34:50Z,2026-12-08 11:34:50,1,11,694,5702,Apostolic,501436,4538,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,2,,,,,,,,,gps
+1796751984,2026-12-08T17:46:24Z,2026-12-08 11:46:24,1,11,706,5702,Apostolic,501436,4538,8613,Wyler Pavilion,South Maryland Avenue,41.7888,-87.60487,3,,,,,,,,,gps
+1796752020,2026-12-08T17:47:00Z,2026-12-08 11:47:00,1,11,707,5702,Apostolic,501436,4538,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,4,,,,,,,,,gps
+1796752069,2026-12-08T17:47:49Z,2026-12-08 11:47:49,1,11,707,5702,Apostolic,501436,4538,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,5,,,,,,,,,gps
+1796752107,2026-12-08T17:48:27Z,2026-12-08 11:48:27,1,11,708,5702,Apostolic,501436,4538,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,6,,,,,,,,,gps
 1796752218,2026-12-08T17:50:18Z,2026-12-08 11:50:18,1,11,710,5702,Apostolic,,4538,8630,Levi Hall (W),970 East 58th Street,41.78966,-87.6013,8,,,,,,,,,gps
