@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-08 06:01 UTC · 185,257 arrivals · 61 service days · newest arrival 2026-12-07 23:53:16 (Chicago time)_
+_Last sync: 2026-12-08 06:53 UTC · 185,264 arrivals · 61 service days · newest arrival 2026-12-08 00:01:30 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-07 | 4,409 | 13 | [data/arrivals/2026-12-07/](data/arrivals/2026-12-07) |
+| 2026-12-07 | 4,416 | 13 | [data/arrivals/2026-12-07/](data/arrivals/2026-12-07) |
 | 2026-12-06 | 1,002 | 4 | [data/arrivals/2026-12-06/](data/arrivals/2026-12-06) |
 | 2026-12-05 | 1,095 | 5 | [data/arrivals/2026-12-05/](data/arrivals/2026-12-05) |
 | 2026-12-04 | 4,373 | 14 | [data/arrivals/2026-12-04/](data/arrivals/2026-12-04) |
@@ -74,7 +74,7 @@ Routes on 2026-12-07:
 | Apostolic | 205 | [apostolic.csv](data/arrivals/2026-12-07/apostolic.csv) |
 | Drexel | 204 | [drexel.csv](data/arrivals/2026-12-07/drexel.csv) |
 | South | 198 | [south.csv](data/arrivals/2026-12-07/south.csv) |
-| Central | 148 | [central.csv](data/arrivals/2026-12-07/central.csv) |
-| North | 111 | [north.csv](data/arrivals/2026-12-07/north.csv) |
+| Central | 153 | [central.csv](data/arrivals/2026-12-07/central.csv) |
+| North | 113 | [north.csv](data/arrivals/2026-12-07/north.csv) |
 | Regents Express | 52 | [regents-express.csv](data/arrivals/2026-12-07/regents-express.csv) |
 <!-- SYNC:END -->
