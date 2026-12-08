@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-08 04:44",
+ "synced": "2026-12-08 05:35",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 185073,
- "newest": "2026-12-07 22:41:41",
+ "rows": 185183,
+ "newest": "2026-12-07 23:22:11",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3462,7 +3462,7 @@
   },
   {
    "day": "2026-12-07",
-   "rows": 4225,
+   "rows": 4335,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-07/53rd-street-express.csv",
@@ -3476,12 +3476,12 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-07/apostolic-drexel.csv",
-     "rows": 716,
+     "rows": 766,
      "route_id": "6126"
     },
     "Central": {
      "file": "data/arrivals/2026-12-07/central.csv",
-     "rows": 129,
+     "rows": 143,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
@@ -3496,7 +3496,7 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-07/east.csv",
-     "rows": 175,
+     "rows": 193,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
@@ -3511,7 +3511,7 @@
     },
     "North": {
      "file": "data/arrivals/2026-12-07/north.csv",
-     "rows": 95,
+     "rows": 104,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
@@ -3526,7 +3526,7 @@
     },
     "South": {
      "file": "data/arrivals/2026-12-07/south.csv",
-     "rows": 166,
+     "rows": 185,
      "route_id": "1076"
     }
    }
