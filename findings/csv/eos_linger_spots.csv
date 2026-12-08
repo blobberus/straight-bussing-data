@@ -1,80 +1,84 @@
 spot,lat,lon,episodes,bus_hours,median_min,p90_min,layover,break,end_of_shift,garage_return,parked_never_served,routes,typical_start_p10_p50_p90,end_of_shift_typical_start,shown_by_app_bus_hours_not_layover
-Goldblatt Pavilion,41.7877,-87.60367,2681,379.5,6.8,13.2,2393,147,135,0,6,Apostolic/Drexel 1610 / Friend Center/Metra 427 / Midway Metra 352 / Downtown Campus Connector 138,10:35 / 16:11 / 21:21,11:33 / 20:47 / 23:54,72.3
-Reynolds Club,41.79113,-87.59808,2095,325.7,7.4,13.9,1803,81,195,0,16,North 687 / East 614 / Central 611 / South Loop Shuttle 85,16:56 / 20:24 / 23:22,20:52 / 23:49 / 23:55,80.7
-Gleacher Center,41.88936,-87.62146,1602,271.1,7.8,19.0,1305,191,79,0,27,Downtown Campus Connector 1588 / Apostolic/Drexel 6 / Midway Metra 4 / Apostolic 3,08:28 / 15:01 / 20:13,10:08 / 18:41 / 21:38,62.0
-Logan Center for Arts,41.78553,-87.60419,1285,194.4,7.2,13.2,1192,72,11,0,10,Drexel 899 / Red Line/Arts Block 285 / 53rd Street Express 41 / Midway Metra 28,05:35 / 08:12 / 18:50,09:57 / 19:51 / 21:33,39.5
-Burton-Judson Courts (NE Corner),41.78612,-87.60123,765,169.9,11.4,18.1,659,63,42,0,1,South 695 / Regents Express 26 / Apostolic/Drexel 14 / Downtown Campus Connector 13,16:23 / 19:48 / 22:50,20:49 / 23:45 / 23:49,44.4
-Apostolic Lot,41.77926,-87.59324,882,114.2,7.1,12.8,871,4,0,0,7,Apostolic 819 / Apostolic/Drexel 36 / Drexel 7 / East 6,05:36 / 07:16 / 09:42,,0.4
-Press Building,41.7861,-87.59054,630,69.1,5.7,10.2,625,4,1,0,0,53rd Street Express 521 / Midway Metra 107 / Apostolic 1 / South 1,07:25 / 10:16 / 15:49,12:18 / 12:18 / 12:18,1.5
-"Operator garage (41.820, -87.642)",41.81992,-87.64207,298,65.5,6.4,30.9,0,0,0,140,158,Downtown Campus Connector 66 / Red Line/Arts Block 49 / Apostolic/Drexel 34 / East 25,04:32 / 14:34 / 00:34,,25.0
-59th & Ellis,41.78771,-87.60173,361,51.4,4.5,24.4,293,48,15,0,5,Downtown Campus Connector 247 / Midway Metra 37 / Apostolic/Drexel 31 / Red Line/Arts Block 26,10:46 / 16:59 / 20:52,14:12 / 19:44 / 21:52,19.3
-Bernard Mitchell Hospital,41.78923,-87.60489,300,50.7,8.4,19.8,267,15,14,0,4,Apostolic/Drexel 134 / Friend Center/Metra 59 / Apostolic 43 / Drexel 35,05:16 / 18:18 / 22:46,20:50 / 21:45 / 23:49,8.0
-Rockefeller Chapel,41.78747,-87.59656,210,45.2,8.4,30.7,169,34,6,0,1,Downtown Campus Connector 162 / Apostolic 13 / Drexel 11 / Midway Metra 9,06:27 / 12:12 / 20:54,09:57 / 10:07 / 16:20,14.7
-Midway Plaisance & Cottage Grove,41.78665,-87.60665,154,39.6,9.7,34.4,69,53,31,0,1,Downtown Campus Connector 56 / Red Line/Arts Block 33 / Apostolic 27 / Midway Metra 24,09:25 / 10:30 / 19:34,09:48 / 10:15 / 20:53,29.8
-Ronald McDonald House & Friend Center,41.79528,-87.60414,314,39.2,7.3,11.6,313,1,0,0,0,Friend Center/Metra 301 / Downtown Campus Connector 8 / Apostolic/Drexel 4 / Red Line/Arts Block 1,05:37 / 08:03 / 10:37,,0.1
-S Drexel Ave & 57th St,41.79102,-87.6037,325,37.7,6.1,11.6,280,24,21,0,0,Apostolic 197 / Drexel 50 / Friend Center/Metra 42 / Apostolic/Drexel 22,06:21 / 08:30 / 10:31,09:48 / 09:58 / 12:37,7.3
-Garfield Green Line Station,41.79481,-87.61775,344,33.9,4.8,9.4,328,6,10,0,0,Red Line/Arts Block 340 / Apostolic 1 / Downtown Campus Connector 1 / Central 1,06:51 / 09:53 / 20:03,11:13 / 20:45 / 21:08,3.3
-57th Street Metra Station (E),41.79142,-87.5869,372,29.7,4.3,7.2,372,0,0,0,0,Friend Center/Metra 206 / Midway Metra 133 / Apostolic 24 / South Loop Shuttle 3,05:54 / 08:22 / 14:48,,0.0
-Law School (N),41.78593,-87.59924,177,22.8,7.2,10.1,172,4,1,0,0,Regents Express 167 / Apostolic/Drexel 6 / Downtown Campus Connector 3 / Red Line/Arts Block 1,17:45 / 19:12 / 20:14,20:39 / 20:39 / 20:39,0.5
-Roosevelt Station,41.86737,-87.62672,200,21.2,5.7,10.5,177,8,15,0,0,Downtown Campus Connector 111 / South Loop Shuttle 88 / North 1,08:48 / 19:24 / 23:22,10:59 / 21:38 / 00:00,2.7
-Booth School,41.78945,-87.59675,141,19.5,6.8,12.3,114,15,7,0,5,East 37 / Central 26 / South 26 / North 25,17:10 / 20:39 / 22:51,19:05 / 21:08 / 23:48,5.2
-"Unnamed (41.8238, -87.6504)",41.82376,-87.65042,122,16.3,6.5,13.8,6,5,96,0,15,Downtown Campus Connector 24 / Red Line/Arts Block 20 / Apostolic/Drexel 18 / East 15,15:24 / 22:15 / 00:19,21:11 / 22:26 / 00:19,11.1
+Goldblatt Pavilion,41.78771,-87.60366,3113,439.2,6.8,13.1,2790,163,154,0,6,Apostolic/Drexel 1876 / Friend Center/Metra 486 / Midway Metra 426 / Downtown Campus Connector 154,10:35 / 16:12 / 21:24,11:32 / 20:48 / 23:54,81.9
+Reynolds Club,41.79113,-87.59808,2378,365.6,7.3,14.0,2041,95,223,0,19,North 768 / East 710 / Central 690 / South Loop Shuttle 99,16:55 / 20:23 / 23:22,20:48 / 23:49 / 23:56,89.3
+Gleacher Center,41.88937,-87.62147,1851,316.4,7.9,19.2,1516,211,95,0,29,Downtown Campus Connector 1837 / Apostolic/Drexel 6 / Midway Metra 4 / Apostolic 3,08:30 / 15:01 / 20:17,10:14 / 18:44 / 21:46,72.7
+Logan Center for Arts,41.78553,-87.6042,1481,223.1,7.1,13.1,1375,84,11,0,11,Drexel 1035 / Red Line/Arts Block 322 / 53rd Street Express 47 / Midway Metra 39,05:36 / 08:12 / 18:50,09:57 / 19:51 / 21:33,44.3
+Burton-Judson Courts (NE Corner),41.78612,-87.60123,868,191.7,11.1,17.9,752,70,45,0,1,South 790 / Regents Express 29 / Apostolic/Drexel 17 / Downtown Campus Connector 13,16:24 / 19:48 / 22:50,20:49 / 23:45 / 23:50,50.2
+Apostolic Lot,41.77927,-87.59324,1012,130.3,7.1,12.7,999,4,2,0,7,Apostolic 944 / Apostolic/Drexel 40 / Drexel 7 / East 6,05:35 / 07:15 / 09:40,09:30 / 09:32 / 09:33,0.7
+"Operator garage (41.820, -87.642)",41.81993,-87.64207,333,82.8,6.7,32.6,0,0,0,152,181,Downtown Campus Connector 76 / Red Line/Arts Block 52 / Apostolic/Drexel 37 / East 28,04:24 / 14:33 / 00:34,,28.3
+Press Building,41.7861,-87.59054,713,78.8,5.7,10.3,707,5,1,0,0,53rd Street Express 596 / Midway Metra 115 / Apostolic 1 / South 1,07:36 / 10:17 / 15:49,12:18 / 12:18 / 12:18,2.1
+59th & Ellis,41.78771,-87.60172,414,56.3,4.5,19.3,342,50,17,0,5,Downtown Campus Connector 290 / Midway Metra 38 / Red Line/Arts Block 33 / Apostolic/Drexel 32,10:55 / 16:58 / 20:39,12:18 / 19:44 / 22:39,19.9
+Bernard Mitchell Hospital,41.78923,-87.60489,334,55.5,8.3,18.4,301,15,14,0,4,Apostolic/Drexel 148 / Friend Center/Metra 66 / Apostolic 46 / Drexel 43,05:15 / 18:10 / 22:41,20:50 / 21:45 / 23:49,8.0
+Rockefeller Chapel,41.78749,-87.59656,233,49.3,7.9,29.3,188,38,6,0,1,Downtown Campus Connector 182 / Apostolic 14 / Drexel 12 / Midway Metra 9,06:26 / 12:10 / 21:03,09:57 / 10:07 / 16:20,15.8
+Midway Plaisance & Cottage Grove,41.78667,-87.60669,174,47.4,9.7,39.0,72,65,36,0,1,Downtown Campus Connector 69 / Red Line/Arts Block 35 / Apostolic 28 / Midway Metra 26,09:28 / 10:28 / 19:17,09:48 / 10:17 / 20:53,37.6
+Ronald McDonald House & Friend Center,41.79528,-87.60415,356,44.2,7.3,11.5,355,1,0,0,0,Friend Center/Metra 340 / Downtown Campus Connector 9 / Apostolic/Drexel 5 / Red Line/Arts Block 1,05:37 / 07:37 / 10:37,,0.1
+S Drexel Ave & 57th St,41.79102,-87.60369,363,42.1,6.1,11.6,314,25,24,0,0,Apostolic 221 / Drexel 55 / Friend Center/Metra 46 / Apostolic/Drexel 24,06:20 / 08:18 / 10:31,09:48 / 10:01 / 12:35,7.8
+Garfield Green Line Station,41.79481,-87.61774,399,39.2,4.8,9.2,380,7,12,0,0,Red Line/Arts Block 395 / Apostolic 1 / Downtown Campus Connector 1 / Central 1,06:51 / 09:52 / 20:03,12:16 / 20:45 / 20:49,3.7
+Law School (N),41.78593,-87.59924,214,27.5,7.2,9.8,206,7,1,0,0,Regents Express 198 / Apostolic/Drexel 12 / Downtown Campus Connector 3 / Red Line/Arts Block 1,17:44 / 19:12 / 20:32,20:39 / 20:39 / 20:39,0.9
+Booth School,41.78944,-87.59688,169,26.6,6.9,14.4,137,19,7,0,6,East 43 / North 33 / South 31 / Central 30,17:09 / 20:41 / 23:12,19:05 / 21:08 / 23:48,8.5
+57th Street Metra Station (E),41.79154,-87.58756,310,26.6,4.4,7.7,301,9,0,0,0,Friend Center/Metra 245 / Apostolic 54 / North 2 / South 2,05:37 / 09:16 / 15:15,,1.6
+Roosevelt Station,41.86737,-87.62672,239,25.4,5.6,10.5,209,10,20,0,0,Downtown Campus Connector 138 / South Loop Shuttle 100 / North 1,08:47 / 19:24 / 23:22,11:45 / 21:40 / 23:28,3.9
+"Unnamed (41.8238, -87.6504)",41.82376,-87.65043,130,17.0,6.3,13.7,6,5,102,0,17,Downtown Campus Connector 25 / Red Line/Arts Block 20 / Apostolic/Drexel 19 / East 15,15:18 / 22:16 / 00:19,21:11 / 22:28 / 00:19,11.6
+57th St. & Metra (NB),41.79127,-87.58649,166,13.5,4.2,7.5,166,0,0,0,0,Midway Metra 150 / Friend Center/Metra 7 / South Loop Shuttle 3 / Red Line/Arts Block 3,06:14 / 08:11 / 12:00,,0.0
 "Unnamed (41.8102, -87.5905)",41.81017,-87.59049,7,13.2,37.5,274.3,3,0,1,0,3,Downtown Campus Connector 7,06:44 / 10:30 / 19:09,20:11 / 20:11 / 20:11,12.8
-Stony Island Parking Lot,41.78629,-87.58776,72,9.0,6.2,13.9,72,0,0,0,0,Midway Metra 72,06:07 / 07:41 / 08:54,,0.0
-"Unnamed (41.7915, -87.5893)",41.79153,-87.58928,47,6.5,6.9,13.8,38,9,0,0,0,Apostolic 33 / Friend Center/Metra 5 / Regents Express 3 / Central 2,08:04 / 08:11 / 19:41,,1.4
-Keller Center EB,41.78605,-87.59364,23,6.5,12.8,34.6,18,3,2,0,0,South 15 / Regents Express 3 / 53rd Street Express 2 / Midway Metra 1,12:26 / 18:14 / 21:21,10:54 / 11:07 / 11:19,2.1
-"Unnamed (41.8904, -87.6199)",41.89043,-87.61987,45,6.1,4.0,13.6,26,18,1,0,0,Downtown Campus Connector 45,14:56 / 18:27 / 20:00,10:25 / 10:25 / 10:25,3.3
-Ellis/57th,41.79087,-87.60133,40,5.8,4.9,7.8,33,2,5,0,0,Apostolic 15 / Red Line/Arts Block 7 / 53rd Street Express 5 / Central 4,06:48 / 10:31 / 21:59,14:59 / 21:48 / 23:52,2.4
-"Unnamed (41.7955, -87.6256)",41.79546,-87.62563,24,3.9,9.2,14.7,2,20,1,0,1,Red Line/Arts Block 23 / Apostolic 1,12:08 / 13:49 / 13:53,13:51 / 13:51 / 13:51,3.8
-Ellis Garage & Ratner Athletic Center (East),41.7942,-87.60141,39,3.6,5.4,7.0,39,0,0,0,0,Red Line/Arts Block 28 / Friend Center/Metra 7 / 53rd Street Express 2 / East 1,08:03 / 09:32 / 17:52,,0.0
-Garfield Red Line Station (WB),41.79447,-87.63123,42,3.6,4.4,8.2,41,0,0,0,1,Red Line/Arts Block 41 / Apostolic 1,06:29 / 14:52 / 19:16,,0.0
-"Unnamed (41.8844, -87.6213)",41.88436,-87.62135,30,2.9,3.4,6.0,28,2,0,0,0,Downtown Campus Connector 30,09:48 / 15:57 / 19:18,,0.8
+Stony Island Parking Lot,41.78629,-87.58776,85,10.7,6.2,14.4,85,0,0,0,0,Midway Metra 85,06:07 / 07:38 / 08:59,,0.0
+Keller Center EB,41.78606,-87.59366,28,7.3,12.8,30.8,22,3,3,0,0,South 17 / Central 4 / Regents Express 3 / 53rd Street Express 2,15:07 / 18:05 / 21:06,10:57 / 11:22 / 18:59,2.3
+"Unnamed (41.8904, -87.6199)",41.89045,-87.61985,49,6.4,4.0,13.4,30,18,1,0,0,Downtown Campus Connector 49,14:57 / 18:25 / 19:57,10:25 / 10:25 / 10:25,3.3
+Ellis/57th,41.79088,-87.60133,45,6.3,4.9,8.1,38,2,5,0,0,Apostolic 18 / Red Line/Arts Block 7 / 53rd Street Express 5 / Central 4,06:44 / 10:31 / 21:32,14:59 / 21:48 / 23:52,2.4
+Smart Museum of Arts,41.7942,-87.6014,49,4.4,5.1,7.0,49,0,0,0,0,Red Line/Arts Block 34 / Friend Center/Metra 10 / 53rd Street Express 3 / East 1,08:03 / 09:32 / 17:39,,0.0
+"Unnamed (41.7955, -87.6256)",41.79546,-87.62562,28,4.3,9.0,14.5,3,22,2,0,1,Red Line/Arts Block 27 / Apostolic 1,11:17 / 13:49 / 13:53,13:51 / 13:52 / 13:53,4.1
+"Unnamed (41.8886, -87.6175)",41.88864,-87.61748,28,4.0,6.3,17.0,6,13,9,0,0,Downtown Campus Connector 28,10:26 / 10:56 / 11:21,10:20 / 10:31 / 10:54,2.9
+Garfield Red Line Station (WB),41.79446,-87.63121,48,4.0,4.4,8.4,47,0,0,0,1,Red Line/Arts Block 47 / Apostolic 1,06:29 / 14:52 / 19:26,,0.0
+"Unnamed (41.8844, -87.6213)",41.88436,-87.62134,34,3.1,3.3,4.3,32,2,0,0,0,Downtown Campus Connector 34,09:51 / 15:50 / 19:35,,0.8
 Cottage & 61st,41.78374,-87.6062,10,2.9,6.5,26.1,8,0,2,0,0,South 8 / Drexel 1 / Apostolic/Drexel 1,15:49 / 19:58 / 22:07,22:07 / 22:08 / 22:11,1.8
-55th Street & University,41.7951,-87.59819,23,2.6,5.8,11.6,23,0,0,0,0,Downtown Campus Connector 16 / North 2 / East 1 / Apostolic 1,08:52 / 10:46 / 17:47,,0.0
-59th St & Metra,41.78784,-87.58903,38,2.6,3.8,5.0,38,0,0,0,0,Midway Metra 35 / Friend Center/Metra 2 / South Loop Shuttle 1,07:10 / 08:55 / 17:39,,0.0
+Levi Hall (E),41.78943,-87.6013,33,2.8,4.2,8.1,33,0,0,0,0,Red Line/Arts Block 11 / 53rd Street Express 6 / Apostolic 5 / South 4,09:02 / 10:49 / 17:11,,0.0
+55th Street & University,41.7951,-87.59815,24,2.6,5.7,11.4,24,0,0,0,0,Downtown Campus Connector 17 / North 2 / East 1 / Apostolic 1,08:53 / 10:52 / 18:23,,0.0
+59th St & Metra,41.78784,-87.58903,39,2.6,3.8,5.0,39,0,0,0,0,Midway Metra 36 / Friend Center/Metra 2 / South Loop Shuttle 1,07:12 / 08:55 / 17:37,,0.0
+UCHICAGO Medicine - River East,41.89144,-87.61785,37,2.5,3.3,6.4,33,2,2,0,0,Downtown Campus Connector 37,08:18 / 10:46 / 17:38,10:39 / 10:41 / 10:43,0.3
 "Unnamed (41.8894, -87.6186)",41.88935,-87.6186,13,2.5,11.3,19.8,3,6,4,0,0,Downtown Campus Connector 13,07:49 / 10:34 / 18:43,10:21 / 10:28 / 10:39,2.0
-UCHICAGO Medicine - River East,41.89139,-87.61783,33,2.2,3.3,6.3,29,2,2,0,0,Downtown Campus Connector 33,08:22 / 10:43 / 16:48,10:39 / 10:41 / 10:43,0.4
-"Unnamed (41.8886, -87.6175)",41.88863,-87.61753,15,2.1,6.0,15.4,3,4,8,0,0,Downtown Campus Connector 15,10:24 / 10:56 / 11:16,10:20 / 10:31 / 10:54,1.6
-Levi Hall (E),41.78947,-87.6013,24,2.0,4.2,8.0,24,0,0,0,0,Red Line/Arts Block 8 / Apostolic 4 / South 4 / 53rd Street Express 4,08:06 / 10:49 / 17:11,,0.0
+Garfield & Wabash (WB),41.7947,-87.62322,29,2.4,4.5,6.6,26,2,1,0,0,Red Line/Arts Block 25 / Downtown Campus Connector 2 / Drexel 1 / Apostolic 1,07:27 / 10:11 / 13:02,10:11 / 10:11 / 10:11,0.3
 63rd & Ellis,41.7806,-87.60066,18,2.0,6.4,10.8,18,0,0,0,0,Apostolic 18,05:30 / 06:32 / 07:47,,0.0
-Garfield & Wabash (WB),41.79469,-87.62334,23,2.0,4.3,8.0,21,1,1,0,0,Red Line/Arts Block 19 / Downtown Campus Connector 2 / Drexel 1 / Apostolic 1,07:19 / 10:48 / 12:47,10:11 / 10:11 / 10:11,0.3
-S Lake Park Ave & E Hyde Park Blvd,41.8029,-87.58816,21,1.9,4.0,5.7,19,0,2,0,0,North 9 / Downtown Campus Connector 6 / East 5 / Regents Express 1,08:42 / 18:33 / 22:08,10:01 / 15:19 / 20:36,0.6
+"Unnamed (41.7915, -87.5898)",41.7915,-87.58978,10,2.0,13.8,15.6,7,3,0,0,0,Apostolic 7 / Central 2 / Regents Express 1,08:03 / 08:04 / 19:14,,0.8
+S Lake Park Ave & E Hyde Park Blvd,41.80291,-87.58796,21,2.0,4.0,6.0,19,0,2,0,0,North 8 / Downtown Campus Connector 6 / East 5 / 53rd Street Express 1,08:42 / 18:42 / 22:08,10:01 / 15:19 / 20:36,0.6
 South Campus Resident Hall,41.78328,-87.60115,21,1.9,4.7,7.0,21,0,0,0,0,Apostolic/Drexel 12 / Apostolic 8 / Red Line/Arts Block 1,06:43 / 11:50 / 18:23,,0.0
 Lake Park & 55th St. (SE Corner),41.7951,-87.58699,16,1.8,4.7,14.3,15,1,0,0,0,53rd Street Express 11 / East 2 / Friend Center/Metra 2 / Central 1,08:38 / 09:30 / 18:07,,0.3
+Regents Park Apartments,41.80324,-87.58576,17,1.8,4.9,10.5,17,0,0,0,0,East 17,16:43 / 19:41 / 23:11,,0.0
+"Unnamed (41.7947, -87.6273)",41.79467,-87.62725,19,1.8,5.8,8.7,17,1,0,0,1,Red Line/Arts Block 17 / Downtown Campus Connector 1 / Apostolic 1,10:28 / 13:38 / 13:43,,0.1
 "Unnamed (41.7941, -87.6137)",41.79412,-87.61373,12,1.7,5.0,12.4,9,2,1,0,0,Red Line/Arts Block 9 / Drexel 2 / Downtown Campus Connector 1,07:19 / 10:11 / 10:44,12:34 / 12:34 / 12:34,0.5
-"Unnamed (41.7947, -87.6272)",41.79467,-87.62723,17,1.6,5.8,8.6,15,1,0,0,1,Red Line/Arts Block 16 / Apostolic 1,10:28 / 13:38 / 13:42,,0.1
-Regents Park Apartments,41.80326,-87.58576,15,1.5,4.9,9.0,15,0,0,0,0,East 15,16:42 / 19:16 / 23:12,,0.0
+S Lake Park & E 53rd St,41.79948,-87.58756,23,1.6,3.8,6.3,22,0,1,0,0,53rd Street Express 14 / East 5 / Downtown Campus Connector 3 / Central 1,08:52 / 16:43 / 18:41,10:50 / 10:50 / 10:50,0.1
 "Unnamed (41.8669, -87.6202)",41.86694,-87.62023,28,1.5,3.1,3.5,28,0,0,0,0,Downtown Campus Connector 26 / South Loop Shuttle 2,16:15 / 17:25 / 18:22,,0.0
-Drexel Garage,41.78446,-87.60442,20,1.5,3.9,6.6,19,1,0,0,0,Drexel 17 / Apostolic 2 / Apostolic/Drexel 1,06:38 / 08:16 / 09:47,,0.1
+Drexel Garage,41.78441,-87.60442,19,1.4,3.8,6.5,18,1,0,0,0,Drexel 16 / Apostolic/Drexel 2 / Apostolic 1,06:38 / 08:14 / 10:22,,0.1
 "Unnamed (41.7937, -87.5879)",41.79366,-87.58791,18,1.3,4.4,5.9,18,0,0,0,0,Friend Center/Metra 17 / 53rd Street Express 1,11:45 / 13:45 / 15:34,,0.0
-S Lake Park & E 53rd St,41.79948,-87.58747,19,1.3,3.3,6.5,18,0,1,0,0,53rd Street Express 12 / Downtown Campus Connector 3 / East 3 / Central 1,09:26 / 16:39 / 18:30,10:50 / 10:50 / 10:50,0.1
-S (Upper) Wacker Dr & W Adams St,41.87927,-87.63707,17,1.1,3.5,5.0,17,0,0,0,0,Downtown Campus Connector 17,08:14 / 16:06 / 17:21,,0.0
-"Unnamed (41.8877, -87.6201)",41.8877,-87.62011,12,1.1,5.0,7.0,10,2,0,0,0,Downtown Campus Connector 12,07:02 / 15:21 / 19:03,,0.1
-UCHICAGO Medicine - South Loop,41.87014,-87.64045,8,1.0,6.9,12.6,6,0,2,0,0,Downtown Campus Connector 8,10:26 / 11:04 / 16:59,10:31 / 10:40 / 10:49,0.5
+UCHICAGO Medicine - South Loop,41.87031,-87.64053,9,1.3,8.9,17.5,7,0,2,0,0,Downtown Campus Connector 9,10:27 / 11:18 / 18:59,10:31 / 10:40 / 10:49,0.5
+S (Upper) Wacker Dr & W Adams St,41.87929,-87.637,19,1.3,3.5,4.7,19,0,0,0,0,Downtown Campus Connector 19,08:14 / 16:13 / 17:20,,0.0
+"Unnamed (41.8876, -87.6204)",41.88764,-87.62039,11,1.0,5.0,8.3,9,2,0,0,0,Downtown Campus Connector 11,06:51 / 09:07 / 15:59,,0.1
+"Unnamed (41.8677, -87.6392)",41.86766,-87.6392,12,1.0,4.0,5.3,12,0,0,0,0,Downtown Campus Connector 12,11:53 / 16:41 / 17:40,,0.0
+"Unnamed (41.7805, -87.6038)",41.78049,-87.60378,13,1.0,4.1,6.6,13,0,0,0,0,South 12 / Apostolic 1,16:13 / 18:38 / 22:06,,0.0
 "Unnamed (41.8167, -87.6315)",41.81668,-87.63155,7,1.0,8.2,9.8,0,0,4,0,3,Red Line/Arts Block 2 / Central 2 / East 1 / Downtown Campus Connector 1,08:31 / 21:28 / 22:10,21:28 / 21:49 / 22:10,0.6
-"Unnamed (41.7805, -87.6038)",41.78049,-87.60378,12,1.0,4.3,6.8,12,0,0,0,0,South 11 / Apostolic 1,16:10 / 19:04 / 22:07,,0.0
-"Unnamed (41.8676, -87.6392)",41.86764,-87.6392,11,0.9,3.9,5.3,11,0,0,0,0,Downtown Campus Connector 11,11:53 / 16:40 / 17:41,,0.0
+"Unnamed (41.8849, -87.6371)",41.8849,-87.63705,15,0.9,3.2,5.1,15,0,0,0,0,Downtown Campus Connector 15,16:53 / 17:29 / 20:04,,0.0
+Hyde Park Shopping Center (S),41.79489,-87.58794,11,0.9,4.5,7.5,11,0,0,0,0,53rd Street Express 6 / East 4 / Friend Center/Metra 1,08:08 / 08:47 / 19:49,,0.0
 E Randolph St & S Michigan Ave,41.88425,-87.62408,11,0.9,4.5,6.3,6,4,1,0,0,Downtown Campus Connector 11,08:46 / 14:19 / 21:53,21:53 / 21:53 / 21:53,0.4
 53 & Kimbark (EB),41.79945,-87.59562,9,0.9,3.7,10.8,8,0,1,0,0,Central 4 / East 4 / South 1,17:16 / 18:52 / 22:20,21:02 / 21:02 / 21:02,0.0
 "Unnamed (41.8673, -87.6313)",41.8673,-87.63127,7,0.8,6.5,10.1,7,0,0,0,0,Downtown Campus Connector 7,14:16 / 15:01 / 16:15,,0.0
-"Unnamed (41.7878, -87.5988)",41.78785,-87.59882,9,0.8,4.7,7.1,9,0,0,0,0,Downtown Campus Connector 6 / Friend Center/Metra 3,10:43 / 13:54 / 19:02,,0.0
-Hyde Park Shopping Center (S),41.79484,-87.58789,10,0.8,4.4,7.5,10,0,0,0,0,53rd Street Express 6 / East 3 / Friend Center/Metra 1,07:57 / 08:28 / 20:01,,0.0
 S Michigan Ave/Roosevelt,41.86795,-87.62397,10,0.8,4.1,6.6,8,0,2,0,0,Downtown Campus Connector 9 / South Loop Shuttle 1,09:58 / 18:01 / 22:10,21:53 / 22:00 / 22:07,0.2
 "Unnamed (41.8870, -87.6344)",41.88695,-87.63436,12,0.8,3.6,4.8,12,0,0,0,0,Downtown Campus Connector 12,17:01 / 17:31 / 17:39,,0.0
+"Unnamed (41.8861, -87.6365)",41.88605,-87.63654,13,0.8,3.5,4.3,12,1,0,0,0,Downtown Campus Connector 13,16:32 / 17:31 / 17:52,,0.1
+"Unnamed (41.8915, -87.6218)",41.89155,-87.62183,8,0.7,4.5,9.4,4,3,1,0,0,Downtown Campus Connector 8,08:46 / 16:17 / 18:59,18:21 / 18:21 / 18:21,0.3
 "Unnamed (41.8881, -87.6310)",41.88814,-87.63103,7,0.7,3.6,12.9,7,0,0,0,0,Downtown Campus Connector 7,06:37 / 15:09 / 16:59,,0.0
-"Unnamed (41.8861, -87.6365)",41.88607,-87.63654,12,0.7,3.5,4.4,11,1,0,0,0,Downtown Campus Connector 12,16:30 / 17:19 / 17:42,,0.1
-"Unnamed (41.8916, -87.6218)",41.89162,-87.62181,7,0.7,4.8,9.9,4,3,0,0,0,Downtown Campus Connector 7,08:40 / 15:03 / 18:53,,0.3
-Wyler Pavilion,41.78775,-87.60596,6,0.7,5.4,9.9,5,0,1,0,0,Downtown Campus Connector 3 / Midway Metra 1 / Drexel 1 / Friend Center/Metra 1,07:39 / 08:36 / 14:26,07:37 / 07:37 / 07:37,0.2
-"Unnamed (41.8849, -87.6370)",41.88494,-87.63703,10,0.6,3.4,5.3,10,0,0,0,0,Downtown Campus Connector 10,16:55 / 17:26 / 17:57,,0.0
+"Unnamed (41.7878, -87.5989)",41.78776,-87.59891,8,0.7,5.2,7.3,8,0,0,0,0,Downtown Campus Connector 5 / Friend Center/Metra 3,10:37 / 13:08 / 15:21,,0.0
+Wyler Pavilion,41.78779,-87.60607,8,0.7,4.8,7.6,7,0,1,0,0,Downtown Campus Connector 4 / Midway Metra 1 / Friend Center/Metra 1 / Apostolic 1,07:41 / 09:37 / 12:53,07:37 / 07:37 / 07:37,0.2
+61st & Kimbark,41.78325,-87.59475,7,0.7,4.6,10.2,7,0,0,0,0,Apostolic/Drexel 6 / Apostolic 1,09:38 / 17:24 / 21:12,,0.0
+63rd & Woodlawn,41.78053,-87.59597,6,0.6,4.8,11.1,6,0,0,0,0,Apostolic 5 / Apostolic/Drexel 1,07:09 / 07:31 / 11:04,,0.0
 "Unnamed (41.8769, -87.6241)",41.87685,-87.62414,7,0.6,4.8,7.0,4,0,3,0,0,Downtown Campus Connector 7,09:41 / 18:33 / 18:51,18:34 / 18:38 / 18:44,0.3
+Ellis Garage & Ratner Athletic (West),41.79509,-87.6012,9,0.6,3.7,5.4,9,0,0,0,0,Friend Center/Metra 4 / Downtown Campus Connector 2 / Red Line/Arts Block 2 / 53rd Street Express 1,09:30 / 13:00 / 17:39,,0.0
 N (Upper) Wacker Dr & W Madison St,41.8824,-87.63683,9,0.6,3.3,4.7,9,0,0,0,0,Downtown Campus Connector 9,13:27 / 16:45 / 17:19,,0.0
 International House,41.78777,-87.59148,7,0.6,5.0,6.1,6,0,1,0,0,Midway Metra 4 / South 2 / Downtown Campus Connector 1,13:14 / 17:26 / 21:03,21:48 / 21:48 / 21:48,0.1
-63rd & Woodlawn,41.78053,-87.59591,5,0.6,4.2,11.2,5,0,0,0,0,Apostolic 4 / Apostolic/Drexel 1,07:14 / 07:35 / 11:43,,0.0
-Ellis Garage & Ratner Athletic (West),41.79516,-87.60124,7,0.5,3.7,4.7,7,0,0,0,0,Friend Center/Metra 4 / Downtown Campus Connector 1 / Red Line/Arts Block 1 / 53rd Street Express 1,09:36 / 13:00 / 17:40,,0.0
-57th Street & Drexel (NB),41.79155,-87.60534,5,0.4,3.3,9.0,5,0,0,0,0,Drexel 4 / Apostolic/Drexel 1,07:25 / 08:59 / 17:35,,0.0
+57th Street & Drexel (NB),41.79153,-87.60543,6,0.5,3.7,8.5,6,0,0,0,0,Drexel 5 / Apostolic/Drexel 1,07:29 / 08:00 / 16:09,,0.0
+59th St & Kimbark / Lab School,41.78777,-87.59428,8,0.5,3.3,4.3,8,0,0,0,0,Midway Metra 4 / South 3 / Apostolic/Drexel 1,13:41 / 16:37 / 20:15,,0.0
+Blackstone & 53rd,41.79901,-87.59053,6,0.5,3.6,7.1,6,0,0,0,0,Central 6,18:38 / 19:02 / 21:37,,0.0
 "Unnamed (41.8236, -87.6327)",41.82358,-87.63267,5,0.4,4.1,5.2,0,1,0,0,4,East 3 / Central 1 / Red Line/Arts Block 1,04:34 / 04:36 / 08:48,,0.1
 "Unnamed (41.7882, -87.5868)",41.78816,-87.58677,5,0.4,4.2,5.9,5,0,0,0,0,Friend Center/Metra 3 / Midway Metra 1 / Apostolic/Drexel 1,09:33 / 16:57 / 18:57,,0.0
 "Unnamed (41.8796, -87.6242)",41.87956,-87.62417,6,0.4,3.1,4.5,6,0,0,0,0,Downtown Campus Connector 6,08:52 / 10:38 / 15:08,,0.0
-59th St & Kimbark / Lab School,41.78774,-87.59446,6,0.3,3.3,4.0,6,0,0,0,0,Midway Metra 4 / Apostolic/Drexel 1 / South 1,12:06 / 16:15 / 21:15,,0.0
+Ellis & 53rd St.,41.79907,-87.60054,5,0.3,3.9,4.8,4,0,1,0,0,53rd Street Express 3 / North 2,14:46 / 17:56 / 19:24,17:58 / 17:58 / 17:58,0.1
 "Unnamed (41.8823, -87.6267)",41.88231,-87.6267,6,0.3,3.0,3.7,6,0,0,0,0,Downtown Campus Connector 6,11:49 / 13:20 / 14:22,,0.0
 S. Hyde Park Blvd/55th Street,41.79529,-87.58397,5,0.3,3.2,4.0,5,0,0,0,0,East 5,16:30 / 16:56 / 21:16,,0.0

@@ -1,4 +1,5 @@
 entry,item,title,status,first line
+DC-033,,"arrivals.csv's first rotation (40 MB, about Dec 8 to 10) would have relabeled every bus change and cut the weekly findings and learned.json to the rows since the rotation (fixed before it happened)",fixed before it happened,"Found on 2026-12-01 while checking what was left from Nov 30 (""Next: arrivals.csv rotates at 40 MB ~Dec 8-10"
 DC-032,,"Checkup 2026-11-30: healthy through Thanksgiving Break; the data repo's sync chain (the outside watchdog) stopped 5 days on a run GitHub left queued (fixed; the collect chain guarded too); a parked bus raised a false alarm, two backstops in lockstep left 98 s, break days went unchecked (all fixed); the timetable does not expire on Dec 1",,"Owner (2026-11-30): ""Run a data collection check and revise goal files accordingly along with data breakdown."" This"
 DC-032,1,"Collector: healthy, no gap that lost a row.",,
 DC-032,2,"DC-028's hold had its first real test, and bridged a 61-minute queue.",,Wed Nov 25 the 7:07 AM run
@@ -11,7 +12,7 @@ DC-032,9,"Sat Nov 28: two cron backstops in lockstep, 98 s without a logger, no 
 DC-032,10,"Wed Nov 25: a bus parked at a stop raised ""the detector may be broken"" (false alarm, fixed `2cf7deb4`).","false alarm, fixed `2cf7deb4`",
 DC-032,11,"Break and holiday days skipped every data check, not only the ones that cry wolf (fixed `42cbad07`).",fixed `42cbad07`,health.py
 DC-032,12,The rest.,,
-DC-032,13,For the owner.,,Cancel sync run `45636422735` in the data repo's Actions tab (item 7). Still open from before:
+DC-032,13,For the owner.,,"Cancel sync run `45636422735` in the data repo's Actions tab (item 7; Dec 1: GitHub cannot cancel it, owner: leave it). Still open from before:"
 DC-031,,"Passio fills about half its trip update times with the previous stop's time + 2 s since Oct 27, 5:38 PM (Passio's side; app fixed 2026-11-20); the same change left the stop just ahead out of many updates, so fewer arrivals have a Passio time (not a collector error)",not a collector error,"Owner (2026-11-20): ""The upcoming arrivals seem to be broken when looking at individual routes ... Shouldn't each"
 DC-031,1,What Passio sends.,,"In one trip update (one vehicle, trip id and timestamp; entries in stop_sequence order),"
 DC-031,2,"Which predictions.csv rows are filler, and how scoring sets them apart.",,The collector logs what Passio

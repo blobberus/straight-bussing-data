@@ -1,17 +1,17 @@
 {
- "run_utc": "2026-12-01T07:55Z",
+ "run_utc": "2026-12-08T05:47Z",
  "data_from": "2026-10-10",
- "data_to": "2026-11-29",
- "days": 51,
- "train_to": "2026-11-22",
+ "data_to": "2026-12-06",
+ "days": 58,
+ "train_to": "2026-11-29",
  "test_days": [
-  "2026-11-23",
-  "2026-11-24",
-  "2026-11-25",
-  "2026-11-26",
-  "2026-11-27",
-  "2026-11-28",
-  "2026-11-29"
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
  ],
  "ready_signals": [],
  "readiness_rule": {
@@ -24,19 +24,19 @@
  },
  "transitions": {
   "leave": {
-   "shift_end": 323,
-   "feed_drop": 330,
-   "route_switch": 301,
-   "layover_swap": 314,
-   "break": 403,
+   "shift_end": 355,
+   "feed_drop": 387,
+   "route_switch": 348,
+   "layover_swap": 380,
+   "break": 471,
    "unknown": 1
   },
   "add": {
-   "added_from_garage": 503,
-   "added_from_route": 274,
-   "layover_swap": 356,
-   "unknown": 166,
-   "added_from_break": 393
+   "added_from_garage": 575,
+   "added_from_route": 318,
+   "layover_swap": 428,
+   "unknown": 186,
+   "added_from_break": 456
   }
  },
  "end_of_service_source": "rebuilt this run",
@@ -51,32 +51,32 @@
    "display"
   ],
   "failed": {},
-  "active": 145
+  "active": 142
  },
  "service_seen": {
   "file": "findings/service_seen/service_seen.json",
   "from": "2026-10-10",
-  "to": "2026-11-20",
-  "days": 42,
+  "to": "2026-12-06",
+  "days": 49,
   "lines": 14,
-  "transitions": 40,
-  "valid_until": "2027-01-04"
+  "transitions": 44,
+  "valid_until": "2027-01-20"
  },
  "hidden_buses": {
   "file": "findings/hidden_buses/hidden_buses.csv",
-  "rules": "main@ecec1cc",
-  "days": 51,
+  "rules": "main@8a22771",
+  "days": 58,
   "from": "2026-10-10",
-  "to": "2026-11-29",
+  "to": "2026-12-06",
   "not_replayed": [],
   "all_days_replayed": true,
   "episodes": {
-   "off_route": 1678,
-   "idle": 177,
-   "gone": 266,
-   "held": 249,
-   "transitioning": 452,
-   "not_operating": 56
+   "off_route": 1922,
+   "idle": 201,
+   "gone": 300,
+   "held": 277,
+   "transitioning": 511,
+   "not_operating": 67
   }
  }
 }
