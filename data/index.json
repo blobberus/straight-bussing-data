@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-07 23:34",
+ "synced": "2026-12-08 00:26",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 183681,
- "newest": "2026-12-07 17:27:26",
+ "rows": 183948,
+ "newest": "2026-12-07 18:07:45",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3462,11 +3462,11 @@
   },
   {
    "day": "2026-12-07",
-   "rows": 2833,
+   "rows": 3100,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-07/53rd-street-express.csv",
-     "rows": 406,
+     "rows": 430,
      "route_id": "4346"
     },
     "Apostolic": {
@@ -3476,17 +3476,17 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-07/apostolic-drexel.csv",
-     "rows": 376,
+     "rows": 430,
      "route_id": "6126"
     },
     "Central": {
      "file": "data/arrivals/2026-12-07/central.csv",
-     "rows": 20,
+     "rows": 34,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-07/downtown-campus-connector.csv",
-     "rows": 470,
+     "rows": 498,
      "route_id": "5704"
     },
     "Drexel": {
@@ -3496,37 +3496,37 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-07/east.csv",
-     "rows": 39,
+     "rows": 58,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-07/friend-center-metra.csv",
-     "rows": 300,
+     "rows": 313,
      "route_id": "5700"
     },
     "Midway Metra": {
      "file": "data/arrivals/2026-12-07/midway-metra.csv",
-     "rows": 369,
+     "rows": 417,
      "route_id": "5703"
     },
     "North": {
      "file": "data/arrivals/2026-12-07/north.csv",
-     "rows": 20,
+     "rows": 32,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
      "file": "data/arrivals/2026-12-07/red-line-arts-block.csv",
-     "rows": 388,
+     "rows": 424,
      "route_id": "5699"
     },
     "Regents Express": {
      "file": "data/arrivals/2026-12-07/regents-express.csv",
-     "rows": 3,
+     "rows": 10,
      "route_id": "5715"
     },
     "South": {
      "file": "data/arrivals/2026-12-07/south.csv",
-     "rows": 33,
+     "rows": 45,
      "route_id": "1076"
     }
    }
