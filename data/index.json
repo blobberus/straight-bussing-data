@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-09 23:01",
+ "synced": "2026-12-09 23:26",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 192532,
- "newest": "2026-12-09 16:35:40",
+ "rows": 192728,
+ "newest": "2026-12-09 17:06:50",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3604,11 +3604,11 @@
   },
   {
    "day": "2026-12-09",
-   "rows": 2619,
+   "rows": 2815,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-09/53rd-street-express.csv",
-     "rows": 393,
+     "rows": 413,
      "route_id": "4346"
     },
     "Apostolic": {
@@ -3618,17 +3618,17 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-09/apostolic-drexel.csv",
-     "rows": 301,
+     "rows": 324,
      "route_id": "6126"
     },
     "Central": {
      "file": "data/arrivals/2026-12-09/central.csv",
-     "rows": 23,
+     "rows": 50,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-09/downtown-campus-connector.csv",
-     "rows": 425,
+     "rows": 445,
      "route_id": "5704"
     },
     "Drexel": {
@@ -3638,32 +3638,32 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-09/east.csv",
-     "rows": 12,
+     "rows": 24,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-09/friend-center-metra.csv",
-     "rows": 277,
+     "rows": 290,
      "route_id": "5700"
     },
     "Midway Metra": {
      "file": "data/arrivals/2026-12-09/midway-metra.csv",
-     "rows": 294,
+     "rows": 342,
      "route_id": "5703"
     },
     "North": {
      "file": "data/arrivals/2026-12-09/north.csv",
-     "rows": 12,
+     "rows": 19,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
      "file": "data/arrivals/2026-12-09/red-line-arts-block.csv",
-     "rows": 394,
+     "rows": 406,
      "route_id": "5699"
     },
     "South": {
      "file": "data/arrivals/2026-12-09/south.csv",
-     "rows": 15,
+     "rows": 29,
      "route_id": "1076"
     }
    }

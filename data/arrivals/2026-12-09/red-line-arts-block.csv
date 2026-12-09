@@ -393,3 +393,15 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796855021,2026-12-09T22:23:41Z,2026-12-09 16:23:41,2,16,983,5699,Red Line/Arts Block,690516,12648,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
 1796855217,2026-12-09T22:26:57Z,2026-12-09 16:26:57,2,16,986,5699,Red Line/Arts Block,690516,12648,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,0,1796855025,183,transition
 1796855299,2026-12-09T22:28:19Z,2026-12-09 16:28:19,2,16,988,5699,Red Line/Arts Block,690516,12648,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,161393,617.7,1796855217,82,7.53,,1796855027,206,transition
+1796855455,2026-12-09T22:30:55Z,2026-12-09 16:30:55,2,16,990,5699,Red Line/Arts Block,,4315,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
+1796855544,2026-12-09T22:32:24Z,2026-12-09 16:32:24,2,16,992,5699,Red Line/Arts Block,,4315,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
+1796855660,2026-12-09T22:34:20Z,2026-12-09 16:34:20,2,16,994,5699,Red Line/Arts Block,,4315,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
+1796855838,2026-12-09T22:37:18Z,2026-12-09 16:37:18,2,16,997,5699,Red Line/Arts Block,,4315,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
+1796855941,2026-12-09T22:39:01Z,2026-12-09 16:39:01,2,16,999,5699,Red Line/Arts Block,,4315,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,,,,,,,,,gps
+1796856008,2026-12-09T22:40:08Z,2026-12-09 16:40:08,2,16,1000,5699,Red Line/Arts Block,690516,12648,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,67602,323.9,1796855299,709,0.46,0,1796855365,229,pass
+1796856018,2026-12-09T22:40:18Z,2026-12-09 16:40:18,2,16,1000,5699,Red Line/Arts Block,,4315,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,,,,gps
+1796856128,2026-12-09T22:42:08Z,2026-12-09 16:42:08,2,16,1002,5699,Red Line/Arts Block,690516,12648,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,69624,629.6,1796856008,120,5.25,0,1796855371,219,transition
+1796856171,2026-12-09T22:42:51Z,2026-12-09 16:42:51,2,16,1002,5699,Red Line/Arts Block,,4315,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
+1796856216,2026-12-09T22:43:36Z,2026-12-09 16:43:36,2,16,1003,5699,Red Line/Arts Block,690516,12648,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,161392,464.2,1796856128,88,5.28,0,1796856026,189,transition
+1796856337,2026-12-09T22:45:37Z,2026-12-09 16:45:37,2,16,1005,5699,Red Line/Arts Block,,4315,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,,,,,,,,,gps
+1796856434,2026-12-09T22:47:14Z,2026-12-09 16:47:14,2,16,1007,5699,Red Line/Arts Block,690516,12648,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
