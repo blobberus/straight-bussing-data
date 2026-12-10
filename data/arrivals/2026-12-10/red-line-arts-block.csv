@@ -286,11 +286,28 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1796929627,2026-12-10T19:07:07Z,2026-12-10 13:07:07,3,13,787,5699,Red Line/Arts Block,,4313,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,,,,gps
 1796929805,2026-12-10T19:10:05Z,2026-12-10 13:10:05,3,13,790,5699,Red Line/Arts Block,,4313,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
 1796929862,2026-12-10T19:11:02Z,2026-12-10 13:11:02,3,13,791,5699,Red Line/Arts Block,,4313,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,,,,,,,,,gps
-1796930365,2026-12-10T19:19:25Z,2026-12-10 13:19:25,3,13,799,5699,Red Line/Arts Block,,4313,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
-1796930418,2026-12-10T19:20:18Z,2026-12-10 13:20:18,3,13,800,5699,Red Line/Arts Block,,4313,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
-1796930478,2026-12-10T19:21:18Z,2026-12-10 13:21:18,3,13,801,5699,Red Line/Arts Block,,4313,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
-1796930775,2026-12-10T19:26:15Z,2026-12-10 13:26:15,3,13,806,5699,Red Line/Arts Block,,4313,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
-1796930872,2026-12-10T19:27:52Z,2026-12-10 13:27:52,3,13,807,5699,Red Line/Arts Block,,4313,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
-1796930977,2026-12-10T19:29:37Z,2026-12-10 13:29:37,3,13,809,5699,Red Line/Arts Block,,4313,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
-1796931158,2026-12-10T19:32:38Z,2026-12-10 13:32:38,3,13,812,5699,Red Line/Arts Block,,4313,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
-1796931259,2026-12-10T19:34:19Z,2026-12-10 13:34:19,3,13,814,5699,Red Line/Arts Block,,4313,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,,,,,,,,,gps
+1796930365,2026-12-10T19:19:25Z,2026-12-10 13:19:25,3,13,799,5699,Red Line/Arts Block,690497,4313,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
+1796930418,2026-12-10T19:20:18Z,2026-12-10 13:20:18,3,13,800,5699,Red Line/Arts Block,690497,4313,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
+1796930478,2026-12-10T19:21:18Z,2026-12-10 13:21:18,3,13,801,5699,Red Line/Arts Block,690497,4313,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
+1796930775,2026-12-10T19:26:15Z,2026-12-10 13:26:15,3,13,806,5699,Red Line/Arts Block,690497,4313,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
+1796930874,2026-12-10T19:27:54Z,2026-12-10 13:27:54,3,13,807,5699,Red Line/Arts Block,690497,4313,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,0,1796930777,179,pass
+1796930977,2026-12-10T19:29:37Z,2026-12-10 13:29:37,3,13,809,5699,Red Line/Arts Block,690497,4313,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,161393,617.7,1796930874,103,6.0,45,1796930827,152,pass
+1796931158,2026-12-10T19:32:38Z,2026-12-10 13:32:38,3,13,812,5699,Red Line/Arts Block,690497,4313,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,67602,323.9,1796930977,181,2.38,0,1796930891,274,pass
+1796931259,2026-12-10T19:34:19Z,2026-12-10 13:34:19,3,13,814,5699,Red Line/Arts Block,690497,4313,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,69624,629.6,1796931158,101,6.23,0,1796930893,375,pass
+1796931338,2026-12-10T19:35:38Z,2026-12-10 13:35:38,3,13,815,5699,Red Line/Arts Block,690497,4313,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,161392,464.2,1796931259,79,5.88,0,1796931375,240,pass
+1796931482,2026-12-10T19:38:02Z,2026-12-10 13:38:02,3,13,818,5699,Red Line/Arts Block,,4313,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
+1796931550,2026-12-10T19:39:10Z,2026-12-10 13:39:10,3,13,819,5699,Red Line/Arts Block,,4313,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,,,,,,,,,gps
+1796932090,2026-12-10T19:48:10Z,2026-12-10 13:48:10,3,13,828,5699,Red Line/Arts Block,,4313,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
+1796932115,2026-12-10T19:48:35Z,2026-12-10 13:48:35,3,13,828,5699,Red Line/Arts Block,,4313,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
+1796932199,2026-12-10T19:49:59Z,2026-12-10 13:49:59,3,13,829,5699,Red Line/Arts Block,,4313,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
+1796932397,2026-12-10T19:53:17Z,2026-12-10 13:53:17,3,13,833,5699,Red Line/Arts Block,,4313,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
+1796932493,2026-12-10T19:54:53Z,2026-12-10 13:54:53,3,13,834,5699,Red Line/Arts Block,,4313,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
+1796932804,2026-12-10T20:00:04Z,2026-12-10 14:00:04,3,14,840,5699,Red Line/Arts Block,672392,4315,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
+1796932869,2026-12-10T20:01:09Z,2026-12-10 14:01:09,3,14,841,5699,Red Line/Arts Block,672392,4315,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
+1796932918,2026-12-10T20:01:58Z,2026-12-10 14:01:58,3,14,841,5699,Red Line/Arts Block,672392,4315,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
+1796933177,2026-12-10T20:06:17Z,2026-12-10 14:06:17,3,14,846,5699,Red Line/Arts Block,672392,4315,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
+1796933240,2026-12-10T20:07:20Z,2026-12-10 14:07:20,3,14,847,5699,Red Line/Arts Block,672392,4315,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
+1796933324,2026-12-10T20:08:44Z,2026-12-10 14:08:44,3,14,848,5699,Red Line/Arts Block,672392,4315,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
+1796933490,2026-12-10T20:11:30Z,2026-12-10 14:11:30,3,14,851,5699,Red Line/Arts Block,672392,4315,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
+1796933598,2026-12-10T20:13:18Z,2026-12-10 14:13:18,3,14,853,5699,Red Line/Arts Block,,4315,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,,,,,,,,,gps
+1796933678,2026-12-10T20:14:38Z,2026-12-10 14:14:38,3,14,854,5699,Red Line/Arts Block,,4315,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,,,,gps
