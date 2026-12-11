@@ -1,0 +1,5 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1797031482,2026-12-11T23:24:42Z,2026-12-11 17:24:42,4,17,1044,5715,Regents Express,524063,12646,8599,57th St. & Metra (NB),South Stony Island Avenue,41.79139,-87.58659,1,,,,,,0,1797031409,178,transition
+1797031530,2026-12-11T23:25:30Z,2026-12-11 17:25:30,4,17,1045,5715,Regents Express,524063,12646,72572,E 56th St & S Cornell Ave (SW Corner),East 56th Street,41.79338,-87.58544,2,8599,315.7,1797031482,48,6.58,0,1797031503,167,transition
+1797031560,2026-12-11T23:26:00Z,2026-12-11 17:26:00,4,17,1046,5715,Regents Express,524063,12646,72573,E 56th St & S Hyde Park Blvd (SW Corner),South Hyde Park Boulevard,41.7934,-87.58396,3,72572,121.2,1797031530,30,4.04,0,1797031534,197,transition
+1797031675,2026-12-11T23:27:55Z,2026-12-11 17:27:55,4,17,1047,5715,Regents Express,524063,12646,8657,Shoreland Building,South Shore Drive,41.79615,-87.58081,4,72573,558.3,1797031560,115,4.86,0,1797031684,183,transition
