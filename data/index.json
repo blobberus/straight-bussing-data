@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-11 00:53",
+ "synced": "2026-12-11 01:19",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 197795,
- "newest": "2026-12-10 18:28:17",
+ "rows": 198007,
+ "newest": "2026-12-10 19:08:33",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3675,7 +3675,7 @@
   },
   {
    "day": "2026-12-10",
-   "rows": 3334,
+   "rows": 3546,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-10/53rd-street-express.csv",
@@ -3689,17 +3689,17 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-10/apostolic-drexel.csv",
-     "rows": 478,
+     "rows": 533,
      "route_id": "6126"
     },
     "Central": {
      "file": "data/arrivals/2026-12-10/central.csv",
-     "rows": 53,
+     "rows": 59,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-10/downtown-campus-connector.csv",
-     "rows": 516,
+     "rows": 538,
      "route_id": "5704"
     },
     "Drexel": {
@@ -3709,37 +3709,37 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-10/east.csv",
-     "rows": 65,
+     "rows": 84,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-10/friend-center-metra.csv",
-     "rows": 311,
+     "rows": 323,
      "route_id": "5700"
     },
     "Midway Metra": {
      "file": "data/arrivals/2026-12-10/midway-metra.csv",
-     "rows": 445,
+     "rows": 478,
      "route_id": "5703"
     },
     "North": {
      "file": "data/arrivals/2026-12-10/north.csv",
-     "rows": 35,
+     "rows": 46,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
      "file": "data/arrivals/2026-12-10/red-line-arts-block.csv",
-     "rows": 474,
+     "rows": 504,
      "route_id": "5699"
     },
     "Regents Express": {
      "file": "data/arrivals/2026-12-10/regents-express.csv",
-     "rows": 19,
+     "rows": 27,
      "route_id": "5715"
     },
     "South": {
      "file": "data/arrivals/2026-12-10/south.csv",
-     "rows": 50,
+     "rows": 66,
      "route_id": "1076"
     }
    }
