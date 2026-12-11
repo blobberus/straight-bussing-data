@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-11 06:28",
+ "synced": "2026-12-11 11:40",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 199019,
- "newest": "2026-12-11 00:00:18",
+ "rows": 199059,
+ "newest": "2026-12-11 05:37:49",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3741,6 +3741,27 @@
      "file": "data/arrivals/2026-12-10/south.csv",
      "rows": 181,
      "route_id": "1076"
+    }
+   }
+  },
+  {
+   "day": "2026-12-11",
+   "rows": 40,
+   "routes": {
+    "Apostolic": {
+     "file": "data/arrivals/2026-12-11/apostolic.csv",
+     "rows": 10,
+     "route_id": "5702"
+    },
+    "Drexel": {
+     "file": "data/arrivals/2026-12-11/drexel.csv",
+     "rows": 11,
+     "route_id": "5701"
+    },
+    "Friend Center/Metra": {
+     "file": "data/arrivals/2026-12-11/friend-center-metra.csv",
+     "rows": 19,
+     "route_id": "5700"
     }
    }
   }
