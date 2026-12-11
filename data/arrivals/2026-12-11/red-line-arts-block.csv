@@ -320,3 +320,5 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797018168,2026-12-11T19:42:48Z,2026-12-11 13:42:48,4,13,822,5699,Red Line/Arts Block,,4318,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
 1797018283,2026-12-11T19:44:43Z,2026-12-11 13:44:43,4,13,824,5699,Red Line/Arts Block,,4318,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
 1797018452,2026-12-11T19:47:32Z,2026-12-11 13:47:32,4,13,827,5699,Red Line/Arts Block,,4318,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
+1797021896,2026-12-11T20:44:56Z,2026-12-11 14:44:56,4,14,884,5699,Red Line/Arts Block,690515,4315,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,28,,,pass
+1797021974,2026-12-11T20:46:14Z,2026-12-11 14:46:14,4,14,886,5699,Red Line/Arts Block,690515,4315,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,138836,286.7,1797021896,78,5.73,0,1797022187,213,pass
