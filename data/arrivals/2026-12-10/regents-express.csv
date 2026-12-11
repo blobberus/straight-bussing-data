@@ -1,2 +1,8 @@
 epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
-1796943392,2026-12-10T22:56:32Z,2026-12-10 16:56:32,3,16,1016,5715,Regents Express,524063,12644,8643,Law School (N),East 60th Street,41.78589,-87.59906,0,,,,,,,,,proximity
+1796943392,2026-12-10T22:56:32Z,2026-12-10 16:56:32,3,16,1016,5715,Regents Express,524063,12644,8643,Law School (N),East 60th Street,41.78589,-87.59906,0,,,,,,1354,,,proximity
+1796945023,2026-12-10T23:23:43Z,2026-12-10 17:23:43,3,17,1043,5715,Regents Express,524063,12644,8599,57th St. & Metra (NB),South Stony Island Avenue,41.79139,-87.58659,1,,,,,,39,1796944970,204,proximity
+1796945120,2026-12-10T23:25:20Z,2026-12-10 17:25:20,3,17,1045,5715,Regents Express,524063,12644,72572,E 56th St & S Cornell Ave (SW Corner),East 56th Street,41.79338,-87.58544,2,8599,315.7,1796945023,97,5.44,0,1796945061,175,transition
+1796945149,2026-12-10T23:25:49Z,2026-12-10 17:25:49,3,17,1045,5715,Regents Express,524063,12644,72573,E 56th St & S Hyde Park Blvd (SW Corner),South Hyde Park Boulevard,41.7934,-87.58396,3,72572,121.2,1796945120,29,4.18,0,1796945085,204,transition
+1796945235,2026-12-10T23:27:15Z,2026-12-10 17:27:15,3,17,1047,5715,Regents Express,524063,12644,8657,Shoreland Building,South Shore Drive,41.79615,-87.58081,4,72573,558.3,1796945149,86,6.49,0,1796945245,163,transition
+1796945913,2026-12-10T23:38:33Z,2026-12-10 17:38:33,3,17,1058,5715,Regents Express,524063,12644,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,6,8657,3691.1,1796945235,678,5.44,0,1796945976,211,pass
+1796946132,2026-12-10T23:42:12Z,2026-12-10 17:42:12,3,17,1062,5715,Regents Express,524063,12644,8643,Law School (N),East 60th Street,41.78589,-87.59906,7,8633,907.7,1796945913,219,4.14,0,1796945987,235,transition
