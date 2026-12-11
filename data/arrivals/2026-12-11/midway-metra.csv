@@ -1,0 +1,3 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1796990481,2026-12-11T12:01:21Z,2026-12-11 06:01:21,4,6,361,5703,Midway Metra,501528,4315,8658,59th St & Metra,East 59th Street,41.78792,-87.5888,1,,,,,,0,,,pass
+1796990568,2026-12-11T12:02:48Z,2026-12-11 06:02:48,4,6,362,5703,Midway Metra,501529,4315,8607,59th St & Kimbark / Lab School,East 59th Street,41.78786,-87.59451,2,,,,,,,,,transition
