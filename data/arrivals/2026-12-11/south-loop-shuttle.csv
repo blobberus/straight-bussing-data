@@ -6,3 +6,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797043940,2026-12-12T02:52:20Z,2026-12-11 20:52:20,4,20,1252,5716,South Loop Shuttle,501795,12648,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,0,,,pass
 1797044648,2026-12-12T03:04:08Z,2026-12-11 21:04:08,4,21,1264,5716,South Loop Shuttle,501796,12648,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,,,,,,,1797044557,711,transition
 1797044648,2026-12-12T03:04:08Z,2026-12-11 21:04:08,4,21,1264,5716,South Loop Shuttle,501796,12648,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,,,,,,0,1797046892,711,pass
+1797049411,2026-12-12T04:23:31Z,2026-12-11 22:23:31,4,22,1343,5716,South Loop Shuttle,501797,12648,8621,Roosevelt CTA Station,3 East Roosevelt Road,41.86732,-87.62707,2,,,,,,,1797049400,179,transition
