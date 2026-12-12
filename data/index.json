@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-12 01:00",
+ "synced": "2026-12-12 01:51",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 202142,
- "newest": "2026-12-11 18:50:49",
+ "rows": 202312,
+ "newest": "2026-12-11 19:31:12",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3746,7 +3746,7 @@
   },
   {
    "day": "2026-12-11",
-   "rows": 3123,
+   "rows": 3293,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-11/53rd-street-express.csv",
@@ -3760,17 +3760,17 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-11/apostolic-drexel.csv",
-     "rows": 412,
+     "rows": 448,
      "route_id": "6126"
     },
     "Central": {
      "file": "data/arrivals/2026-12-11/central.csv",
-     "rows": 83,
+     "rows": 99,
      "route_id": "1078"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-11/downtown-campus-connector.csv",
-     "rows": 409,
+     "rows": 423,
      "route_id": "5704"
     },
     "Drexel": {
@@ -3780,42 +3780,42 @@
     },
     "East": {
      "file": "data/arrivals/2026-12-11/east.csv",
-     "rows": 72,
+     "rows": 92,
      "route_id": "1077"
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-11/friend-center-metra.csv",
-     "rows": 336,
+     "rows": 350,
      "route_id": "5700"
     },
     "Midway Metra": {
      "file": "data/arrivals/2026-12-11/midway-metra.csv",
-     "rows": 443,
+     "rows": 447,
      "route_id": "5703"
     },
     "North": {
      "file": "data/arrivals/2026-12-11/north.csv",
-     "rows": 41,
+     "rows": 50,
      "route_id": "1075"
     },
     "Red Line/Arts Block": {
      "file": "data/arrivals/2026-12-11/red-line-arts-block.csv",
-     "rows": 492,
+     "rows": 520,
      "route_id": "5699"
     },
     "Regents Express": {
      "file": "data/arrivals/2026-12-11/regents-express.csv",
-     "rows": 21,
+     "rows": 32,
      "route_id": "5715"
     },
     "South": {
      "file": "data/arrivals/2026-12-11/south.csv",
-     "rows": 82,
+     "rows": 99,
      "route_id": "1076"
     },
     "South Loop Shuttle": {
      "file": "data/arrivals/2026-12-11/south-loop-shuttle.csv",
-     "rows": 3,
+     "rows": 4,
      "route_id": "5716"
     }
    }
