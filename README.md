@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-12 06:30 UTC · 203,173 arrivals · 65 service days · newest arrival 2026-12-12 00:02:32 (Chicago time)_
+_Last sync: 2026-12-12 06:56 UTC · 203,176 arrivals · 65 service days · newest arrival 2026-12-12 00:46:26 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-11 | 4,154 | 14 | [data/arrivals/2026-12-11/](data/arrivals/2026-12-11) |
+| 2026-12-11 | 4,157 | 14 | [data/arrivals/2026-12-11/](data/arrivals/2026-12-11) |
 | 2026-12-10 | 4,558 | 13 | [data/arrivals/2026-12-10/](data/arrivals/2026-12-10) |
 | 2026-12-09 | 4,548 | 13 | [data/arrivals/2026-12-09/](data/arrivals/2026-12-09) |
 | 2026-12-08 | 4,649 | 13 | [data/arrivals/2026-12-08/](data/arrivals/2026-12-08) |
@@ -77,5 +77,5 @@ Routes on 2026-12-11:
 | Drexel | 112 | [drexel.csv](data/arrivals/2026-12-11/drexel.csv) |
 | North | 111 | [north.csv](data/arrivals/2026-12-11/north.csv) |
 | Regents Express | 54 | [regents-express.csv](data/arrivals/2026-12-11/regents-express.csv) |
-| South Loop Shuttle | 14 | [south-loop-shuttle.csv](data/arrivals/2026-12-11/south-loop-shuttle.csv) |
+| South Loop Shuttle | 17 | [south-loop-shuttle.csv](data/arrivals/2026-12-11/south-loop-shuttle.csv) |
 <!-- SYNC:END -->

@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-12 06:30",
+ "synced": "2026-12-12 06:56",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 203173,
- "newest": "2026-12-12 00:02:32",
+ "rows": 203176,
+ "newest": "2026-12-12 00:46:26",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3746,7 +3746,7 @@
   },
   {
    "day": "2026-12-11",
-   "rows": 4154,
+   "rows": 4157,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-11/53rd-street-express.csv",
@@ -3815,7 +3815,7 @@
     },
     "South Loop Shuttle": {
      "file": "data/arrivals/2026-12-11/south-loop-shuttle.csv",
-     "rows": 14,
+     "rows": 17,
      "route_id": "5716"
     }
    }
