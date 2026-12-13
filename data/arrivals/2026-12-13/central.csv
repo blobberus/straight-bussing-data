@@ -1,0 +1,5 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1797198484,2026-12-13T21:48:04Z,2026-12-13 15:48:04,6,15,948,1078,Central,540736,4328,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,,,,gps
+1797199712,2026-12-13T22:08:32Z,2026-12-13 16:08:32,6,16,968,1078,Central,501716,4328,8584,Keller Center WB,East 60th Street,41.78611,-87.59405,4,,,,,,0,,,transition
+1797199776,2026-12-13T22:09:36Z,2026-12-13 16:09:36,6,16,969,1078,Central,501716,4328,8644,Burton-Judson Courts (NE Corner),East 60th Street,41.78599,-87.60102,5,8584,590.5,1797199712,64,9.23,46,,,transition
+1797199889,2026-12-13T22:11:29Z,2026-12-13 16:11:29,6,16,971,1078,Central,501716,4328,8597,Levi Hall (E),South Ellis Avenue,41.7895,-87.6012,6,8644,413.5,1797199776,113,6.17,0,,,transition

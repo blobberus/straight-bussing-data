@@ -1,0 +1,6 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1797199273,2026-12-13T22:01:13Z,2026-12-13 16:01:13,6,16,961,1075,North,501582,12644,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,6,,,proximity
+1797199319,2026-12-13T22:01:59Z,2026-12-13 16:01:59,6,16,961,1075,North,501582,12644,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,8579,133.6,1797199273,46,3.34,0,1797200471,214,transition
+1797199386,2026-12-13T22:03:06Z,2026-12-13 16:03:06,6,16,963,1075,North,501582,12644,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8633,336.0,1797199319,67,5.01,0,1797200556,207,transition
+1797199418,2026-12-13T22:03:38Z,2026-12-13 16:03:38,6,16,963,1075,North,501582,12644,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,8634,132.5,1797199386,32,4.14,23,1797200558,239,transition
+1797199567,2026-12-13T22:06:07Z,2026-12-13 16:06:07,6,16,966,1075,North,501582,12644,140008,S. Drexel Ave & E 53rd St,5327 South Drexel Avenue,41.79853,-87.60374,4,8635,685.0,1797199418,149,5.44,0,1797199582,188,transition
