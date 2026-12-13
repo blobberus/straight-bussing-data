@@ -5,5 +5,10 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797127701,2026-12-13T02:08:21Z,2026-12-12 20:08:21,5,20,1208,5716,South Loop Shuttle,501794,4313,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,141882,792.4,1797127574,127,6.24,0,,,pass
 1797128975,2026-12-13T02:29:35Z,2026-12-12 20:29:35,5,20,1229,5716,South Loop Shuttle,,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,,,,gps
 1797129937,2026-12-13T02:45:37Z,2026-12-12 20:45:37,5,20,1245,5716,South Loop Shuttle,,4313,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,,,,gps
-1797131628,2026-12-13T03:13:48Z,2026-12-12 21:13:48,5,21,1273,5716,South Loop Shuttle,,4313,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,,,,gps
-1797131785,2026-12-13T03:16:25Z,2026-12-12 21:16:25,5,21,1276,5716,South Loop Shuttle,,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,,,,gps
+1797131628,2026-12-13T03:13:48Z,2026-12-12 21:13:48,5,21,1273,5716,South Loop Shuttle,501794,4313,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,0,,,pass
+1797131785,2026-12-13T03:16:25Z,2026-12-12 21:16:25,5,21,1276,5716,South Loop Shuttle,501794,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,,,,gps
+1797132715,2026-12-13T03:31:55Z,2026-12-12 21:31:55,5,21,1291,5716,South Loop Shuttle,501794,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,,,,proximity
+1797133690,2026-12-13T03:48:10Z,2026-12-12 21:48:10,5,21,1308,5716,South Loop Shuttle,501796,4328,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,,,,gps
+1797133899,2026-12-13T03:51:39Z,2026-12-12 21:51:39,5,21,1311,5716,South Loop Shuttle,501796,4328,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,0,,,transition
+1797134609,2026-12-13T04:03:29Z,2026-12-12 22:03:29,5,22,1323,5716,South Loop Shuttle,501797,4328,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,,,,,,15,,,proximity
+1797134628,2026-12-13T04:03:48Z,2026-12-12 22:03:48,5,22,1323,5716,South Loop Shuttle,501797,4328,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,8619,36.3,1797134609,19,9.06,0,1797136891,176,pass

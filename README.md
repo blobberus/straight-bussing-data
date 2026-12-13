@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-13 04:08 UTC · 203,673 arrivals · 66 service days · newest arrival 2026-12-12 21:46:32 (Chicago time)_
+_Last sync: 2026-12-13 04:34 UTC · 203,718 arrivals · 66 service days · newest arrival 2026-12-12 22:22:31 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-12 | 497 | 5 | [data/arrivals/2026-12-12/](data/arrivals/2026-12-12) |
+| 2026-12-12 | 542 | 5 | [data/arrivals/2026-12-12/](data/arrivals/2026-12-12) |
 | 2026-12-11 | 4,157 | 14 | [data/arrivals/2026-12-11/](data/arrivals/2026-12-11) |
 | 2026-12-10 | 4,558 | 13 | [data/arrivals/2026-12-10/](data/arrivals/2026-12-10) |
 | 2026-12-09 | 4,548 | 13 | [data/arrivals/2026-12-09/](data/arrivals/2026-12-09) |
@@ -64,9 +64,9 @@ Routes on 2026-12-12:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| East | 154 | [east.csv](data/arrivals/2026-12-12/east.csv) |
+| East | 170 | [east.csv](data/arrivals/2026-12-12/east.csv) |
 | South | 146 | [south.csv](data/arrivals/2026-12-12/south.csv) |
-| Central | 120 | [central.csv](data/arrivals/2026-12-12/central.csv) |
-| North | 69 | [north.csv](data/arrivals/2026-12-12/north.csv) |
-| South Loop Shuttle | 8 | [south-loop-shuttle.csv](data/arrivals/2026-12-12/south-loop-shuttle.csv) |
+| Central | 136 | [central.csv](data/arrivals/2026-12-12/central.csv) |
+| North | 77 | [north.csv](data/arrivals/2026-12-12/north.csv) |
+| South Loop Shuttle | 13 | [south-loop-shuttle.csv](data/arrivals/2026-12-12/south-loop-shuttle.csv) |
 <!-- SYNC:END -->
