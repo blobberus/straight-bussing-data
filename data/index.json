@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-13 03:17",
+ "synced": "2026-12-13 04:08",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 203611,
- "newest": "2026-12-12 21:06:56",
+ "rows": 203673,
+ "newest": "2026-12-12 21:46:32",
  "cutoff_hour": 4,
  "days": [
   {
@@ -3822,31 +3822,31 @@
   },
   {
    "day": "2026-12-12",
-   "rows": 435,
+   "rows": 497,
    "routes": {
     "Central": {
      "file": "data/arrivals/2026-12-12/central.csv",
-     "rows": 98,
+     "rows": 120,
      "route_id": "1078"
     },
     "East": {
      "file": "data/arrivals/2026-12-12/east.csv",
-     "rows": 134,
+     "rows": 154,
      "route_id": "1077"
     },
     "North": {
      "file": "data/arrivals/2026-12-12/north.csv",
-     "rows": 62,
+     "rows": 69,
      "route_id": "1075"
     },
     "South": {
      "file": "data/arrivals/2026-12-12/south.csv",
-     "rows": 135,
+     "rows": 146,
      "route_id": "1076"
     },
     "South Loop Shuttle": {
      "file": "data/arrivals/2026-12-12/south-loop-shuttle.csv",
-     "rows": 6,
+     "rows": 8,
      "route_id": "5716"
     }
    }
