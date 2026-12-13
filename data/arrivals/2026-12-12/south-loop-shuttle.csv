@@ -10,5 +10,10 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797132715,2026-12-13T03:31:55Z,2026-12-12 21:31:55,5,21,1291,5716,South Loop Shuttle,501794,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,,,,proximity
 1797133690,2026-12-13T03:48:10Z,2026-12-12 21:48:10,5,21,1308,5716,South Loop Shuttle,501796,4328,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,,,,,,,,,gps
 1797133899,2026-12-13T03:51:39Z,2026-12-12 21:51:39,5,21,1311,5716,South Loop Shuttle,501796,4328,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,5,,,,,,0,,,transition
+1797134411,2026-12-13T04:00:11Z,2026-12-12 22:00:11,5,22,1320,5716,South Loop Shuttle,501797,4328,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,,,,gps
 1797134609,2026-12-13T04:03:29Z,2026-12-12 22:03:29,5,22,1323,5716,South Loop Shuttle,501797,4328,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,,,,,,15,,,proximity
 1797134628,2026-12-13T04:03:48Z,2026-12-12 22:03:48,5,22,1323,5716,South Loop Shuttle,501797,4328,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,3,8619,36.3,1797134609,19,9.06,0,1797136891,176,pass
+1797135947,2026-12-13T04:25:47Z,2026-12-12 22:25:47,5,22,1345,5716,South Loop Shuttle,501797,4328,8621,Roosevelt CTA Station,3 East Roosevelt Road,41.86732,-87.62707,2,,,,,,239,,,proximity
+1797137117,2026-12-13T04:45:17Z,2026-12-12 22:45:17,5,22,1365,5716,South Loop Shuttle,501797,4328,9593,International House,South Dorchester Avenue,41.78786,-87.59148,4,8621,11283.7,1797135947,1170,12.12,0,,,pass
+1797137288,2026-12-13T04:48:08Z,2026-12-12 22:48:08,5,22,1368,5716,South Loop Shuttle,501798,4328,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,704,1797133696,3600,proximity
+1797138166,2026-12-13T05:02:46Z,2026-12-12 23:02:46,5,23,1382,5716,South Loop Shuttle,501798,4328,8619,57th Street Metra Station (E),East 57th Street,41.79149,-87.58686,1,8579,939.2,1797137288,878,5.4,,1797138157,1096,transition
