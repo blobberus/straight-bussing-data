@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-15 04:45 UTC · 208,840 arrivals · 68 service days · newest arrival 2026-12-14 22:23:44 (Chicago time)_
+_Last sync: 2026-12-15 05:11 UTC · 208,928 arrivals · 68 service days · newest arrival 2026-12-14 23:06:12 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-14 | 4,249 | 12 | [data/arrivals/2026-12-14/](data/arrivals/2026-12-14) |
+| 2026-12-14 | 4,337 | 12 | [data/arrivals/2026-12-14/](data/arrivals/2026-12-14) |
 | 2026-12-13 | 716 | 4 | [data/arrivals/2026-12-13/](data/arrivals/2026-12-13) |
 | 2026-12-12 | 699 | 5 | [data/arrivals/2026-12-12/](data/arrivals/2026-12-12) |
 | 2026-12-11 | 4,157 | 14 | [data/arrivals/2026-12-11/](data/arrivals/2026-12-11) |
@@ -64,16 +64,16 @@ Routes on 2026-12-14:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| Downtown Campus Connector | 708 | [downtown-campus-connector.csv](data/arrivals/2026-12-14/downtown-campus-connector.csv) |
-| Apostolic/Drexel | 651 | [apostolic-drexel.csv](data/arrivals/2026-12-14/apostolic-drexel.csv) |
+| Downtown Campus Connector | 709 | [downtown-campus-connector.csv](data/arrivals/2026-12-14/downtown-campus-connector.csv) |
+| Apostolic/Drexel | 689 | [apostolic-drexel.csv](data/arrivals/2026-12-14/apostolic-drexel.csv) |
 | Red Line/Arts Block | 609 | [red-line-arts-block.csv](data/arrivals/2026-12-14/red-line-arts-block.csv) |
 | Midway Metra | 499 | [midway-metra.csv](data/arrivals/2026-12-14/midway-metra.csv) |
 | 53rd Street Express | 356 | [53rd-street-express.csv](data/arrivals/2026-12-14/53rd-street-express.csv) |
 | Friend Center/Metra | 350 | [friend-center-metra.csv](data/arrivals/2026-12-14/friend-center-metra.csv) |
 | Apostolic | 246 | [apostolic.csv](data/arrivals/2026-12-14/apostolic.csv) |
 | Drexel | 207 | [drexel.csv](data/arrivals/2026-12-14/drexel.csv) |
-| South | 193 | [south.csv](data/arrivals/2026-12-14/south.csv) |
-| Central | 178 | [central.csv](data/arrivals/2026-12-14/central.csv) |
-| East | 169 | [east.csv](data/arrivals/2026-12-14/east.csv) |
-| North | 83 | [north.csv](data/arrivals/2026-12-14/north.csv) |
+| South | 202 | [south.csv](data/arrivals/2026-12-14/south.csv) |
+| Central | 193 | [central.csv](data/arrivals/2026-12-14/central.csv) |
+| East | 186 | [east.csv](data/arrivals/2026-12-14/east.csv) |
+| North | 91 | [north.csv](data/arrivals/2026-12-14/north.csv) |
 <!-- SYNC:END -->
