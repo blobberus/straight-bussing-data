@@ -145,3 +145,9 @@ service_day,vehicle_id,label_route_id,label_route,driven_route_id,driven_route,s
 2026-12-04,4322,5700,Friend Center/Metra,6126,Apostolic/Drexel,2026-12-04 18:10:00,2026-12-04 19:20:00,40,15
 2026-12-04,4322,5700,Friend Center/Metra,6126,Apostolic/Drexel,2026-12-04 19:50:00,2026-12-04 20:20:00,30,5
 2026-12-04,4322,5700,Friend Center/Metra,6126,Apostolic/Drexel,2026-12-04 22:10:00,2026-12-04 23:40:00,50,11
+2026-12-09,4317,5700,Friend Center/Metra,6126,Apostolic/Drexel,2026-12-09 18:10:00,2026-12-09 20:20:00,100,23
+2026-12-09,4313,5703,Midway Metra,1078,Central,2026-12-09 19:10:00,2026-12-09 20:20:00,50,4
+2026-12-11,4315,5703,Midway Metra,5704,Downtown Campus Connector,2026-12-11 10:30:00,2026-12-11 11:20:00,50,0
+2026-12-11,12648,5699,Red Line/Arts Block,5704,Downtown Campus Connector,2026-12-11 12:10:00,2026-12-11 12:50:00,40,0
+2026-12-12,4313,5716,South Loop Shuttle,1075,North,2026-12-12 19:00:00,2026-12-12 19:30:00,30,1
+2026-12-12,4313,5716,South Loop Shuttle,1076,South,2026-12-12 20:30:00,2026-12-12 21:10:00,30,1

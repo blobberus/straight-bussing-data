@@ -1,481 +1,481 @@
 period,route_id,route,measure,value,baseline,ratio,excess,numerator,denominator,unit,events,days,days_over_high,days_over_medium,days_over_low,grade,data_from,data_to
-all,4346,53rd Street Express,double_logged_visits,0.03,0.066,0.453,-0.036,5,16773,arrival rows,5,40,4,4,4,,2026-10-08,2026-12-06
-all,5702,Apostolic,double_logged_visits,0.117,0.066,1.782,0.051,12,10236,arrival rows,12,40,8,8,8,,2026-10-08,2026-12-06
-all,6126,Apostolic/Drexel,double_logged_visits,0.027,0.066,0.406,-0.039,7,26224,arrival rows,7,40,5,6,6,,2026-10-08,2026-12-06
-all,1078,Central,double_logged_visits,0.022,0.066,0.333,-0.044,3,13681,arrival rows,3,60,3,3,3,,2026-10-08,2026-12-06
-all,5704,Downtown Campus Connector,double_logged_visits,0.183,0.066,2.787,0.118,39,21267,arrival rows,39,40,26,26,26,,2026-10-08,2026-12-06
-all,5701,Drexel,double_logged_visits,0.165,0.066,2.508,0.099,12,7270,arrival rows,12,40,10,10,10,,2026-10-08,2026-12-06
-all,1077,East,double_logged_visits,0.057,0.066,0.862,-0.009,7,12348,arrival rows,7,60,7,7,7,,2026-10-08,2026-12-06
-all,5700,Friend Center/Metra,double_logged_visits,0.015,0.066,0.224,-0.051,2,13589,arrival rows,2,40,2,2,2,,2026-10-08,2026-12-06
-all,5703,Midway Metra,double_logged_visits,0.028,0.066,0.43,-0.037,5,17659,arrival rows,5,40,5,5,5,,2026-10-08,2026-12-06
-all,1075,North,double_logged_visits,0.094,0.066,1.429,0.028,6,6382,arrival rows,6,60,5,5,5,,2026-10-08,2026-12-06
-all,5699,Red Line/Arts Block,double_logged_visits,0.027,0.066,0.406,-0.039,6,22441,arrival rows,6,42,5,5,5,,2026-10-08,2026-12-06
-all,5715,Regents Express,double_logged_visits,0.062,0.066,0.944,-0.004,1,1610,arrival rows,1,39,1,1,1,,2026-10-08,2026-12-06
-all,1076,South,double_logged_visits,0.101,0.066,1.535,0.035,11,10892,arrival rows,11,60,11,11,11,,2026-10-08,2026-12-06
-all,5716,South Loop Shuttle,double_logged_visits,0.63,0.066,9.578,0.564,3,476,arrival rows,3,18,1,1,1,,2026-10-08,2026-12-06
-all,ALL,All lines,double_logged_visits,0.066,0.066,1,0,119,180848,arrival rows,119,60,,,,,2026-10-08,2026-12-06
-all,4346,53rd Street Express,feed_skipped_stops,1.24,7.374,0.168,-6.134,208,16773,arrival rows,208,40,0,0,1,,2026-10-08,2026-12-06
-all,5702,Apostolic,feed_skipped_stops,3.068,7.374,0.416,-4.307,314,10236,arrival rows,314,40,1,1,2,,2026-10-08,2026-12-06
-all,6126,Apostolic/Drexel,feed_skipped_stops,4.393,7.374,0.596,-2.981,1152,26224,arrival rows,1152,40,2,4,4,,2026-10-08,2026-12-06
-all,1078,Central,feed_skipped_stops,4.905,7.374,0.665,-2.47,671,13681,arrival rows,671,60,3,4,8,,2026-10-08,2026-12-06
-all,5704,Downtown Campus Connector,feed_skipped_stops,12.715,7.374,1.724,5.34,2704,21267,arrival rows,2704,40,13,23,31,medium,2026-10-08,2026-12-06
-all,5701,Drexel,feed_skipped_stops,4.704,7.374,0.638,-2.67,342,7270,arrival rows,342,40,2,3,6,,2026-10-08,2026-12-06
-all,1077,East,feed_skipped_stops,6.058,7.374,0.821,-1.316,748,12348,arrival rows,748,60,5,11,15,,2026-10-08,2026-12-06
-all,5700,Friend Center/Metra,feed_skipped_stops,2.428,7.374,0.329,-4.946,330,13589,arrival rows,330,40,0,0,1,,2026-10-08,2026-12-06
-all,5703,Midway Metra,feed_skipped_stops,4.576,7.374,0.62,-2.799,808,17659,arrival rows,808,40,1,1,1,,2026-10-08,2026-12-06
-all,1075,North,feed_skipped_stops,3.51,7.374,0.476,-3.864,224,6382,arrival rows,224,60,2,4,9,,2026-10-08,2026-12-06
-all,5699,Red Line/Arts Block,feed_skipped_stops,7.633,7.374,1.035,0.259,1713,22441,arrival rows,1713,42,0,7,10,,2026-10-08,2026-12-06
-all,5715,Regents Express,feed_skipped_stops,14.534,7.374,1.971,7.16,234,1610,arrival rows,234,39,16,27,31,medium,2026-10-08,2026-12-06
-all,1076,South,feed_skipped_stops,34.346,7.374,4.658,26.972,3741,10892,arrival rows,3741,60,57,58,58,high,2026-10-08,2026-12-06
-all,5716,South Loop Shuttle,feed_skipped_stops,30.882,7.374,4.188,23.508,147,476,arrival rows,147,18,15,15,15,high,2026-10-08,2026-12-06
-all,ALL,All lines,feed_skipped_stops,7.374,7.374,1,0,13336,180848,arrival rows,13336,60,,,,,2026-10-08,2026-12-06
-all,4346,53rd Street Express,frozen_gps,0,0.168,0,-0.168,0,32183.2,bus-minutes under the line's label,0,39,0,0,0,,2026-10-10,2026-12-06
-all,5702,Apostolic,frozen_gps,0,0.168,0,-0.168,0,32102.5,bus-minutes under the line's label,0,38,0,0,0,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,frozen_gps,0.082,0.168,0.487,-0.086,57.9,70903.3,bus-minutes under the line's label,2,40,1,1,1,,2026-10-10,2026-12-06
-all,1078,Central,frozen_gps,0,0.168,0,-0.168,0,34053.1,bus-minutes under the line's label,0,58,0,0,0,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,frozen_gps,0.543,0.168,3.238,0.375,950.8,175119.3,bus-minutes under the line's label,16,39,5,5,5,low,2026-10-10,2026-12-06
-all,5701,Drexel,frozen_gps,0,0.168,0,-0.168,0,23066.5,bus-minutes under the line's label,0,38,0,0,0,,2026-10-10,2026-12-06
-all,1077,East,frozen_gps,0,0.168,0,-0.168,0,32522.7,bus-minutes under the line's label,0,58,0,0,0,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,frozen_gps,0,0.168,0,-0.168,0,35093.2,bus-minutes under the line's label,0,40,0,0,0,,2026-10-10,2026-12-06
-all,5703,Midway Metra,frozen_gps,0,0.168,0,-0.168,0,33163.1,bus-minutes under the line's label,0,39,0,0,0,,2026-10-10,2026-12-06
-all,1075,North,frozen_gps,0,0.168,0,-0.168,0,30472.2,bus-minutes under the line's label,0,58,0,0,0,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,frozen_gps,0,0.168,0,-0.168,0,59447.3,bus-minutes under the line's label,0,42,0,0,0,,2026-10-10,2026-12-06
-all,5715,Regents Express,frozen_gps,0,0.168,0,-0.168,0,8251.7,bus-minutes under the line's label,0,38,0,0,0,,2026-10-10,2026-12-06
-all,1076,South,frozen_gps,0,0.168,0,-0.168,0,28370.4,bus-minutes under the line's label,0,58,0,0,0,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,frozen_gps,0,0.168,0,-0.168,0,6841.2,bus-minutes under the line's label,0,24,0,0,0,,2026-10-10,2026-12-06
-all,ALL,All lines,frozen_gps,0.168,0.168,1,0,1008.7,601589.9,bus-minutes under the line's label,18,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,gps_only_rows,2.319,8.384,0.277,-6.065,389,16773,arrival rows,389,40,2,2,2,,2026-10-08,2026-12-06
-all,5702,Apostolic,gps_only_rows,2.814,8.384,0.336,-5.571,288,10236,arrival rows,288,40,0,0,0,,2026-10-08,2026-12-06
-all,6126,Apostolic/Drexel,gps_only_rows,2.807,8.384,0.335,-5.578,736,26224,arrival rows,736,40,1,1,1,,2026-10-08,2026-12-06
-all,1078,Central,gps_only_rows,16.059,8.384,1.915,7.674,2197,13681,arrival rows,2197,60,30,36,40,medium,2026-10-08,2026-12-06
-all,5704,Downtown Campus Connector,gps_only_rows,8.182,8.384,0.976,-0.203,1740,21267,arrival rows,1740,40,1,7,11,,2026-10-08,2026-12-06
-all,5701,Drexel,gps_only_rows,2.724,8.384,0.325,-5.661,198,7270,arrival rows,198,40,0,1,1,,2026-10-08,2026-12-06
-all,1077,East,gps_only_rows,2.834,8.384,0.338,-5.55,350,12348,arrival rows,350,60,1,3,4,,2026-10-08,2026-12-06
-all,5700,Friend Center/Metra,gps_only_rows,4.069,8.384,0.485,-4.315,553,13589,arrival rows,553,40,1,2,3,,2026-10-08,2026-12-06
-all,5703,Midway Metra,gps_only_rows,3.726,8.384,0.444,-4.658,658,17659,arrival rows,658,40,0,1,2,,2026-10-08,2026-12-06
-all,1075,North,gps_only_rows,4.058,8.384,0.484,-4.326,259,6382,arrival rows,259,60,3,5,6,,2026-10-08,2026-12-06
-all,5699,Red Line/Arts Block,gps_only_rows,26.51,8.384,3.162,18.125,5949,22441,arrival rows,5949,42,34,38,38,high,2026-10-08,2026-12-06
-all,5715,Regents Express,gps_only_rows,9.689,8.384,1.156,1.305,156,1610,arrival rows,156,39,7,13,16,,2026-10-08,2026-12-06
-all,1076,South,gps_only_rows,15.222,8.384,1.816,6.838,1658,10892,arrival rows,1658,60,17,17,17,medium,2026-10-08,2026-12-06
-all,5716,South Loop Shuttle,gps_only_rows,6.723,8.384,0.802,-1.662,32,476,arrival rows,32,18,3,4,5,,2026-10-08,2026-12-06
-all,ALL,All lines,gps_only_rows,8.384,8.384,1,0,15163,180848,arrival rows,15163,60,,,,,2026-10-08,2026-12-06
-all,4346,53rd Street Express,listed_stops_not_driven,0,1.266,0,-1.266,0,16,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5702,Apostolic,listed_stops_not_driven,0,1.266,0,-1.266,0,10,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,listed_stops_not_driven,0,1.266,0,-1.266,0,12,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,1078,Central,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5701,Drexel,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,1077,East,listed_stops_not_driven,0,1.266,0,-1.266,0,13,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,listed_stops_not_driven,0,1.266,0,-1.266,0,12,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5703,Midway Metra,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,1075,North,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,listed_stops_not_driven,0,1.266,0,-1.266,0,11,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,5715,Regents Express,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,1076,South,listed_stops_not_driven,12.5,1.266,9.875,11.234,2,16,stops of the line's route order,2,58,,,,low,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,listed_stops_not_driven,0,1.266,0,-1.266,0,5,stops of the line's route order,0,58,,,,,2026-10-10,2026-12-06
-all,ALL,All lines,listed_stops_not_driven,1.266,1.266,1,0,2,158,stops of the line's route order,2,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,listed_time_no_bus,9.254,9.525,0.972,-0.271,263,2842,listed 10-min bins with the feed alive,263,40,3,3,4,,2026-10-10,2026-12-06
-all,5702,Apostolic,listed_time_no_bus,5.686,9.525,0.597,-3.838,70,1231,listed 10-min bins with the feed alive,70,39,3,3,4,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,listed_time_no_bus,4.703,9.525,0.494,-4.822,159,3381,listed 10-min bins with the feed alive,159,40,2,2,2,,2026-10-10,2026-12-06
-all,1078,Central,listed_time_no_bus,1.848,9.525,0.194,-7.677,46,2489,listed 10-min bins with the feed alive,46,58,1,2,3,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,listed_time_no_bus,12.219,9.525,1.283,2.695,506,4141,listed 10-min bins with the feed alive,506,40,2,2,7,low,2026-10-10,2026-12-06
-all,5701,Drexel,listed_time_no_bus,2.598,9.525,0.273,-6.926,31,1193,listed 10-min bins with the feed alive,31,39,2,2,2,,2026-10-10,2026-12-06
-all,1077,East,listed_time_no_bus,8.118,9.525,0.852,-1.407,251,3092,listed 10-min bins with the feed alive,251,58,5,9,12,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,listed_time_no_bus,16.827,9.525,1.767,7.302,719,4273,listed 10-min bins with the feed alive,719,58,20,20,21,medium,2026-10-10,2026-12-06
-all,5703,Midway Metra,listed_time_no_bus,17.588,9.525,1.847,8.064,388,2206,listed 10-min bins with the feed alive,388,40,14,26,32,medium,2026-10-10,2026-12-06
-all,1075,North,listed_time_no_bus,9.541,9.525,1.002,0.016,295,3092,listed 10-min bins with the feed alive,295,58,8,8,16,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,listed_time_no_bus,4.27,9.525,0.448,-5.255,145,3396,listed 10-min bins with the feed alive,145,40,2,2,2,,2026-10-10,2026-12-06
-all,5715,Regents Express,listed_time_no_bus,16.306,9.525,1.712,6.781,143,877,listed 10-min bins with the feed alive,143,40,10,11,11,medium,2026-10-10,2026-12-06
-all,1076,South,listed_time_no_bus,10.252,9.525,1.076,0.728,317,3092,listed 10-min bins with the feed alive,317,58,7,12,20,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,listed_time_no_bus,13.793,9.525,1.448,4.268,96,696,listed 10-min bins with the feed alive,96,17,3,5,7,low,2026-10-10,2026-12-06
-all,ALL,All lines,listed_time_no_bus,9.525,9.525,1,0,3429,36001,listed 10-min bins with the feed alive,3429,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,no_passio_time,9.158,13.898,0.659,-4.74,1401,15298,non-gps arrival rows since Oct 12 noon,1401,38,0,0,1,,2026-10-12,2026-12-06
-all,5702,Apostolic,no_passio_time,11.319,13.898,0.814,-2.579,1045,9232,non-gps arrival rows since Oct 12 noon,1045,37,2,3,4,,2026-10-12,2026-12-06
-all,6126,Apostolic/Drexel,no_passio_time,12.251,13.898,0.881,-1.647,2993,24431,non-gps arrival rows since Oct 12 noon,2993,38,1,4,6,,2026-10-12,2026-12-06
-all,1078,Central,no_passio_time,11.575,13.898,0.833,-2.323,1234,10661,non-gps arrival rows since Oct 12 noon,1234,56,3,6,9,,2026-10-12,2026-12-06
-all,5704,Downtown Campus Connector,no_passio_time,29.036,13.898,2.089,15.138,5381,18532,non-gps arrival rows since Oct 12 noon,5381,38,26,26,26,high,2026-10-12,2026-12-06
-all,5701,Drexel,no_passio_time,12.536,13.898,0.902,-1.362,828,6605,non-gps arrival rows since Oct 12 noon,828,37,6,9,12,,2026-10-12,2026-12-06
-all,1077,East,no_passio_time,19.949,13.898,1.435,6.051,2208,11068,non-gps arrival rows since Oct 12 noon,2208,56,15,35,38,low,2026-10-12,2026-12-06
-all,5700,Friend Center/Metra,no_passio_time,5.467,13.898,0.393,-8.431,664,12146,non-gps arrival rows since Oct 12 noon,664,38,0,0,0,,2026-10-12,2026-12-06
-all,5703,Midway Metra,no_passio_time,10.752,13.898,0.774,-3.146,1713,15932,non-gps arrival rows since Oct 12 noon,1713,38,4,7,7,,2026-10-12,2026-12-06
-all,1075,North,no_passio_time,28.936,13.898,2.082,15.038,1645,5685,non-gps arrival rows since Oct 12 noon,1645,56,35,42,42,high,2026-10-12,2026-12-06
-all,5699,Red Line/Arts Block,no_passio_time,10.569,13.898,0.76,-3.329,1650,15611,non-gps arrival rows since Oct 12 noon,1650,38,0,1,1,,2026-10-12,2026-12-06
-all,5715,Regents Express,no_passio_time,14.53,13.898,1.045,0.632,204,1404,non-gps arrival rows since Oct 12 noon,204,37,5,7,13,,2026-10-12,2026-12-06
-all,1076,South,no_passio_time,6.076,13.898,0.437,-7.822,528,8690,non-gps arrival rows since Oct 12 noon,528,56,0,1,3,,2026-10-12,2026-12-06
-all,5716,South Loop Shuttle,no_passio_time,35.784,13.898,2.575,21.886,146,408,non-gps arrival rows since Oct 12 noon,146,16,10,10,10,high,2026-10-12,2026-12-06
-all,ALL,All lines,no_passio_time,13.898,13.898,1,0,21640,155703,non-gps arrival rows since Oct 12 noon,21640,56,,,,,2026-10-12,2026-12-06
-all,4346,53rd Street Express,report_gaps,0.175,1.396,0.125,-1.221,56.3,32183.2,bus-minutes under the line's label,20,39,0,0,1,,2026-10-10,2026-12-06
-all,5702,Apostolic,report_gaps,2.403,1.396,1.721,1.007,771.3,32102.5,bus-minutes under the line's label,204,38,19,20,20,medium,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,report_gaps,1.849,1.396,1.324,0.453,1310.7,70903.3,bus-minutes under the line's label,296,40,8,8,8,,2026-10-10,2026-12-06
-all,1078,Central,report_gaps,2.077,1.396,1.488,0.681,707.3,34053.1,bus-minutes under the line's label,211,58,11,12,12,low,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,report_gaps,2.103,1.396,1.506,0.707,3681.9,175119.3,bus-minutes under the line's label,691,39,5,6,7,low,2026-10-10,2026-12-06
-all,5701,Drexel,report_gaps,0.556,1.396,0.398,-0.84,128.2,23066.5,bus-minutes under the line's label,35,38,3,5,6,,2026-10-10,2026-12-06
-all,1077,East,report_gaps,1.593,1.396,1.141,0.197,518.1,32522.7,bus-minutes under the line's label,126,58,9,9,10,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,report_gaps,0.641,1.396,0.459,-0.755,224.8,35093.2,bus-minutes under the line's label,64,40,2,3,3,,2026-10-10,2026-12-06
-all,5703,Midway Metra,report_gaps,0.541,1.396,0.388,-0.854,179.6,33163.1,bus-minutes under the line's label,43,39,2,3,5,,2026-10-10,2026-12-06
-all,1075,North,report_gaps,0.942,1.396,0.675,-0.454,286.9,30472.2,bus-minutes under the line's label,75,58,2,4,6,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,report_gaps,0.332,1.396,0.238,-1.063,197.6,59447.3,bus-minutes under the line's label,51,42,1,2,3,,2026-10-10,2026-12-06
-all,5715,Regents Express,report_gaps,1.047,1.396,0.75,-0.349,86.4,8251.7,bus-minutes under the line's label,27,38,3,3,3,,2026-10-10,2026-12-06
-all,1076,South,report_gaps,0.648,1.396,0.464,-0.748,184,28370.4,bus-minutes under the line's label,55,58,3,4,4,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,report_gaps,0.946,1.396,0.677,-0.45,64.7,6841.2,bus-minutes under the line's label,20,24,1,1,2,,2026-10-10,2026-12-06
-all,ALL,All lines,report_gaps,1.396,1.396,1,0,8397.8,601589.9,bus-minutes under the line's label,1918,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,row_time_off_gps,0.171,0.543,0.316,-0.372,26,15169,logged stop visits driven past (GPS),26,38,0,0,1,,2026-10-10,2026-12-06
-all,5702,Apostolic,row_time_off_gps,0.151,0.543,0.278,-0.392,11,7288,logged stop visits driven past (GPS),11,38,0,1,1,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,row_time_off_gps,0.138,0.543,0.254,-0.405,27,19591,logged stop visits driven past (GPS),27,38,0,0,0,,2026-10-10,2026-12-06
-all,1078,Central,row_time_off_gps,0.444,0.543,0.817,-0.1,50,11269,logged stop visits driven past (GPS),50,58,11,13,13,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,row_time_off_gps,0.286,0.543,0.526,-0.258,42,14700,logged stop visits driven past (GPS),42,38,2,2,4,,2026-10-10,2026-12-06
-all,5701,Drexel,row_time_off_gps,1.25,0.543,2.301,0.707,71,5681,logged stop visits driven past (GPS),71,38,20,21,22,,2026-10-10,2026-12-06
-all,1077,East,row_time_off_gps,0.01,0.543,0.018,-0.534,1,10478,logged stop visits driven past (GPS),1,58,0,0,0,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,row_time_off_gps,0.263,0.543,0.484,-0.28,28,10654,logged stop visits driven past (GPS),28,38,0,0,1,,2026-10-10,2026-12-06
-all,5703,Midway Metra,row_time_off_gps,0.143,0.543,0.263,-0.4,21,14696,logged stop visits driven past (GPS),21,38,0,0,1,,2026-10-10,2026-12-06
-all,1075,North,row_time_off_gps,0.115,0.543,0.211,-0.428,6,5224,logged stop visits driven past (GPS),6,58,3,5,6,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,row_time_off_gps,2.382,0.543,4.385,1.839,502,21074,logged stop visits driven past (GPS),502,38,37,37,38,low,2026-10-10,2026-12-06
-all,5715,Regents Express,row_time_off_gps,0,0.543,0,-0.543,0,1298,logged stop visits driven past (GPS),0,37,0,0,0,,2026-10-10,2026-12-06
-all,1076,South,row_time_off_gps,0.116,0.543,0.213,-0.428,11,9517,logged stop visits driven past (GPS),11,58,1,1,1,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,row_time_off_gps,0.766,0.543,1.411,0.223,2,261,logged stop visits driven past (GPS),2,17,2,2,2,,2026-10-10,2026-12-06
-all,ALL,All lines,row_time_off_gps,0.543,0.543,1,0,798,146900,logged stop visits driven past (GPS),798,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,rows_outside_hours,0.006,0.648,0.009,-0.642,1,16351,arrival rows on days with a timetable,1,39,0,0,0,,2026-10-09,2026-12-06
-all,5702,Apostolic,rows_outside_hours,0.861,0.648,1.328,0.213,86,9993,arrival rows on days with a timetable,86,39,8,9,11,,2026-10-09,2026-12-06
-all,6126,Apostolic/Drexel,rows_outside_hours,0.047,0.648,0.072,-0.601,12,25648,arrival rows on days with a timetable,12,39,0,1,2,,2026-10-09,2026-12-06
-all,1078,Central,rows_outside_hours,4.948,0.648,7.634,4.299,665,13441,arrival rows on days with a timetable,665,59,54,55,55,medium,2026-10-09,2026-12-06
-all,5704,Downtown Campus Connector,rows_outside_hours,0.01,0.648,0.015,-0.639,2,20874,arrival rows on days with a timetable,2,39,0,0,0,,2026-10-09,2026-12-06
-all,5701,Drexel,rows_outside_hours,1.177,0.648,1.816,0.529,84,7138,arrival rows on days with a timetable,84,39,5,7,7,,2026-10-09,2026-12-06
-all,1077,East,rows_outside_hours,0.008,0.648,0.013,-0.64,1,12055,arrival rows on days with a timetable,1,59,0,0,0,,2026-10-09,2026-12-06
-all,5700,Friend Center/Metra,rows_outside_hours,0.923,0.648,1.424,0.274,122,13224,arrival rows on days with a timetable,122,39,5,5,6,,2026-10-09,2026-12-06
-all,5703,Midway Metra,rows_outside_hours,0.555,0.648,0.857,-0.093,96,17288,arrival rows on days with a timetable,96,39,6,9,10,,2026-10-09,2026-12-06
-all,1075,North,rows_outside_hours,0,0.648,0,-0.648,0,6313,arrival rows on days with a timetable,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5699,Red Line/Arts Block,rows_outside_hours,0.132,0.648,0.203,-0.517,29,22042,arrival rows on days with a timetable,29,41,0,0,1,,2026-10-09,2026-12-06
-all,5715,Regents Express,rows_outside_hours,2.598,0.648,4.009,1.95,41,1578,arrival rows on days with a timetable,41,38,20,20,20,low,2026-10-09,2026-12-06
-all,1076,South,rows_outside_hours,0.092,0.648,0.142,-0.556,10,10869,arrival rows on days with a timetable,10,59,2,2,2,,2026-10-09,2026-12-06
-all,5716,South Loop Shuttle,rows_outside_hours,0,0.648,0,-0.648,0,476,arrival rows on days with a timetable,0,18,0,0,0,,2026-10-09,2026-12-06
-all,ALL,All lines,rows_outside_hours,0.648,0.648,1,0,1149,177290,arrival rows on days with a timetable,1149,59,,,,,2026-10-09,2026-12-06
-all,4346,53rd Street Express,service_under_other_label,0.155,1.406,0.11,-1.251,50,32183.2,bus-minutes under the line's label,1,39,1,1,1,,2026-10-10,2026-12-06
-all,5702,Apostolic,service_under_other_label,0.623,1.406,0.443,-0.783,200,32102.5,bus-minutes under the line's label,4,38,3,3,3,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,service_under_other_label,2.496,1.406,1.775,1.09,1770,70903.3,bus-minutes under the line's label,33,40,14,17,18,medium,2026-10-10,2026-12-06
-all,1078,Central,service_under_other_label,1.439,1.406,1.023,0.033,490,34053.1,bus-minutes under the line's label,3,58,3,3,3,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,service_under_other_label,0.645,1.406,0.459,-0.761,1130,175119.3,bus-minutes under the line's label,29,39,0,6,8,,2026-10-10,2026-12-06
-all,5701,Drexel,service_under_other_label,0.13,1.406,0.092,-1.276,30,23066.5,bus-minutes under the line's label,1,38,1,1,1,,2026-10-10,2026-12-06
-all,1077,East,service_under_other_label,1.722,1.406,1.224,0.316,560,32522.7,bus-minutes under the line's label,8,58,6,6,6,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,service_under_other_label,5.984,1.406,4.255,4.578,2100,35093.2,bus-minutes under the line's label,27,40,24,25,25,medium,2026-10-10,2026-12-06
-all,5703,Midway Metra,service_under_other_label,0.302,1.406,0.214,-1.105,100,33163.1,bus-minutes under the line's label,2,39,2,2,2,,2026-10-10,2026-12-06
-all,1075,North,service_under_other_label,0.82,1.406,0.583,-0.586,250,30472.2,bus-minutes under the line's label,5,58,5,5,5,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,service_under_other_label,1.43,1.406,1.017,0.024,850,59447.3,bus-minutes under the line's label,18,42,5,13,15,,2026-10-10,2026-12-06
-all,5715,Regents Express,service_under_other_label,4.12,1.406,2.93,2.714,340,8251.7,bus-minutes under the line's label,4,38,3,3,3,,2026-10-10,2026-12-06
-all,1076,South,service_under_other_label,1.974,1.406,1.404,0.568,560,28370.4,bus-minutes under the line's label,10,58,6,6,6,low,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,service_under_other_label,0.439,1.406,0.312,-0.968,30,6841.2,bus-minutes under the line's label,1,24,1,1,1,,2026-10-10,2026-12-06
-all,ALL,All lines,service_under_other_label,1.406,1.406,1,0,8460,601589.9,bus-minutes under the line's label,146,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,stops_missed,0.092,0.399,0.231,-0.307,14,15183,stop visits driven past (GPS),14,38,0,0,1,,2026-10-10,2026-12-06
-all,5702,Apostolic,stops_missed,1.032,0.399,2.584,0.633,76,7365,stop visits driven past (GPS),76,38,15,18,22,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,stops_missed,0.432,0.399,1.081,0.032,85,19687,stop visits driven past (GPS),85,38,6,8,10,,2026-10-10,2026-12-06
-all,1078,Central,stops_missed,0.336,0.399,0.842,-0.063,38,11308,stop visits driven past (GPS),38,58,9,11,14,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,stops_missed,0.743,0.399,1.86,0.343,110,14810,stop visits driven past (GPS),110,38,16,17,20,,2026-10-10,2026-12-06
-all,5701,Drexel,stops_missed,0.281,0.399,0.703,-0.119,16,5698,stop visits driven past (GPS),16,38,3,9,9,,2026-10-10,2026-12-06
-all,1077,East,stops_missed,0.124,0.399,0.31,-0.275,13,10491,stop visits driven past (GPS),13,58,3,4,5,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,stops_missed,0.159,0.399,0.399,-0.24,17,10673,stop visits driven past (GPS),17,38,1,1,1,,2026-10-10,2026-12-06
-all,5703,Midway Metra,stops_missed,0.312,0.399,0.781,-0.087,46,14743,stop visits driven past (GPS),46,38,2,5,11,,2026-10-10,2026-12-06
-all,1075,North,stops_missed,0.077,0.399,0.192,-0.323,4,5228,stop visits driven past (GPS),4,58,2,2,2,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,stops_missed,0.406,0.399,1.018,0.007,86,21160,stop visits driven past (GPS),86,38,3,4,8,,2026-10-10,2026-12-06
-all,5715,Regents Express,stops_missed,0.384,0.399,0.961,-0.016,5,1303,stop visits driven past (GPS),5,37,5,5,5,,2026-10-10,2026-12-06
-all,1076,South,stops_missed,0.803,0.399,2.01,0.403,77,9594,stop visits driven past (GPS),77,58,19,21,32,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,stops_missed,0.76,0.399,1.904,0.361,2,263,stop visits driven past (GPS),2,17,2,2,2,,2026-10-10,2026-12-06
-all,ALL,All lines,stops_missed,0.399,0.399,1,0,589,147506,stop visits driven past (GPS),589,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5702,Apostolic,stops_rarely_logged,0,0,,0,0,10,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,1078,Central,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5701,Drexel,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,1077,East,stops_rarely_logged,0,0,,0,0,13,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5703,Midway Metra,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,1075,North,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,stops_rarely_logged,0,0,,0,0,11,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5715,Regents Express,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,1076,South,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,stops_rarely_logged,0,0,,0,0,5,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,ALL,All lines,stops_rarely_logged,0,0,,0,0,158,stops the line's buses come within 120 m of (the line's route order),0,58,,,,,2026-10-10,2026-12-06
-all,4346,53rd Street Express,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,5702,Apostolic,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,6126,Apostolic/Drexel,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,1078,Central,thin_line_days,3.39,4.992,0.679,-1.602,2,59,listed service days,2,59,2,2,2,,2026-10-09,2026-12-06
-all,5704,Downtown Campus Connector,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,5701,Drexel,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,1077,East,thin_line_days,0,4.992,0,-4.992,0,59,listed service days,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5700,Friend Center/Metra,thin_line_days,3.39,4.992,0.679,-1.602,2,59,listed service days,2,59,2,2,2,,2026-10-09,2026-12-06
-all,5703,Midway Metra,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,1075,North,thin_line_days,0,4.992,0,-4.992,0,59,listed service days,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5699,Red Line/Arts Block,thin_line_days,4.878,4.992,0.977,-0.114,2,41,listed service days,2,41,2,2,2,,2026-10-09,2026-12-06
-all,5715,Regents Express,thin_line_days,21.951,4.992,4.397,16.959,9,41,listed service days,9,41,9,9,9,medium,2026-10-09,2026-12-06
-all,1076,South,thin_line_days,5.085,4.992,1.019,0.093,3,59,listed service days,3,59,3,3,3,,2026-10-09,2026-12-06
-all,5716,South Loop Shuttle,thin_line_days,11.111,4.992,2.226,6.119,2,18,listed service days,2,18,2,2,2,low,2026-10-09,2026-12-06
-all,ALL,All lines,thin_line_days,4.992,4.992,1,0,32,641,listed service days,32,59,,,,,2026-10-09,2026-12-06
-all,4346,53rd Street Express,trip_not_in_timetable,0,0,,0,0,15962,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,5702,Apostolic,trip_not_in_timetable,0,0,,0,0,9705,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,6126,Apostolic/Drexel,trip_not_in_timetable,0,0,,0,0,24912,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,1078,Central,trip_not_in_timetable,0,0,,0,0,11244,non-gps arrival rows,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5704,Downtown Campus Connector,trip_not_in_timetable,0,0,,0,0,19134,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,5701,Drexel,trip_not_in_timetable,0,0,,0,0,6940,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,1077,East,trip_not_in_timetable,0,0,,0,0,11705,non-gps arrival rows,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5700,Friend Center/Metra,trip_not_in_timetable,0,0,,0,0,12671,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,5703,Midway Metra,trip_not_in_timetable,0,0,,0,0,16630,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,1075,North,trip_not_in_timetable,0,0,,0,0,6054,non-gps arrival rows,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5699,Red Line/Arts Block,trip_not_in_timetable,0,0,,0,0,16093,non-gps arrival rows,0,39,0,0,0,,2026-10-09,2026-12-06
-all,5715,Regents Express,trip_not_in_timetable,0,0,,0,0,1422,non-gps arrival rows,0,38,0,0,0,,2026-10-09,2026-12-06
-all,1076,South,trip_not_in_timetable,0,0,,0,0,9211,non-gps arrival rows,0,59,0,0,0,,2026-10-09,2026-12-06
-all,5716,South Loop Shuttle,trip_not_in_timetable,0,0,,0,0,444,non-gps arrival rows,0,18,0,0,0,,2026-10-09,2026-12-06
-all,ALL,All lines,trip_not_in_timetable,0,0,,0,0,162127,non-gps arrival rows,0,59,,,,,2026-10-09,2026-12-06
-all,4346,53rd Street Express,wrong_line_label,0.808,1.406,0.574,-0.598,260,32183.2,bus-minutes under the line's label,6,39,5,5,5,,2026-10-10,2026-12-06
-all,5702,Apostolic,wrong_line_label,1.495,1.406,1.063,0.089,480,32102.5,bus-minutes under the line's label,10,38,8,9,9,,2026-10-10,2026-12-06
-all,6126,Apostolic/Drexel,wrong_line_label,4.062,1.406,2.888,2.656,2880,70903.3,bus-minutes under the line's label,35,40,18,23,24,high,2026-10-10,2026-12-06
-all,1078,Central,wrong_line_label,0.176,1.406,0.125,-1.23,60,34053.1,bus-minutes under the line's label,1,58,1,1,1,,2026-10-10,2026-12-06
-all,5704,Downtown Campus Connector,wrong_line_label,0.365,1.406,0.26,-1.041,640,175119.3,bus-minutes under the line's label,12,39,2,2,2,,2026-10-10,2026-12-06
-all,5701,Drexel,wrong_line_label,0.867,1.406,0.617,-0.539,200,23066.5,bus-minutes under the line's label,4,38,4,4,4,,2026-10-10,2026-12-06
-all,1077,East,wrong_line_label,0.369,1.406,0.262,-1.037,120,32522.7,bus-minutes under the line's label,3,58,3,3,3,,2026-10-10,2026-12-06
-all,5700,Friend Center/Metra,wrong_line_label,2.365,1.406,1.682,0.959,830,35093.2,bus-minutes under the line's label,13,40,8,8,8,low,2026-10-10,2026-12-06
-all,5703,Midway Metra,wrong_line_label,3.226,1.406,2.294,1.82,1070,33163.1,bus-minutes under the line's label,26,39,20,20,20,medium,2026-10-10,2026-12-06
-all,1075,North,wrong_line_label,0.197,1.406,0.14,-1.209,60,30472.2,bus-minutes under the line's label,1,58,1,1,1,,2026-10-10,2026-12-06
-all,5699,Red Line/Arts Block,wrong_line_label,2.271,1.406,1.615,0.865,1350,59447.3,bus-minutes under the line's label,28,42,13,17,19,low,2026-10-10,2026-12-06
-all,5715,Regents Express,wrong_line_label,2.06,1.406,1.465,0.654,170,8251.7,bus-minutes under the line's label,4,38,4,4,4,,2026-10-10,2026-12-06
-all,1076,South,wrong_line_label,1.198,1.406,0.852,-0.208,340,28370.4,bus-minutes under the line's label,3,58,2,2,2,,2026-10-10,2026-12-06
-all,5716,South Loop Shuttle,wrong_line_label,0,1.406,0,-1.406,0,6841.2,bus-minutes under the line's label,0,24,0,0,0,,2026-10-10,2026-12-06
-all,ALL,All lines,wrong_line_label,1.406,1.406,1,0,8460,601589.9,bus-minutes under the line's label,146,58,,,,,2026-10-10,2026-12-06
-recent,4346,53rd Street Express,double_logged_visits,0.03,0.072,0.418,-0.042,1,3318,arrival rows,1,8,1,1,1,,2026-11-23,2026-12-06
-recent,5702,Apostolic,double_logged_visits,0.23,0.072,3.191,0.158,5,2171,arrival rows,5,8,2,2,2,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,double_logged_visits,0.016,0.072,0.225,-0.056,1,6160,arrival rows,1,8,0,1,1,,2026-11-23,2026-12-06
-recent,1078,Central,double_logged_visits,0,0.072,0,-0.072,0,3138,arrival rows,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,double_logged_visits,0.228,0.072,3.157,0.156,11,4827,arrival rows,11,8,6,6,6,,2026-11-23,2026-12-06
-recent,5701,Drexel,double_logged_visits,0.134,0.072,1.855,0.062,2,1494,arrival rows,2,8,2,2,2,,2026-11-23,2026-12-06
-recent,1077,East,double_logged_visits,0.034,0.072,0.467,-0.038,1,2966,arrival rows,1,14,1,1,1,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,double_logged_visits,0,0.072,0,-0.072,0,2794,arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,double_logged_visits,0.053,0.072,0.738,-0.019,2,3757,arrival rows,2,8,2,2,2,,2026-11-23,2026-12-06
-recent,1075,North,double_logged_visits,0.13,0.072,1.806,0.058,2,1534,arrival rows,2,14,1,1,1,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,double_logged_visits,0,0.072,0,-0.072,0,4594,arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5715,Regents Express,double_logged_visits,0,0.072,0,-0.072,0,384,arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,double_logged_visits,0.135,0.072,1.876,0.063,4,2954,arrival rows,4,14,4,4,4,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,double_logged_visits,0,0.072,0,-0.072,0,88,arrival rows,0,4,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,double_logged_visits,0.072,0.072,1,0,29,40179,arrival rows,29,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,feed_skipped_stops,0.784,6.548,0.12,-5.765,26,3318,arrival rows,26,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,feed_skipped_stops,2.211,6.548,0.338,-4.337,48,2171,arrival rows,48,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,feed_skipped_stops,4.156,6.548,0.635,-2.392,256,6160,arrival rows,256,8,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,feed_skipped_stops,2.964,6.548,0.453,-3.585,93,3138,arrival rows,93,14,0,2,3,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,feed_skipped_stops,8.66,6.548,1.322,2.111,418,4827,arrival rows,418,8,0,2,5,low,2026-11-23,2026-12-06
-recent,5701,Drexel,feed_skipped_stops,3.079,6.548,0.47,-3.469,46,1494,arrival rows,46,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,feed_skipped_stops,4.552,6.548,0.695,-1.997,135,2966,arrival rows,135,14,0,0,3,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,feed_skipped_stops,2.684,6.548,0.41,-3.864,75,2794,arrival rows,75,8,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,feed_skipped_stops,3.859,6.548,0.589,-2.689,145,3757,arrival rows,145,8,0,0,0,,2026-11-23,2026-12-06
-recent,1075,North,feed_skipped_stops,4.172,6.548,0.637,-2.376,64,1534,arrival rows,64,14,1,3,3,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,feed_skipped_stops,7.314,6.548,1.117,0.766,336,4594,arrival rows,336,8,1,2,3,,2026-11-23,2026-12-06
-recent,5715,Regents Express,feed_skipped_stops,14.323,6.548,2.187,7.775,55,384,arrival rows,55,8,3,7,7,medium,2026-11-23,2026-12-06
-recent,1076,South,feed_skipped_stops,30.772,6.548,4.699,24.224,909,2954,arrival rows,909,14,14,14,14,high,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,feed_skipped_stops,28.409,6.548,4.338,21.861,25,88,arrival rows,25,4,3,3,3,low,2026-11-23,2026-12-06
-recent,ALL,All lines,feed_skipped_stops,6.548,6.548,1,0,2631,40179,arrival rows,2631,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,frozen_gps,0,0.044,0,-0.044,0,6488.3,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,frozen_gps,0,0.044,0,-0.044,0,6761.3,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,frozen_gps,0.357,0.044,8.184,0.313,57.9,16219.7,bus-minutes under the line's label,2,9,1,1,1,,2026-11-23,2026-12-06
-recent,1078,Central,frozen_gps,0,0.044,0,-0.044,0,7813.1,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,frozen_gps,0,0.044,0,-0.044,0,38603.6,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5701,Drexel,frozen_gps,0,0.044,0,-0.044,0,4760.4,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,frozen_gps,0,0.044,0,-0.044,0,7873.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,frozen_gps,0,0.044,0,-0.044,0,7329.6,bus-minutes under the line's label,0,9,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,frozen_gps,0,0.044,0,-0.044,0,7121.4,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1075,North,frozen_gps,0,0.044,0,-0.044,0,7295.1,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,frozen_gps,0,0.044,0,-0.044,0,11674.1,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5715,Regents Express,frozen_gps,0,0.044,0,-0.044,0,1772.9,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,frozen_gps,0,0.044,0,-0.044,0,7349.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,frozen_gps,0,0.044,0,-0.044,0,1672.9,bus-minutes under the line's label,0,5,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,frozen_gps,0.044,0.044,1,0,57.9,132734.8,bus-minutes under the line's label,2,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,gps_only_rows,0.874,7.651,0.114,-6.777,29,3318,arrival rows,29,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,gps_only_rows,2.902,7.651,0.379,-4.749,63,2171,arrival rows,63,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,gps_only_rows,2.305,7.651,0.301,-5.346,142,6160,arrival rows,142,8,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,gps_only_rows,11.887,7.651,1.554,4.236,373,3138,arrival rows,373,14,5,8,8,low,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,gps_only_rows,5.987,7.651,0.783,-1.664,289,4827,arrival rows,289,8,0,0,0,,2026-11-23,2026-12-06
-recent,5701,Drexel,gps_only_rows,1.406,7.651,0.184,-6.245,21,1494,arrival rows,21,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,gps_only_rows,4.012,7.651,0.524,-3.639,119,2966,arrival rows,119,14,2,2,2,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,gps_only_rows,3.508,7.651,0.458,-4.143,98,2794,arrival rows,98,8,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,gps_only_rows,3.647,7.651,0.477,-4.004,137,3757,arrival rows,137,8,0,0,0,,2026-11-23,2026-12-06
-recent,1075,North,gps_only_rows,6.128,7.651,0.801,-1.523,94,1534,arrival rows,94,14,2,3,5,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,gps_only_rows,29.93,7.651,3.912,22.28,1375,4594,arrival rows,1375,8,8,8,8,high,2026-11-23,2026-12-06
-recent,5715,Regents Express,gps_only_rows,0.521,7.651,0.068,-7.13,2,384,arrival rows,2,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,gps_only_rows,10.731,7.651,1.403,3.08,317,2954,arrival rows,317,14,3,3,3,low,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,gps_only_rows,17.045,7.651,2.228,9.395,15,88,arrival rows,15,4,2,3,3,low,2026-11-23,2026-12-06
-recent,ALL,All lines,gps_only_rows,7.651,7.651,1,0,3074,40179,arrival rows,3074,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,listed_stops_not_driven,0,1.266,0,-1.266,0,16,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5702,Apostolic,listed_stops_not_driven,0,1.266,0,-1.266,0,10,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,listed_stops_not_driven,0,1.266,0,-1.266,0,12,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,1078,Central,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5701,Drexel,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,1077,East,listed_stops_not_driven,0,1.266,0,-1.266,0,13,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,listed_stops_not_driven,0,1.266,0,-1.266,0,12,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,1075,North,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,listed_stops_not_driven,0,1.266,0,-1.266,0,11,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,5715,Regents Express,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,1076,South,listed_stops_not_driven,12.5,1.266,9.875,11.234,2,16,stops of the line's route order,2,14,,,,low,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,listed_stops_not_driven,0,1.266,0,-1.266,0,5,stops of the line's route order,0,14,,,,,2026-11-23,2026-12-06
-recent,ALL,All lines,listed_stops_not_driven,1.266,1.266,1,0,2,158,stops of the line's route order,2,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,listed_time_no_bus,14.286,13.879,1.029,0.407,91,637,listed 10-min bins with the feed alive,91,10,2,2,2,,2026-11-23,2026-12-06
-recent,5702,Apostolic,listed_time_no_bus,7.011,13.879,0.505,-6.868,19,271,listed 10-min bins with the feed alive,19,9,1,1,1,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,listed_time_no_bus,14.375,13.879,1.036,0.496,115,800,listed 10-min bins with the feed alive,115,10,2,2,2,,2026-11-23,2026-12-06
-recent,1078,Central,listed_time_no_bus,0.5,13.879,0.036,-13.379,3,600,listed 10-min bins with the feed alive,3,14,0,0,0,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,listed_time_no_bus,19.958,13.879,1.438,6.079,192,962,listed 10-min bins with the feed alive,192,10,2,2,2,low,2026-11-23,2026-12-06
-recent,5701,Drexel,listed_time_no_bus,6.084,13.879,0.438,-7.795,16,263,listed 10-min bins with the feed alive,16,9,1,1,1,,2026-11-23,2026-12-06
-recent,1077,East,listed_time_no_bus,10.209,13.879,0.736,-3.67,78,764,listed 10-min bins with the feed alive,78,14,2,2,3,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,listed_time_no_bus,22.857,13.879,1.647,8.978,224,980,listed 10-min bins with the feed alive,224,14,6,6,6,medium,2026-11-23,2026-12-06
-recent,5703,Midway Metra,listed_time_no_bus,20.278,13.879,1.461,6.399,102,503,listed 10-min bins with the feed alive,102,10,2,3,4,low,2026-11-23,2026-12-06
-recent,1075,North,listed_time_no_bus,11.257,13.879,0.811,-2.623,86,764,listed 10-min bins with the feed alive,86,14,2,2,3,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,listed_time_no_bus,10.336,13.879,0.745,-3.543,80,774,listed 10-min bins with the feed alive,80,10,2,2,2,,2026-11-23,2026-12-06
-recent,5715,Regents Express,listed_time_no_bus,20,13.879,1.441,6.121,44,220,listed 10-min bins with the feed alive,44,10,2,2,2,low,2026-11-23,2026-12-06
-recent,1076,South,listed_time_no_bus,10.34,13.879,0.745,-3.539,79,764,listed 10-min bins with the feed alive,79,14,2,2,3,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,listed_time_no_bus,28.049,13.879,2.021,14.17,46,164,listed 10-min bins with the feed alive,46,4,1,1,1,,2026-11-23,2026-12-06
-recent,ALL,All lines,listed_time_no_bus,13.879,13.879,1,0,1175,8466,listed 10-min bins with the feed alive,1175,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,no_passio_time,10.885,16.356,0.665,-5.472,358,3289,non-gps arrival rows since Oct 12 noon,358,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,no_passio_time,12.619,16.356,0.771,-3.738,266,2108,non-gps arrival rows since Oct 12 noon,266,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,no_passio_time,12.961,16.356,0.792,-3.395,780,6018,non-gps arrival rows since Oct 12 noon,780,8,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,no_passio_time,7.414,16.356,0.453,-8.942,205,2765,non-gps arrival rows since Oct 12 noon,205,14,0,0,0,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,no_passio_time,34.376,16.356,2.102,18.02,1560,4538,non-gps arrival rows since Oct 12 noon,1560,8,6,8,8,high,2026-11-23,2026-12-06
-recent,5701,Drexel,no_passio_time,9.844,16.356,0.602,-6.512,145,1473,non-gps arrival rows since Oct 12 noon,145,8,0,0,1,,2026-11-23,2026-12-06
-recent,1077,East,no_passio_time,24.06,16.356,1.471,7.704,685,2847,non-gps arrival rows since Oct 12 noon,685,14,0,5,13,low,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,no_passio_time,4.896,16.356,0.299,-11.46,132,2696,non-gps arrival rows since Oct 12 noon,132,8,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,no_passio_time,18.177,16.356,1.111,1.821,658,3620,non-gps arrival rows since Oct 12 noon,658,8,1,3,4,,2026-11-23,2026-12-06
-recent,1075,North,no_passio_time,41.111,16.356,2.513,24.755,592,1440,non-gps arrival rows since Oct 12 noon,592,14,13,14,14,high,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,no_passio_time,14.259,16.356,0.872,-2.097,459,3219,non-gps arrival rows since Oct 12 noon,459,8,0,0,1,,2026-11-23,2026-12-06
-recent,5715,Regents Express,no_passio_time,12.565,16.356,0.768,-3.791,48,382,non-gps arrival rows since Oct 12 noon,48,8,0,1,1,,2026-11-23,2026-12-06
-recent,1076,South,no_passio_time,5.309,16.356,0.325,-11.047,140,2637,non-gps arrival rows since Oct 12 noon,140,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,no_passio_time,56.164,16.356,3.434,39.808,41,73,non-gps arrival rows since Oct 12 noon,41,4,2,2,2,low,2026-11-23,2026-12-06
-recent,ALL,All lines,no_passio_time,16.356,16.356,1,0,6069,37105,non-gps arrival rows since Oct 12 noon,6069,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,report_gaps,0.188,0.614,0.306,-0.426,12.2,6488.3,bus-minutes under the line's label,3,8,0,0,1,,2026-11-23,2026-12-06
-recent,5702,Apostolic,report_gaps,3.781,0.614,6.152,3.166,255.6,6761.3,bus-minutes under the line's label,67,8,6,6,6,high,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,report_gaps,0.117,0.614,0.19,-0.498,18.9,16219.7,bus-minutes under the line's label,3,9,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,report_gaps,2.126,0.614,3.46,1.512,166.1,7813.1,bus-minutes under the line's label,46,14,2,3,3,medium,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,report_gaps,0.336,0.614,0.547,-0.278,129.7,38603.6,bus-minutes under the line's label,32,8,0,0,0,,2026-11-23,2026-12-06
-recent,5701,Drexel,report_gaps,0,0.614,0,-0.614,0,4760.4,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,report_gaps,0.87,0.614,1.416,0.255,68.5,7873.3,bus-minutes under the line's label,13,14,3,3,3,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,report_gaps,1.376,0.614,2.24,0.762,100.9,7329.6,bus-minutes under the line's label,31,9,1,1,1,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,report_gaps,0.404,0.614,0.657,-0.211,28.8,7121.4,bus-minutes under the line's label,7,8,1,1,1,,2026-11-23,2026-12-06
-recent,1075,North,report_gaps,0.121,0.614,0.197,-0.493,8.8,7295.1,bus-minutes under the line's label,2,14,0,1,1,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,report_gaps,0.133,0.614,0.216,-0.482,15.5,11674.1,bus-minutes under the line's label,3,8,0,1,1,,2026-11-23,2026-12-06
-recent,5715,Regents Express,report_gaps,0,0.614,0,-0.614,0,1772.9,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,report_gaps,0.099,0.614,0.161,-0.515,7.3,7349.3,bus-minutes under the line's label,2,14,1,1,1,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,report_gaps,0.199,0.614,0.324,-0.415,3.3,1672.9,bus-minutes under the line's label,1,5,0,1,1,,2026-11-23,2026-12-06
-recent,ALL,All lines,report_gaps,0.614,0.614,1,0,815.6,132734.8,bus-minutes under the line's label,210,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,row_time_off_gps,0.157,0.544,0.29,-0.386,5,3175,logged stop visits driven past (GPS),5,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,row_time_off_gps,0.124,0.544,0.228,-0.419,2,1611,logged stop visits driven past (GPS),2,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,row_time_off_gps,0.165,0.544,0.303,-0.379,8,4859,logged stop visits driven past (GPS),8,8,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,row_time_off_gps,0.263,0.544,0.483,-0.281,7,2666,logged stop visits driven past (GPS),7,14,1,2,2,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,row_time_off_gps,0.578,0.544,1.063,0.034,20,3462,logged stop visits driven past (GPS),20,8,2,2,3,,2026-11-23,2026-12-06
-recent,5701,Drexel,row_time_off_gps,0.962,0.544,1.769,0.418,12,1248,logged stop visits driven past (GPS),12,8,3,3,4,,2026-11-23,2026-12-06
-recent,1077,East,row_time_off_gps,0,0.544,0,-0.544,0,2655,logged stop visits driven past (GPS),0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,row_time_off_gps,0.473,0.544,0.871,-0.07,11,2324,logged stop visits driven past (GPS),11,8,0,0,1,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,row_time_off_gps,0.092,0.544,0.169,-0.452,3,3267,logged stop visits driven past (GPS),3,8,0,0,0,,2026-11-23,2026-12-06
-recent,1075,North,row_time_off_gps,0.155,0.544,0.286,-0.388,2,1287,logged stop visits driven past (GPS),2,14,1,2,2,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,row_time_off_gps,2.464,0.544,4.533,1.921,110,4464,logged stop visits driven past (GPS),110,8,8,8,8,low,2026-11-23,2026-12-06
-recent,5715,Regents Express,row_time_off_gps,0,0.544,0,-0.544,0,318,logged stop visits driven past (GPS),0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,row_time_off_gps,0.189,0.544,0.349,-0.354,5,2639,logged stop visits driven past (GPS),5,14,1,1,1,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,row_time_off_gps,0,0.544,0,-0.544,0,57,logged stop visits driven past (GPS),0,4,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,row_time_off_gps,0.544,0.544,1,0,185,34032,logged stop visits driven past (GPS),185,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,rows_outside_hours,0.03,0.582,0.052,-0.552,1,3318,arrival rows on days with a timetable,1,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,rows_outside_hours,1.52,0.582,2.61,0.938,33,2171,arrival rows on days with a timetable,33,8,3,3,3,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,rows_outside_hours,0.032,0.582,0.056,-0.55,2,6160,arrival rows on days with a timetable,2,8,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,rows_outside_hours,5.067,0.582,8.7,4.485,159,3138,arrival rows on days with a timetable,159,14,14,14,14,medium,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,rows_outside_hours,0,0.582,0,-0.582,0,4827,arrival rows on days with a timetable,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5701,Drexel,rows_outside_hours,0,0.582,0,-0.582,0,1494,arrival rows on days with a timetable,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,rows_outside_hours,0,0.582,0,-0.582,0,2966,arrival rows on days with a timetable,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,rows_outside_hours,0.895,0.582,1.536,0.312,25,2794,arrival rows on days with a timetable,25,8,1,1,1,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,rows_outside_hours,0.24,0.582,0.411,-0.343,9,3757,arrival rows on days with a timetable,9,8,1,1,1,,2026-11-23,2026-12-06
-recent,1075,North,rows_outside_hours,0,0.582,0,-0.582,0,1534,arrival rows on days with a timetable,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,rows_outside_hours,0,0.582,0,-0.582,0,4594,arrival rows on days with a timetable,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5715,Regents Express,rows_outside_hours,1.302,0.582,2.236,0.72,5,384,arrival rows on days with a timetable,5,8,2,2,2,,2026-11-23,2026-12-06
-recent,1076,South,rows_outside_hours,0,0.582,0,-0.582,0,2954,arrival rows on days with a timetable,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,rows_outside_hours,0,0.582,0,-0.582,0,88,arrival rows on days with a timetable,0,4,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,rows_outside_hours,0.582,0.582,1,0,234,40179,arrival rows on days with a timetable,234,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,service_under_other_label,0,1.07,0,-1.07,0,6488.3,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,service_under_other_label,0,1.07,0,-1.07,0,6761.3,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,service_under_other_label,0.74,1.07,0.692,-0.33,120,16219.7,bus-minutes under the line's label,3,9,1,1,1,,2026-11-23,2026-12-06
-recent,1078,Central,service_under_other_label,3.968,1.07,3.709,2.898,310,7813.1,bus-minutes under the line's label,1,14,1,1,1,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,service_under_other_label,0.855,1.07,0.799,-0.215,330,38603.6,bus-minutes under the line's label,9,8,2,3,3,,2026-11-23,2026-12-06
-recent,5701,Drexel,service_under_other_label,0,1.07,0,-1.07,0,4760.4,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,service_under_other_label,0,1.07,0,-1.07,0,7873.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,service_under_other_label,4.639,1.07,4.336,3.569,340,7329.6,bus-minutes under the line's label,4,9,4,4,4,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,service_under_other_label,0,1.07,0,-1.07,0,7121.4,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1075,North,service_under_other_label,0.96,1.07,0.897,-0.11,70,7295.1,bus-minutes under the line's label,1,14,1,1,1,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,service_under_other_label,0.857,1.07,0.801,-0.213,100,11674.1,bus-minutes under the line's label,2,8,2,2,2,,2026-11-23,2026-12-06
-recent,5715,Regents Express,service_under_other_label,8.461,1.07,7.909,7.391,150,1772.9,bus-minutes under the line's label,1,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,service_under_other_label,0,1.07,0,-1.07,0,7349.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,service_under_other_label,0,1.07,0,-1.07,0,1672.9,bus-minutes under the line's label,0,5,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,service_under_other_label,1.07,1.07,1,0,1420,132734.8,bus-minutes under the line's label,21,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,stops_missed,0,0.34,0,-0.34,0,3175,stop visits driven past (GPS),0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,stops_missed,0.739,0.34,2.175,0.399,12,1624,stop visits driven past (GPS),12,8,4,5,6,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,stops_missed,0.205,0.34,0.605,-0.134,10,4870,stop visits driven past (GPS),10,8,1,1,1,,2026-11-23,2026-12-06
-recent,1078,Central,stops_missed,0.15,0.34,0.441,-0.19,4,2671,stop visits driven past (GPS),4,14,2,2,2,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,stops_missed,0.403,0.34,1.186,0.063,14,3476,stop visits driven past (GPS),14,8,2,2,4,,2026-11-23,2026-12-06
-recent,5701,Drexel,stops_missed,0.637,0.34,1.875,0.297,8,1256,stop visits driven past (GPS),8,8,2,3,3,,2026-11-23,2026-12-06
-recent,1077,East,stops_missed,0.225,0.34,0.664,-0.114,6,2661,stop visits driven past (GPS),6,14,1,2,2,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,stops_missed,0.129,0.34,0.38,-0.211,3,2327,stop visits driven past (GPS),3,8,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,stops_missed,0.366,0.34,1.077,0.026,12,3279,stop visits driven past (GPS),12,8,1,2,5,,2026-11-23,2026-12-06
-recent,1075,North,stops_missed,0,0.34,0,-0.34,0,1287,stop visits driven past (GPS),0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,stops_missed,0.446,0.34,1.313,0.106,20,4484,stop visits driven past (GPS),20,8,1,3,3,,2026-11-23,2026-12-06
-recent,5715,Regents Express,stops_missed,0,0.34,0,-0.34,0,318,stop visits driven past (GPS),0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,stops_missed,1.013,0.34,2.982,0.673,27,2666,stop visits driven past (GPS),27,14,2,6,7,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,stops_missed,0,0.34,0,-0.34,0,57,stop visits driven past (GPS),0,4,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,stops_missed,0.34,0.34,1,0,116,34151,stop visits driven past (GPS),116,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5702,Apostolic,stops_rarely_logged,0,0,,0,0,10,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,1078,Central,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5701,Drexel,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,1077,East,stops_rarely_logged,0,0,,0,0,13,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,1075,North,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,stops_rarely_logged,0,0,,0,0,11,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5715,Regents Express,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,1076,South,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,stops_rarely_logged,0,0,,0,0,5,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,ALL,All lines,stops_rarely_logged,0,0,,0,0,158,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,5702,Apostolic,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,1078,Central,thin_line_days,7.143,13.636,0.524,-6.494,1,14,listed service days,1,14,1,1,1,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,5701,Drexel,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,1077,East,thin_line_days,0,13.636,0,-13.636,0,14,listed service days,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,thin_line_days,14.286,13.636,1.048,0.649,2,14,listed service days,2,14,2,2,2,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,1075,North,thin_line_days,0,13.636,0,-13.636,0,14,listed service days,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,thin_line_days,20,13.636,1.467,6.364,2,10,listed service days,2,10,2,2,2,low,2026-11-23,2026-12-06
-recent,5715,Regents Express,thin_line_days,30,13.636,2.2,16.364,3,10,listed service days,3,10,3,3,3,medium,2026-11-23,2026-12-06
-recent,1076,South,thin_line_days,0,13.636,0,-13.636,0,14,listed service days,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,thin_line_days,25,13.636,1.833,11.364,1,4,listed service days,1,4,1,1,1,,2026-11-23,2026-12-06
-recent,ALL,All lines,thin_line_days,13.636,13.636,1,0,21,154,listed service days,21,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,trip_not_in_timetable,0,0,,0,0,3289,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5702,Apostolic,trip_not_in_timetable,0,0,,0,0,2108,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,trip_not_in_timetable,0,0,,0,0,6018,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1078,Central,trip_not_in_timetable,0,0,,0,0,2765,non-gps arrival rows,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,trip_not_in_timetable,0,0,,0,0,4538,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5701,Drexel,trip_not_in_timetable,0,0,,0,0,1473,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,trip_not_in_timetable,0,0,,0,0,2847,non-gps arrival rows,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,trip_not_in_timetable,0,0,,0,0,2696,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,trip_not_in_timetable,0,0,,0,0,3620,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1075,North,trip_not_in_timetable,0,0,,0,0,1440,non-gps arrival rows,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,trip_not_in_timetable,0,0,,0,0,3219,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,5715,Regents Express,trip_not_in_timetable,0,0,,0,0,382,non-gps arrival rows,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,trip_not_in_timetable,0,0,,0,0,2637,non-gps arrival rows,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,trip_not_in_timetable,0,0,,0,0,73,non-gps arrival rows,0,4,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,trip_not_in_timetable,0,0,,0,0,37105,non-gps arrival rows,0,14,,,,,2026-11-23,2026-12-06
-recent,4346,53rd Street Express,wrong_line_label,1.079,1.07,1.008,0.009,70,6488.3,bus-minutes under the line's label,1,8,1,1,1,,2026-11-23,2026-12-06
-recent,5702,Apostolic,wrong_line_label,0.887,1.07,0.83,-0.182,60,6761.3,bus-minutes under the line's label,2,8,2,2,2,,2026-11-23,2026-12-06
-recent,6126,Apostolic/Drexel,wrong_line_label,4.932,1.07,4.61,3.862,800,16219.7,bus-minutes under the line's label,6,9,3,4,4,low,2026-11-23,2026-12-06
-recent,1078,Central,wrong_line_label,0,1.07,0,-1.07,0,7813.1,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5704,Downtown Campus Connector,wrong_line_label,0.155,1.07,0.145,-0.914,60,38603.6,bus-minutes under the line's label,1,8,0,0,0,,2026-11-23,2026-12-06
-recent,5701,Drexel,wrong_line_label,0,1.07,0,-1.07,0,4760.4,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1077,East,wrong_line_label,0,1.07,0,-1.07,0,7873.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5700,Friend Center/Metra,wrong_line_label,1.637,1.07,1.53,0.567,120,7329.6,bus-minutes under the line's label,3,9,1,1,1,,2026-11-23,2026-12-06
-recent,5703,Midway Metra,wrong_line_label,2.668,1.07,2.494,1.598,190,7121.4,bus-minutes under the line's label,5,8,4,4,4,low,2026-11-23,2026-12-06
-recent,1075,North,wrong_line_label,0,1.07,0,-1.07,0,7295.1,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5699,Red Line/Arts Block,wrong_line_label,1.028,1.07,0.961,-0.042,120,11674.1,bus-minutes under the line's label,3,8,1,3,3,,2026-11-23,2026-12-06
-recent,5715,Regents Express,wrong_line_label,0,1.07,0,-1.07,0,1772.9,bus-minutes under the line's label,0,8,0,0,0,,2026-11-23,2026-12-06
-recent,1076,South,wrong_line_label,0,1.07,0,-1.07,0,7349.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-23,2026-12-06
-recent,5716,South Loop Shuttle,wrong_line_label,0,1.07,0,-1.07,0,1672.9,bus-minutes under the line's label,0,5,0,0,0,,2026-11-23,2026-12-06
-recent,ALL,All lines,wrong_line_label,1.07,1.07,1,0,1420,132734.8,bus-minutes under the line's label,21,14,,,,,2026-11-23,2026-12-06
+all,4346,53rd Street Express,double_logged_visits,0.037,0.067,0.554,-0.03,7,18882,arrival rows,7,45,5,5,5,,2026-10-08,2026-12-13
+all,5702,Apostolic,double_logged_visits,0.104,0.067,1.551,0.037,12,11551,arrival rows,12,45,8,8,8,,2026-10-08,2026-12-13
+all,6126,Apostolic/Drexel,double_logged_visits,0.027,0.067,0.398,-0.04,8,30025,arrival rows,8,45,5,7,7,,2026-10-08,2026-12-13
+all,1078,Central,double_logged_visits,0.02,0.067,0.295,-0.047,3,15193,arrival rows,3,67,3,3,3,,2026-10-08,2026-12-13
+all,5704,Downtown Campus Connector,double_logged_visits,0.193,0.067,2.886,0.126,47,24318,arrival rows,47,45,30,30,30,,2026-10-08,2026-12-13
+all,5701,Drexel,double_logged_visits,0.147,0.067,2.201,0.08,12,8142,arrival rows,12,45,10,10,10,,2026-10-08,2026-12-13
+all,1077,East,double_logged_visits,0.051,0.067,0.756,-0.016,7,13824,arrival rows,7,67,7,7,7,,2026-10-08,2026-12-13
+all,5700,Friend Center/Metra,double_logged_visits,0.026,0.067,0.385,-0.041,4,15507,arrival rows,4,45,4,4,4,,2026-10-08,2026-12-13
+all,5703,Midway Metra,double_logged_visits,0.03,0.067,0.448,-0.037,6,19988,arrival rows,6,45,6,6,6,,2026-10-08,2026-12-13
+all,1075,North,double_logged_visits,0.084,0.067,1.251,0.017,6,7161,arrival rows,6,67,5,5,5,,2026-10-08,2026-12-13
+all,5699,Red Line/Arts Block,double_logged_visits,0.028,0.067,0.413,-0.039,7,25296,arrival rows,7,47,6,6,6,,2026-10-08,2026-12-13
+all,5715,Regents Express,double_logged_visits,0.053,0.067,0.795,-0.014,1,1878,arrival rows,1,44,1,1,1,,2026-10-08,2026-12-13
+all,1076,South,double_logged_visits,0.106,0.067,1.577,0.039,13,12311,arrival rows,13,67,13,13,13,,2026-10-08,2026-12-13
+all,5716,South Loop Shuttle,double_logged_visits,0.777,0.067,11.599,0.71,4,515,arrival rows,4,20,2,2,2,,2026-10-08,2026-12-13
+all,ALL,All lines,double_logged_visits,0.067,0.067,1,0,137,204591,arrival rows,137,67,,,,,2026-10-08,2026-12-13
+all,4346,53rd Street Express,feed_skipped_stops,1.266,7.201,0.176,-5.935,239,18882,arrival rows,239,45,0,0,1,,2026-10-08,2026-12-13
+all,5702,Apostolic,feed_skipped_stops,3.073,7.201,0.427,-4.128,355,11551,arrival rows,355,45,1,1,2,,2026-10-08,2026-12-13
+all,6126,Apostolic/Drexel,feed_skipped_stops,4.5,7.201,0.625,-2.702,1351,30025,arrival rows,1351,45,2,4,4,,2026-10-08,2026-12-13
+all,1078,Central,feed_skipped_stops,4.798,7.201,0.666,-2.403,729,15193,arrival rows,729,67,3,5,9,,2026-10-08,2026-12-13
+all,5704,Downtown Campus Connector,feed_skipped_stops,12.176,7.201,1.691,4.975,2961,24318,arrival rows,2961,45,14,23,33,low,2026-10-08,2026-12-13
+all,5701,Drexel,feed_skipped_stops,4.753,7.201,0.66,-2.448,387,8142,arrival rows,387,45,2,5,7,,2026-10-08,2026-12-13
+all,1077,East,feed_skipped_stops,5.997,7.201,0.833,-1.204,829,13824,arrival rows,829,67,6,13,18,,2026-10-08,2026-12-13
+all,5700,Friend Center/Metra,feed_skipped_stops,2.251,7.201,0.313,-4.951,349,15507,arrival rows,349,45,0,0,1,,2026-10-08,2026-12-13
+all,5703,Midway Metra,feed_skipped_stops,4.378,7.201,0.608,-2.824,875,19988,arrival rows,875,45,1,1,1,,2026-10-08,2026-12-13
+all,1075,North,feed_skipped_stops,3.31,7.201,0.46,-3.892,237,7161,arrival rows,237,67,2,6,9,,2026-10-08,2026-12-13
+all,5699,Red Line/Arts Block,feed_skipped_stops,7.42,7.201,1.03,0.219,1877,25296,arrival rows,1877,47,0,8,11,,2026-10-08,2026-12-13
+all,5715,Regents Express,feed_skipped_stops,14.164,7.201,1.967,6.963,266,1878,arrival rows,266,44,16,32,36,medium,2026-10-08,2026-12-13
+all,1076,South,feed_skipped_stops,33.442,7.201,4.644,26.24,4117,12311,arrival rows,4117,67,64,65,65,high,2026-10-08,2026-12-13
+all,5716,South Loop Shuttle,feed_skipped_stops,31.262,7.201,4.341,24.061,161,515,arrival rows,161,20,16,16,16,high,2026-10-08,2026-12-13
+all,ALL,All lines,feed_skipped_stops,7.201,7.201,1,0,14733,204591,arrival rows,14733,67,,,,,2026-10-08,2026-12-13
+all,4346,53rd Street Express,frozen_gps,0,0.155,0,-0.155,0,36209.2,bus-minutes under the line's label,0,44,0,0,0,,2026-10-10,2026-12-13
+all,5702,Apostolic,frozen_gps,0,0.155,0,-0.155,0,36077.6,bus-minutes under the line's label,0,43,0,0,0,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,frozen_gps,0.073,0.155,0.468,-0.083,57.9,79537,bus-minutes under the line's label,2,45,1,1,1,,2026-10-10,2026-12-13
+all,1078,Central,frozen_gps,0,0.155,0,-0.155,0,37910.5,bus-minutes under the line's label,0,65,0,0,0,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,frozen_gps,0.498,0.155,3.204,0.343,990.2,198796.7,bus-minutes under the line's label,22,44,6,6,7,low,2026-10-10,2026-12-13
+all,5701,Drexel,frozen_gps,0,0.155,0,-0.155,0,25888.1,bus-minutes under the line's label,0,43,0,0,0,,2026-10-10,2026-12-13
+all,1077,East,frozen_gps,0,0.155,0,-0.155,0,36412.4,bus-minutes under the line's label,0,65,0,0,0,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,frozen_gps,0.017,0.155,0.11,-0.138,6.8,40047.3,bus-minutes under the line's label,1,45,1,1,1,,2026-10-10,2026-12-13
+all,5703,Midway Metra,frozen_gps,0,0.155,0,-0.155,0,37384.1,bus-minutes under the line's label,0,44,0,0,0,,2026-10-10,2026-12-13
+all,1075,North,frozen_gps,0,0.155,0,-0.155,0,33951.9,bus-minutes under the line's label,0,65,0,0,0,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,frozen_gps,0,0.155,0,-0.155,0,66922.4,bus-minutes under the line's label,0,47,0,0,0,,2026-10-10,2026-12-13
+all,5715,Regents Express,frozen_gps,0,0.155,0,-0.155,0,9495.8,bus-minutes under the line's label,0,43,0,0,0,,2026-10-10,2026-12-13
+all,1076,South,frozen_gps,0,0.155,0,-0.155,0,32244,bus-minutes under the line's label,0,65,0,0,0,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,frozen_gps,0,0.155,0,-0.155,0,7630.4,bus-minutes under the line's label,0,27,0,0,0,,2026-10-10,2026-12-13
+all,ALL,All lines,frozen_gps,0.155,0.155,1,0,1054.9,678507.1,bus-minutes under the line's label,25,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,gps_only_rows,2.166,8.199,0.264,-6.033,409,18882,arrival rows,409,45,2,2,2,,2026-10-08,2026-12-13
+all,5702,Apostolic,gps_only_rows,2.866,8.199,0.349,-5.334,331,11551,arrival rows,331,45,0,0,1,,2026-10-08,2026-12-13
+all,6126,Apostolic/Drexel,gps_only_rows,2.914,8.199,0.355,-5.285,875,30025,arrival rows,875,45,1,1,2,,2026-10-08,2026-12-13
+all,1078,Central,gps_only_rows,16.106,8.199,1.964,7.907,2447,15193,arrival rows,2447,67,35,44,47,medium,2026-10-08,2026-12-13
+all,5704,Downtown Campus Connector,gps_only_rows,7.982,8.199,0.973,-0.218,1941,24318,arrival rows,1941,45,1,9,11,,2026-10-08,2026-12-13
+all,5701,Drexel,gps_only_rows,2.702,8.199,0.33,-5.497,220,8142,arrival rows,220,45,0,1,2,,2026-10-08,2026-12-13
+all,1077,East,gps_only_rows,2.894,8.199,0.353,-5.306,400,13824,arrival rows,400,67,1,3,5,,2026-10-08,2026-12-13
+all,5700,Friend Center/Metra,gps_only_rows,3.779,8.199,0.461,-4.42,586,15507,arrival rows,586,45,1,3,3,,2026-10-08,2026-12-13
+all,5703,Midway Metra,gps_only_rows,3.487,8.199,0.425,-4.712,697,19988,arrival rows,697,45,0,1,2,,2026-10-08,2026-12-13
+all,1075,North,gps_only_rows,3.756,8.199,0.458,-4.443,269,7161,arrival rows,269,67,3,5,6,,2026-10-08,2026-12-13
+all,5699,Red Line/Arts Block,gps_only_rows,26.601,8.199,3.244,18.402,6729,25296,arrival rows,6729,47,40,43,43,high,2026-10-08,2026-12-13
+all,5715,Regents Express,gps_only_rows,8.626,8.199,1.052,0.427,162,1878,arrival rows,162,44,7,15,17,,2026-10-08,2026-12-13
+all,1076,South,gps_only_rows,13.573,8.199,1.655,5.374,1671,12311,arrival rows,1671,67,17,17,17,medium,2026-10-08,2026-12-13
+all,5716,South Loop Shuttle,gps_only_rows,7.379,8.199,0.9,-0.821,38,515,arrival rows,38,20,4,5,6,,2026-10-08,2026-12-13
+all,ALL,All lines,gps_only_rows,8.199,8.199,1,0,16775,204591,arrival rows,16775,67,,,,,2026-10-08,2026-12-13
+all,4346,53rd Street Express,listed_stops_not_driven,0,1.266,0,-1.266,0,16,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5702,Apostolic,listed_stops_not_driven,0,1.266,0,-1.266,0,10,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,listed_stops_not_driven,0,1.266,0,-1.266,0,12,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,1078,Central,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5701,Drexel,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,1077,East,listed_stops_not_driven,0,1.266,0,-1.266,0,13,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,listed_stops_not_driven,0,1.266,0,-1.266,0,12,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5703,Midway Metra,listed_stops_not_driven,0,1.266,0,-1.266,0,14,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,1075,North,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,listed_stops_not_driven,0,1.266,0,-1.266,0,11,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,5715,Regents Express,listed_stops_not_driven,0,1.266,0,-1.266,0,7,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,1076,South,listed_stops_not_driven,12.5,1.266,9.875,11.234,2,16,stops of the line's route order,2,65,,,,low,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,listed_stops_not_driven,0,1.266,0,-1.266,0,5,stops of the line's route order,0,65,,,,,2026-10-10,2026-12-13
+all,ALL,All lines,listed_stops_not_driven,1.266,1.266,1,0,2,158,stops of the line's route order,2,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,listed_time_no_bus,9.153,9.303,0.984,-0.15,294,3212,listed 10-min bins with the feed alive,294,45,3,3,4,,2026-10-10,2026-12-13
+all,5702,Apostolic,listed_time_no_bus,5.679,9.303,0.61,-3.624,79,1391,listed 10-min bins with the feed alive,79,44,4,4,5,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,listed_time_no_bus,4.356,9.303,0.468,-4.947,166,3811,listed 10-min bins with the feed alive,166,45,2,2,2,,2026-10-10,2026-12-13
+all,1078,Central,listed_time_no_bus,1.828,9.303,0.196,-7.475,51,2790,listed 10-min bins with the feed alive,51,65,1,2,3,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,listed_time_no_bus,11.791,9.303,1.267,2.488,551,4673,listed 10-min bins with the feed alive,551,45,2,2,7,low,2026-10-10,2026-12-13
+all,5701,Drexel,listed_time_no_bus,2.374,9.303,0.255,-6.929,32,1348,listed 10-min bins with the feed alive,32,44,2,2,2,,2026-10-10,2026-12-13
+all,1077,East,listed_time_no_bus,7.857,9.303,0.845,-1.446,272,3462,listed 10-min bins with the feed alive,272,65,5,11,14,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,listed_time_no_bus,16.928,9.303,1.82,7.625,820,4844,listed 10-min bins with the feed alive,820,65,22,22,23,medium,2026-10-10,2026-12-13
+all,5703,Midway Metra,listed_time_no_bus,17.503,9.303,1.881,8.2,436,2491,listed 10-min bins with the feed alive,436,45,16,32,36,medium,2026-10-10,2026-12-13
+all,1075,North,listed_time_no_bus,9.33,9.303,1.003,0.027,323,3462,listed 10-min bins with the feed alive,323,65,8,13,17,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,listed_time_no_bus,3.962,9.303,0.426,-5.341,152,3836,listed 10-min bins with the feed alive,152,45,2,2,2,,2026-10-10,2026-12-13
+all,5715,Regents Express,listed_time_no_bus,14.488,9.303,1.557,5.185,143,987,listed 10-min bins with the feed alive,143,45,10,11,11,medium,2026-10-10,2026-12-13
+all,1076,South,listed_time_no_bus,9.879,9.303,1.062,0.576,342,3462,listed 10-min bins with the feed alive,342,65,7,16,21,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,listed_time_no_bus,14.286,9.303,1.536,4.983,111,777,listed 10-min bins with the feed alive,111,19,4,6,8,low,2026-10-10,2026-12-13
+all,ALL,All lines,listed_time_no_bus,9.303,9.303,1,0,3772,40546,listed 10-min bins with the feed alive,3772,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,no_passio_time,9.283,14.455,0.642,-5.172,1614,17387,non-gps arrival rows since Oct 12 noon,1614,43,0,0,1,,2026-10-12,2026-12-13
+all,5702,Apostolic,no_passio_time,11.9,14.455,0.823,-2.555,1250,10504,non-gps arrival rows since Oct 12 noon,1250,42,2,3,6,,2026-10-12,2026-12-13
+all,6126,Apostolic/Drexel,no_passio_time,12.612,14.455,0.872,-1.843,3543,28093,non-gps arrival rows since Oct 12 noon,3543,43,1,5,6,,2026-10-12,2026-12-13
+all,1078,Central,no_passio_time,13.05,14.455,0.903,-1.405,1556,11923,non-gps arrival rows since Oct 12 noon,1556,63,3,8,10,,2026-10-12,2026-12-13
+all,5704,Downtown Campus Connector,no_passio_time,30.049,14.455,2.079,15.594,6425,21382,non-gps arrival rows since Oct 12 noon,6425,43,31,31,31,high,2026-10-12,2026-12-13
+all,5701,Drexel,no_passio_time,13.374,14.455,0.925,-1.081,997,7455,non-gps arrival rows since Oct 12 noon,997,42,7,13,16,,2026-10-12,2026-12-13
+all,1077,East,no_passio_time,21.931,14.455,1.517,7.475,2740,12494,non-gps arrival rows since Oct 12 noon,2740,63,12,40,45,medium,2026-10-12,2026-12-13
+all,5700,Friend Center/Metra,no_passio_time,6.087,14.455,0.421,-8.369,854,14031,non-gps arrival rows since Oct 12 noon,854,43,1,1,1,,2026-10-12,2026-12-13
+all,5703,Midway Metra,no_passio_time,10.57,14.455,0.731,-3.885,1926,18222,non-gps arrival rows since Oct 12 noon,1926,43,4,7,8,,2026-10-12,2026-12-13
+all,1075,North,no_passio_time,29.3,14.455,2.027,14.845,1891,6454,non-gps arrival rows since Oct 12 noon,1891,63,40,48,48,high,2026-10-12,2026-12-13
+all,5699,Red Line/Arts Block,no_passio_time,10.856,14.455,0.751,-3.599,1920,17686,non-gps arrival rows since Oct 12 noon,1920,43,0,0,1,,2026-10-12,2026-12-13
+all,5715,Regents Express,no_passio_time,13.685,14.455,0.947,-0.77,228,1666,non-gps arrival rows since Oct 12 noon,228,42,5,7,12,,2026-10-12,2026-12-13
+all,1076,South,no_passio_time,5.953,14.455,0.412,-8.502,601,10096,non-gps arrival rows since Oct 12 noon,601,63,0,0,3,,2026-10-12,2026-12-13
+all,5716,South Loop Shuttle,no_passio_time,36.508,14.455,2.526,22.053,161,441,non-gps arrival rows since Oct 12 noon,161,18,10,10,10,high,2026-10-12,2026-12-13
+all,ALL,All lines,no_passio_time,14.455,14.455,1,0,25706,177834,non-gps arrival rows since Oct 12 noon,25706,63,,,,,2026-10-12,2026-12-13
+all,4346,53rd Street Express,report_gaps,0.161,1.345,0.12,-1.184,58.3,36209.2,bus-minutes under the line's label,21,44,0,0,1,,2026-10-10,2026-12-13
+all,5702,Apostolic,report_gaps,2.388,1.345,1.776,1.043,861.6,36077.6,bus-minutes under the line's label,227,43,23,23,23,medium,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,report_gaps,1.886,1.345,1.403,0.542,1500.4,79537,bus-minutes under the line's label,346,45,9,9,9,low,2026-10-10,2026-12-13
+all,1078,Central,report_gaps,2.147,1.345,1.596,0.802,813.8,37910.5,bus-minutes under the line's label,239,65,13,13,13,low,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,report_gaps,1.904,1.345,1.416,0.559,3785.7,198796.7,bus-minutes under the line's label,711,44,5,6,8,low,2026-10-10,2026-12-13
+all,5701,Drexel,report_gaps,0.533,1.345,0.397,-0.812,138.1,25888.1,bus-minutes under the line's label,38,43,3,6,7,,2026-10-10,2026-12-13
+all,1077,East,report_gaps,1.423,1.345,1.058,0.078,518.1,36412.4,bus-minutes under the line's label,126,65,9,10,10,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,report_gaps,0.573,1.345,0.426,-0.772,229.5,40047.3,bus-minutes under the line's label,65,45,3,3,3,,2026-10-10,2026-12-13
+all,5703,Midway Metra,report_gaps,0.583,1.345,0.434,-0.762,218,37384.1,bus-minutes under the line's label,51,44,3,4,6,,2026-10-10,2026-12-13
+all,1075,North,report_gaps,0.903,1.345,0.671,-0.442,306.6,33951.9,bus-minutes under the line's label,82,65,3,5,7,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,report_gaps,0.295,1.345,0.22,-1.05,197.6,66922.4,bus-minutes under the line's label,51,47,1,2,3,,2026-10-10,2026-12-13
+all,5715,Regents Express,report_gaps,1.068,1.345,0.794,-0.277,101.4,9495.8,bus-minutes under the line's label,29,43,4,4,5,,2026-10-10,2026-12-13
+all,1076,South,report_gaps,1.027,1.345,0.763,-0.318,331.1,32244,bus-minutes under the line's label,102,65,5,6,6,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,report_gaps,0.848,1.345,0.63,-0.497,64.7,7630.4,bus-minutes under the line's label,20,27,1,1,2,,2026-10-10,2026-12-13
+all,ALL,All lines,report_gaps,1.345,1.345,1,0,9125,678507.1,bus-minutes under the line's label,2108,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,row_time_off_gps,0.198,0.558,0.354,-0.36,34,17187,logged stop visits driven past (GPS),34,43,0,1,1,,2026-10-10,2026-12-13
+all,5702,Apostolic,row_time_off_gps,0.157,0.558,0.281,-0.401,13,8278,logged stop visits driven past (GPS),13,43,0,1,1,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,row_time_off_gps,0.155,0.558,0.277,-0.403,35,22642,logged stop visits driven past (GPS),35,43,0,0,0,,2026-10-10,2026-12-13
+all,1078,Central,row_time_off_gps,0.415,0.558,0.743,-0.143,52,12541,logged stop visits driven past (GPS),52,65,11,13,13,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,row_time_off_gps,0.325,0.558,0.583,-0.233,55,16903,logged stop visits driven past (GPS),55,43,2,3,6,,2026-10-10,2026-12-13
+all,5701,Drexel,row_time_off_gps,1.516,0.558,2.717,0.958,97,6397,logged stop visits driven past (GPS),97,43,25,26,27,,2026-10-10,2026-12-13
+all,1077,East,row_time_off_gps,0.008,0.558,0.015,-0.55,1,11801,logged stop visits driven past (GPS),1,65,0,0,0,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,row_time_off_gps,0.269,0.558,0.482,-0.289,33,12277,logged stop visits driven past (GPS),33,43,0,0,1,,2026-10-10,2026-12-13
+all,5703,Midway Metra,row_time_off_gps,0.132,0.558,0.236,-0.426,22,16719,logged stop visits driven past (GPS),22,43,0,0,1,,2026-10-10,2026-12-13
+all,1075,North,row_time_off_gps,0.102,0.558,0.183,-0.456,6,5878,logged stop visits driven past (GPS),6,65,3,5,6,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,row_time_off_gps,2.367,0.558,4.242,1.809,565,23867,logged stop visits driven past (GPS),565,43,41,42,43,low,2026-10-10,2026-12-13
+all,5715,Regents Express,row_time_off_gps,0,0.558,0,-0.558,0,1523,logged stop visits driven past (GPS),0,42,0,0,0,,2026-10-10,2026-12-13
+all,1076,South,row_time_off_gps,0.159,0.558,0.284,-0.399,17,10711,logged stop visits driven past (GPS),17,65,2,3,4,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,row_time_off_gps,0.707,0.558,1.266,0.149,2,283,logged stop visits driven past (GPS),2,19,2,2,2,,2026-10-10,2026-12-13
+all,ALL,All lines,row_time_off_gps,0.558,0.558,1,0,932,167007,logged stop visits driven past (GPS),932,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,rows_outside_hours,0.005,0.629,0.009,-0.623,1,18460,arrival rows on days with a timetable,1,44,0,0,0,,2026-10-09,2026-12-13
+all,5702,Apostolic,rows_outside_hours,0.937,0.629,1.491,0.309,106,11308,arrival rows on days with a timetable,106,44,10,11,12,,2026-10-09,2026-12-13
+all,6126,Apostolic/Drexel,rows_outside_hours,0.041,0.629,0.065,-0.588,12,29449,arrival rows on days with a timetable,12,44,0,1,2,,2026-10-09,2026-12-13
+all,1078,Central,rows_outside_hours,4.996,0.629,7.945,4.367,747,14953,arrival rows on days with a timetable,747,66,61,62,62,medium,2026-10-09,2026-12-13
+all,5704,Downtown Campus Connector,rows_outside_hours,0.008,0.629,0.013,-0.62,2,23925,arrival rows on days with a timetable,2,44,0,0,0,,2026-10-09,2026-12-13
+all,5701,Drexel,rows_outside_hours,1.099,0.629,1.747,0.47,88,8010,arrival rows on days with a timetable,88,44,6,8,8,,2026-10-09,2026-12-13
+all,1077,East,rows_outside_hours,0.007,0.629,0.012,-0.621,1,13531,arrival rows on days with a timetable,1,66,0,0,0,,2026-10-09,2026-12-13
+all,5700,Friend Center/Metra,rows_outside_hours,0.806,0.629,1.281,0.177,122,15142,arrival rows on days with a timetable,122,44,5,5,6,,2026-10-09,2026-12-13
+all,5703,Midway Metra,rows_outside_hours,0.525,0.629,0.835,-0.104,103,19617,arrival rows on days with a timetable,103,44,7,10,11,,2026-10-09,2026-12-13
+all,1075,North,rows_outside_hours,0,0.629,0,-0.629,0,7092,arrival rows on days with a timetable,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5699,Red Line/Arts Block,rows_outside_hours,0.116,0.629,0.185,-0.512,29,24897,arrival rows on days with a timetable,29,46,0,0,1,,2026-10-09,2026-12-13
+all,5715,Regents Express,rows_outside_hours,2.221,0.629,3.532,1.592,41,1846,arrival rows on days with a timetable,41,43,20,20,20,low,2026-10-09,2026-12-13
+all,1076,South,rows_outside_hours,0.098,0.629,0.155,-0.531,12,12288,arrival rows on days with a timetable,12,66,2,3,3,,2026-10-09,2026-12-13
+all,5716,South Loop Shuttle,rows_outside_hours,0,0.629,0,-0.629,0,515,arrival rows on days with a timetable,0,20,0,0,0,,2026-10-09,2026-12-13
+all,ALL,All lines,rows_outside_hours,0.629,0.629,1,0,1264,201033,arrival rows on days with a timetable,1264,66,,,,,2026-10-09,2026-12-13
+all,4346,53rd Street Express,service_under_other_label,0.138,1.291,0.107,-1.153,50,36209.2,bus-minutes under the line's label,1,44,1,1,1,,2026-10-10,2026-12-13
+all,5702,Apostolic,service_under_other_label,0.554,1.291,0.429,-0.737,200,36077.6,bus-minutes under the line's label,4,43,3,3,3,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,service_under_other_label,2.351,1.291,1.821,1.06,1870,79537,bus-minutes under the line's label,34,45,16,19,20,medium,2026-10-10,2026-12-13
+all,1078,Central,service_under_other_label,1.424,1.291,1.103,0.133,540,37910.5,bus-minutes under the line's label,4,65,4,4,4,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,service_under_other_label,0.614,1.291,0.475,-0.677,1220,198796.7,bus-minutes under the line's label,31,44,2,8,9,,2026-10-10,2026-12-13
+all,5701,Drexel,service_under_other_label,0.116,1.291,0.09,-1.175,30,25888.1,bus-minutes under the line's label,1,43,1,1,1,,2026-10-10,2026-12-13
+all,1077,East,service_under_other_label,1.538,1.291,1.191,0.247,560,36412.4,bus-minutes under the line's label,8,65,6,6,6,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,service_under_other_label,5.244,1.291,4.062,3.953,2100,40047.3,bus-minutes under the line's label,27,45,24,25,25,medium,2026-10-10,2026-12-13
+all,5703,Midway Metra,service_under_other_label,0.267,1.291,0.207,-1.024,100,37384.1,bus-minutes under the line's label,2,44,2,2,2,,2026-10-10,2026-12-13
+all,1075,North,service_under_other_label,0.825,1.291,0.639,-0.466,280,33951.9,bus-minutes under the line's label,6,65,6,6,6,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,service_under_other_label,1.27,1.291,0.984,-0.021,850,66922.4,bus-minutes under the line's label,18,47,8,14,15,,2026-10-10,2026-12-13
+all,5715,Regents Express,service_under_other_label,3.581,1.291,2.773,2.289,340,9495.8,bus-minutes under the line's label,4,43,3,3,3,,2026-10-10,2026-12-13
+all,1076,South,service_under_other_label,1.83,1.291,1.417,0.539,590,32244,bus-minutes under the line's label,11,65,7,7,7,low,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,service_under_other_label,0.393,1.291,0.305,-0.898,30,7630.4,bus-minutes under the line's label,1,27,1,1,1,,2026-10-10,2026-12-13
+all,ALL,All lines,service_under_other_label,1.291,1.291,1,0,8760,678507.1,bus-minutes under the line's label,152,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,stops_missed,0.081,0.39,0.209,-0.309,14,17201,stop visits driven past (GPS),14,43,0,0,2,,2026-10-10,2026-12-13
+all,5702,Apostolic,stops_missed,1.016,0.39,2.605,0.626,85,8365,stop visits driven past (GPS),85,43,18,21,25,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,stops_missed,0.396,0.39,1.014,0.006,90,22746,stop visits driven past (GPS),90,43,6,8,10,,2026-10-10,2026-12-13
+all,1078,Central,stops_missed,0.342,0.39,0.876,-0.048,43,12585,stop visits driven past (GPS),43,65,10,12,16,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,stops_missed,0.746,0.39,1.912,0.356,127,17030,stop visits driven past (GPS),127,43,20,21,24,,2026-10-10,2026-12-13
+all,5701,Drexel,stops_missed,0.249,0.39,0.64,-0.141,16,6414,stop visits driven past (GPS),16,43,4,9,9,,2026-10-10,2026-12-13
+all,1077,East,stops_missed,0.11,0.39,0.282,-0.28,13,11814,stop visits driven past (GPS),13,65,3,4,5,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,stops_missed,0.146,0.39,0.375,-0.244,18,12297,stop visits driven past (GPS),18,43,1,1,1,,2026-10-10,2026-12-13
+all,5703,Midway Metra,stops_missed,0.352,0.39,0.902,-0.038,59,16779,stop visits driven past (GPS),59,43,4,7,15,,2026-10-10,2026-12-13
+all,1075,North,stops_missed,0.068,0.39,0.174,-0.322,4,5882,stop visits driven past (GPS),4,65,2,2,2,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,stops_missed,0.384,0.39,0.985,-0.006,92,23959,stop visits driven past (GPS),92,43,3,4,8,,2026-10-10,2026-12-13
+all,5715,Regents Express,stops_missed,0.327,0.39,0.839,-0.063,5,1528,stop visits driven past (GPS),5,42,5,5,5,,2026-10-10,2026-12-13
+all,1076,South,stops_missed,0.778,0.39,1.995,0.388,84,10795,stop visits driven past (GPS),84,65,21,25,37,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,stops_missed,1.394,0.39,3.573,1.004,4,287,stop visits driven past (GPS),4,19,3,3,3,,2026-10-10,2026-12-13
+all,ALL,All lines,stops_missed,0.39,0.39,1,0,654,167682,stop visits driven past (GPS),654,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5702,Apostolic,stops_rarely_logged,0,0,,0,0,10,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,1078,Central,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5701,Drexel,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,1077,East,stops_rarely_logged,0,0,,0,0,13,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5703,Midway Metra,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,1075,North,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,stops_rarely_logged,0,0,,0,0,11,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5715,Regents Express,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,1076,South,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,stops_rarely_logged,0,0,,0,0,5,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,ALL,All lines,stops_rarely_logged,0,0,,0,0,158,stops the line's buses come within 120 m of (the line's route order),0,65,,,,,2026-10-10,2026-12-13
+all,4346,53rd Street Express,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,5702,Apostolic,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,6126,Apostolic/Drexel,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,1078,Central,thin_line_days,3.03,4.596,0.659,-1.566,2,66,listed service days,2,66,2,2,2,,2026-10-09,2026-12-13
+all,5704,Downtown Campus Connector,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,5701,Drexel,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,1077,East,thin_line_days,0,4.596,0,-4.596,0,66,listed service days,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5700,Friend Center/Metra,thin_line_days,3.03,4.596,0.659,-1.566,2,66,listed service days,2,66,2,2,2,,2026-10-09,2026-12-13
+all,5703,Midway Metra,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,1075,North,thin_line_days,0,4.596,0,-4.596,0,66,listed service days,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5699,Red Line/Arts Block,thin_line_days,4.348,4.596,0.946,-0.248,2,46,listed service days,2,46,2,2,2,,2026-10-09,2026-12-13
+all,5715,Regents Express,thin_line_days,19.565,4.596,4.257,14.969,9,46,listed service days,9,46,9,9,9,medium,2026-10-09,2026-12-13
+all,1076,South,thin_line_days,6.061,4.596,1.319,1.465,4,66,listed service days,4,66,4,4,4,,2026-10-09,2026-12-13
+all,5716,South Loop Shuttle,thin_line_days,10,4.596,2.176,5.404,2,20,listed service days,2,20,2,2,2,low,2026-10-09,2026-12-13
+all,ALL,All lines,thin_line_days,4.596,4.596,1,0,33,718,listed service days,33,66,,,,,2026-10-09,2026-12-13
+all,4346,53rd Street Express,trip_not_in_timetable,0,0,,0,0,18051,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,5702,Apostolic,trip_not_in_timetable,0,0,,0,0,10977,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,6126,Apostolic/Drexel,trip_not_in_timetable,0,0,,0,0,28574,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,1078,Central,trip_not_in_timetable,0,0,,0,0,12506,non-gps arrival rows,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5704,Downtown Campus Connector,trip_not_in_timetable,0,0,,0,0,21984,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,5701,Drexel,trip_not_in_timetable,0,0,,0,0,7790,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,1077,East,trip_not_in_timetable,0,0,,0,0,13131,non-gps arrival rows,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5700,Friend Center/Metra,trip_not_in_timetable,0,0,,0,0,14556,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,5703,Midway Metra,trip_not_in_timetable,0,0,,0,0,18920,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,1075,North,trip_not_in_timetable,0,0,,0,0,6823,non-gps arrival rows,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5699,Red Line/Arts Block,trip_not_in_timetable,0,0,,0,0,18168,non-gps arrival rows,0,44,0,0,0,,2026-10-09,2026-12-13
+all,5715,Regents Express,trip_not_in_timetable,0,0,,0,0,1684,non-gps arrival rows,0,43,0,0,0,,2026-10-09,2026-12-13
+all,1076,South,trip_not_in_timetable,0,0,,0,0,10617,non-gps arrival rows,0,66,0,0,0,,2026-10-09,2026-12-13
+all,5716,South Loop Shuttle,trip_not_in_timetable,0,0,,0,0,477,non-gps arrival rows,0,20,0,0,0,,2026-10-09,2026-12-13
+all,ALL,All lines,trip_not_in_timetable,0,0,,0,0,184258,non-gps arrival rows,0,66,,,,,2026-10-09,2026-12-13
+all,4346,53rd Street Express,wrong_line_label,0.718,1.291,0.556,-0.573,260,36209.2,bus-minutes under the line's label,6,44,5,5,5,,2026-10-10,2026-12-13
+all,5702,Apostolic,wrong_line_label,1.33,1.291,1.031,0.039,480,36077.6,bus-minutes under the line's label,10,43,9,9,9,,2026-10-10,2026-12-13
+all,6126,Apostolic/Drexel,wrong_line_label,3.621,1.291,2.805,2.33,2880,79537,bus-minutes under the line's label,35,45,18,24,24,high,2026-10-10,2026-12-13
+all,1078,Central,wrong_line_label,0.158,1.291,0.123,-1.133,60,37910.5,bus-minutes under the line's label,1,65,1,1,1,,2026-10-10,2026-12-13
+all,5704,Downtown Campus Connector,wrong_line_label,0.322,1.291,0.249,-0.969,640,198796.7,bus-minutes under the line's label,12,44,2,2,2,,2026-10-10,2026-12-13
+all,5701,Drexel,wrong_line_label,0.773,1.291,0.598,-0.519,200,25888.1,bus-minutes under the line's label,4,43,4,4,4,,2026-10-10,2026-12-13
+all,1077,East,wrong_line_label,0.33,1.291,0.255,-0.962,120,36412.4,bus-minutes under the line's label,3,65,3,3,3,,2026-10-10,2026-12-13
+all,5700,Friend Center/Metra,wrong_line_label,2.322,1.291,1.799,1.031,930,40047.3,bus-minutes under the line's label,14,45,9,9,9,medium,2026-10-10,2026-12-13
+all,5703,Midway Metra,wrong_line_label,3.13,1.291,2.424,1.839,1170,37384.1,bus-minutes under the line's label,28,44,22,22,22,medium,2026-10-10,2026-12-13
+all,1075,North,wrong_line_label,0.177,1.291,0.137,-1.114,60,33951.9,bus-minutes under the line's label,1,65,1,1,1,,2026-10-10,2026-12-13
+all,5699,Red Line/Arts Block,wrong_line_label,2.077,1.291,1.609,0.786,1390,66922.4,bus-minutes under the line's label,29,47,16,19,21,low,2026-10-10,2026-12-13
+all,5715,Regents Express,wrong_line_label,1.79,1.291,1.387,0.499,170,9495.8,bus-minutes under the line's label,4,43,4,4,4,,2026-10-10,2026-12-13
+all,1076,South,wrong_line_label,1.054,1.291,0.817,-0.237,340,32244,bus-minutes under the line's label,3,65,2,2,2,,2026-10-10,2026-12-13
+all,5716,South Loop Shuttle,wrong_line_label,0.786,1.291,0.609,-0.505,60,7630.4,bus-minutes under the line's label,2,27,1,1,1,,2026-10-10,2026-12-13
+all,ALL,All lines,wrong_line_label,1.291,1.291,1,0,8760,678507.1,bus-minutes under the line's label,152,65,,,,,2026-10-10,2026-12-13
+recent,4346,53rd Street Express,double_logged_visits,0.048,0.073,0.652,-0.026,2,4174,arrival rows,2,10,1,1,1,,2026-11-30,2026-12-13
+recent,5702,Apostolic,double_logged_visits,0.188,0.073,2.555,0.114,5,2664,arrival rows,5,10,2,2,2,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,double_logged_visits,0.026,0.073,0.358,-0.047,2,7603,arrival rows,2,10,0,2,2,,2026-11-30,2026-12-13
+recent,1078,Central,double_logged_visits,0,0.073,0,-0.073,0,3174,arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,double_logged_visits,0.229,0.073,3.121,0.156,14,6105,arrival rows,14,10,8,8,8,,2026-11-30,2026-12-13
+recent,5701,Drexel,double_logged_visits,0.056,0.073,0.762,-0.017,1,1786,arrival rows,1,10,1,1,1,,2026-11-30,2026-12-13
+recent,1077,East,double_logged_visits,0,0.073,0,-0.073,0,3088,arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,double_logged_visits,0.054,0.073,0.736,-0.019,2,3700,arrival rows,2,10,2,2,2,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,double_logged_visits,0.043,0.073,0.588,-0.03,2,4630,arrival rows,2,10,2,2,2,,2026-11-30,2026-12-13
+recent,1075,North,double_logged_visits,0,0.073,0,-0.073,0,1590,arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,double_logged_visits,0.018,0.073,0.24,-0.056,1,5678,arrival rows,1,10,1,1,1,,2026-11-30,2026-12-13
+recent,5715,Regents Express,double_logged_visits,0,0.073,0,-0.073,0,490,arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,double_logged_visits,0.175,0.073,2.381,0.101,5,2858,arrival rows,5,14,5,5,5,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,double_logged_visits,1,0.073,13.611,0.927,1,100,arrival rows,1,4,1,1,1,,2026-11-30,2026-12-13
+recent,ALL,All lines,double_logged_visits,0.073,0.073,1,0,35,47640,arrival rows,35,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,feed_skipped_stops,1.102,5.995,0.184,-4.893,46,4174,arrival rows,46,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,feed_skipped_stops,2.665,5.995,0.445,-3.33,71,2664,arrival rows,71,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,feed_skipped_stops,4.367,5.995,0.728,-1.628,332,7603,arrival rows,332,10,0,0,1,,2026-11-30,2026-12-13
+recent,1078,Central,feed_skipped_stops,2.962,5.995,0.494,-3.033,94,3174,arrival rows,94,14,0,2,2,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,feed_skipped_stops,9.238,5.995,1.541,3.243,564,6105,arrival rows,564,10,1,6,10,low,2026-11-30,2026-12-13
+recent,5701,Drexel,feed_skipped_stops,4.311,5.995,0.719,-1.684,77,1786,arrival rows,77,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,feed_skipped_stops,4.793,5.995,0.799,-1.202,148,3088,arrival rows,148,14,1,3,5,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,feed_skipped_stops,1.919,5.995,0.32,-4.076,71,3700,arrival rows,71,10,0,0,0,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,feed_skipped_stops,3.737,5.995,0.623,-2.258,173,4630,arrival rows,173,10,0,0,0,,2026-11-30,2026-12-13
+recent,1075,North,feed_skipped_stops,3.459,5.995,0.577,-2.536,55,1590,arrival rows,55,14,1,2,3,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,feed_skipped_stops,6.393,5.995,1.066,0.398,363,5678,arrival rows,363,10,2,2,3,,2026-11-30,2026-12-13
+recent,5715,Regents Express,feed_skipped_stops,13.265,5.995,2.213,7.27,65,490,arrival rows,65,10,8,8,9,medium,2026-11-30,2026-12-13
+recent,1076,South,feed_skipped_stops,26.697,5.995,4.453,20.702,763,2858,arrival rows,763,14,14,14,14,high,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,feed_skipped_stops,34,5.995,5.671,28.005,34,100,arrival rows,34,4,3,3,3,medium,2026-11-30,2026-12-13
+recent,ALL,All lines,feed_skipped_stops,5.995,5.995,1,0,2856,47640,arrival rows,2856,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,frozen_gps,0,0.029,0,-0.029,0,8194.7,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,frozen_gps,0,0.029,0,-0.029,0,8240.3,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,frozen_gps,0,0.029,0,-0.029,0,18424.6,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,frozen_gps,0,0.029,0,-0.029,0,8096.5,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,frozen_gps,0.082,0.029,2.784,0.052,39.4,48156.5,bus-minutes under the line's label,6,10,2,2,2,,2026-11-30,2026-12-13
+recent,5701,Drexel,frozen_gps,0,0.029,0,-0.029,0,5788.8,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,frozen_gps,0,0.029,0,-0.029,0,8257.2,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,frozen_gps,0.071,0.029,2.403,0.041,6.8,9680,bus-minutes under the line's label,1,10,1,1,1,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,frozen_gps,0,0.029,0,-0.029,0,8702.5,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1075,North,frozen_gps,0,0.029,0,-0.029,0,7327,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,frozen_gps,0,0.029,0,-0.029,0,14586.8,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5715,Regents Express,frozen_gps,0,0.029,0,-0.029,0,2272.7,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,frozen_gps,0,0.029,0,-0.029,0,7540.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,frozen_gps,0,0.029,0,-0.029,0,2083.8,bus-minutes under the line's label,0,6,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,frozen_gps,0.029,0.029,1,0,46.2,157351.9,bus-minutes under the line's label,7,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,gps_only_rows,0.839,7.326,0.114,-6.487,35,4174,arrival rows,35,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,gps_only_rows,2.928,7.326,0.4,-4.398,78,2664,arrival rows,78,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,gps_only_rows,2.644,7.326,0.361,-4.682,201,7603,arrival rows,201,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,gps_only_rows,14.997,7.326,2.047,7.671,476,3174,arrival rows,476,14,8,11,11,medium,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,gps_only_rows,6.323,7.326,0.863,-1.003,386,6105,arrival rows,386,10,0,0,1,,2026-11-30,2026-12-13
+recent,5701,Drexel,gps_only_rows,2.128,7.326,0.29,-5.198,38,1786,arrival rows,38,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,gps_only_rows,2.753,7.326,0.376,-4.573,85,3088,arrival rows,85,14,0,0,1,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,gps_only_rows,2.892,7.326,0.395,-4.434,107,3700,arrival rows,107,10,0,0,0,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,gps_only_rows,2.786,7.326,0.38,-4.54,129,4630,arrival rows,129,10,0,0,1,,2026-11-30,2026-12-13
+recent,1075,North,gps_only_rows,4.906,7.326,0.67,-2.42,78,1590,arrival rows,78,14,2,3,3,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,gps_only_rows,27.721,7.326,3.784,20.395,1574,5678,arrival rows,1574,10,10,10,10,high,2026-11-30,2026-12-13
+recent,5715,Regents Express,gps_only_rows,1.633,7.326,0.223,-5.693,8,490,arrival rows,8,10,0,1,1,,2026-11-30,2026-12-13
+recent,1076,South,gps_only_rows,9.762,7.326,1.333,2.436,279,2858,arrival rows,279,14,3,3,3,low,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,gps_only_rows,16,7.326,2.184,8.674,16,100,arrival rows,16,4,2,3,3,medium,2026-11-30,2026-12-13
+recent,ALL,All lines,gps_only_rows,7.326,7.326,1,0,3490,47640,arrival rows,3490,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,listed_stops_not_driven,0,0,,0,0,16,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5702,Apostolic,listed_stops_not_driven,0,0,,0,0,10,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,listed_stops_not_driven,0,0,,0,0,12,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,1078,Central,listed_stops_not_driven,0,0,,0,0,14,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,listed_stops_not_driven,0,0,,0,0,14,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5701,Drexel,listed_stops_not_driven,0,0,,0,0,7,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,1077,East,listed_stops_not_driven,0,0,,0,0,13,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,listed_stops_not_driven,0,0,,0,0,12,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,listed_stops_not_driven,0,0,,0,0,14,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,1075,North,listed_stops_not_driven,0,0,,0,0,7,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,listed_stops_not_driven,0,0,,0,0,11,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5715,Regents Express,listed_stops_not_driven,0,0,,0,0,7,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,1076,South,listed_stops_not_driven,0,0,,0,0,16,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,listed_stops_not_driven,0,0,,0,0,5,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,ALL,All lines,listed_stops_not_driven,0,0,,0,0,158,stops of the line's route order,0,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,listed_time_no_bus,7.973,7.271,1.096,0.702,59,740,listed 10-min bins with the feed alive,59,10,0,0,4,,2026-11-30,2026-12-13
+recent,5702,Apostolic,listed_time_no_bus,4.062,7.271,0.559,-3.209,13,320,listed 10-min bins with the feed alive,13,10,1,1,1,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,listed_time_no_bus,1.968,7.271,0.271,-5.304,17,864,listed 10-min bins with the feed alive,17,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,listed_time_no_bus,0.997,7.271,0.137,-6.275,6,602,listed 10-min bins with the feed alive,6,14,0,1,1,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,listed_time_no_bus,9.006,7.271,1.239,1.734,96,1066,listed 10-min bins with the feed alive,96,10,0,1,6,,2026-11-30,2026-12-13
+recent,5701,Drexel,listed_time_no_bus,0.323,7.271,0.044,-6.949,1,310,listed 10-min bins with the feed alive,1,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,listed_time_no_bus,6.8,7.271,0.935,-0.471,51,750,listed 10-min bins with the feed alive,51,14,1,2,4,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,listed_time_no_bus,16.593,7.271,2.282,9.322,188,1133,listed 10-min bins with the feed alive,188,14,4,4,4,medium,2026-11-30,2026-12-13
+recent,5703,Midway Metra,listed_time_no_bus,14.386,7.271,1.978,7.115,82,570,listed 10-min bins with the feed alive,82,10,4,7,7,medium,2026-11-30,2026-12-13
+recent,1075,North,listed_time_no_bus,8,7.271,1.1,0.729,60,750,listed 10-min bins with the feed alive,60,14,1,4,6,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,listed_time_no_bus,1.25,7.271,0.172,-6.021,11,880,listed 10-min bins with the feed alive,11,10,0,0,0,,2026-11-30,2026-12-13
+recent,5715,Regents Express,listed_time_no_bus,0,7.271,0,-7.271,0,220,listed 10-min bins with the feed alive,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,listed_time_no_bus,8.267,7.271,1.137,0.995,62,750,listed 10-min bins with the feed alive,62,14,2,4,5,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,listed_time_no_bus,10.429,7.271,1.434,3.158,17,163,listed 10-min bins with the feed alive,17,4,1,1,1,,2026-11-30,2026-12-13
+recent,ALL,All lines,listed_time_no_bus,7.271,7.271,1,0,663,9118,listed 10-min bins with the feed alive,663,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,no_passio_time,10.147,16.99,0.597,-6.842,420,4139,non-gps arrival rows since Oct 12 noon,420,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,no_passio_time,14.888,16.99,0.876,-2.102,385,2586,non-gps arrival rows since Oct 12 noon,385,10,0,0,1,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,no_passio_time,13.483,16.99,0.794,-3.507,998,7402,non-gps arrival rows since Oct 12 noon,998,10,0,0,1,,2026-11-30,2026-12-13
+recent,1078,Central,no_passio_time,15.641,16.99,0.921,-1.349,422,2698,non-gps arrival rows since Oct 12 noon,422,14,1,2,2,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,no_passio_time,35.513,16.99,2.09,18.523,2031,5719,non-gps arrival rows since Oct 12 noon,2031,10,6,10,10,high,2026-11-30,2026-12-13
+recent,5701,Drexel,no_passio_time,15.16,16.99,0.892,-1.83,265,1748,non-gps arrival rows since Oct 12 noon,265,10,0,2,5,,2026-11-30,2026-12-13
+recent,1077,East,no_passio_time,30.869,16.99,1.817,13.879,927,3003,non-gps arrival rows since Oct 12 noon,927,14,2,5,12,medium,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,no_passio_time,7.264,16.99,0.428,-9.726,261,3593,non-gps arrival rows since Oct 12 noon,261,10,0,1,1,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,no_passio_time,10.709,16.99,0.63,-6.281,482,4501,non-gps arrival rows since Oct 12 noon,482,10,1,2,2,,2026-11-30,2026-12-13
+recent,1075,North,no_passio_time,37.037,16.99,2.18,20.047,560,1512,non-gps arrival rows since Oct 12 noon,560,14,10,13,13,high,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,no_passio_time,12.671,16.99,0.746,-4.319,520,4104,non-gps arrival rows since Oct 12 noon,520,10,0,0,0,,2026-11-30,2026-12-13
+recent,5715,Regents Express,no_passio_time,11.618,16.99,0.684,-5.372,56,482,non-gps arrival rows since Oct 12 noon,56,10,0,1,1,,2026-11-30,2026-12-13
+recent,1076,South,no_passio_time,4.924,16.99,0.29,-12.065,127,2579,non-gps arrival rows since Oct 12 noon,127,14,0,0,0,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,no_passio_time,55.952,16.99,3.293,38.963,47,84,non-gps arrival rows since Oct 12 noon,47,4,2,2,2,low,2026-11-30,2026-12-13
+recent,ALL,All lines,no_passio_time,16.99,16.99,1,0,7501,44150,non-gps arrival rows since Oct 12 noon,7501,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,report_gaps,0.14,0.845,0.166,-0.705,11.5,8194.7,bus-minutes under the line's label,3,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,report_gaps,3.345,0.845,3.957,2.5,275.7,8240.3,bus-minutes under the line's label,71,10,7,7,7,high,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,report_gaps,1.068,0.845,1.263,0.222,196.8,18424.6,bus-minutes under the line's label,51,10,1,1,1,,2026-11-30,2026-12-13
+recent,1078,Central,report_gaps,2.659,0.845,3.146,1.814,215.3,8096.5,bus-minutes under the line's label,59,14,2,2,2,low,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,report_gaps,0.401,0.845,0.475,-0.444,193.3,48156.5,bus-minutes under the line's label,43,10,0,0,0,,2026-11-30,2026-12-13
+recent,5701,Drexel,report_gaps,0.171,0.845,0.202,-0.675,9.9,5788.8,bus-minutes under the line's label,3,10,1,1,1,,2026-11-30,2026-12-13
+recent,1077,East,report_gaps,0.619,0.845,0.732,-0.227,51.1,8257.2,bus-minutes under the line's label,11,14,1,1,1,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,report_gaps,1.038,0.845,1.227,0.192,100.4,9680,bus-minutes under the line's label,31,10,1,1,1,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,report_gaps,0.725,0.845,0.857,-0.121,63.1,8702.5,bus-minutes under the line's label,14,10,2,2,3,,2026-11-30,2026-12-13
+recent,1075,North,report_gaps,0.388,0.845,0.459,-0.457,28.5,7327,bus-minutes under the line's label,9,14,1,1,2,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,report_gaps,0.106,0.845,0.126,-0.739,15.5,14586.8,bus-minutes under the line's label,3,10,0,0,1,,2026-11-30,2026-12-13
+recent,5715,Regents Express,report_gaps,0.66,0.845,0.781,-0.185,15,2272.7,bus-minutes under the line's label,2,10,2,2,2,,2026-11-30,2026-12-13
+recent,1076,South,report_gaps,2.048,0.845,2.422,1.202,154.4,7540.3,bus-minutes under the line's label,49,14,2,4,4,medium,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,report_gaps,0,0.845,0,-0.845,0,2083.8,bus-minutes under the line's label,0,6,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,report_gaps,0.845,0.845,1,0,1330.3,157351.9,bus-minutes under the line's label,349,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,row_time_off_gps,0.276,0.594,0.465,-0.318,11,3984,logged stop visits driven past (GPS),11,10,0,1,1,,2026-11-30,2026-12-13
+recent,5702,Apostolic,row_time_off_gps,0.202,0.594,0.341,-0.392,4,1977,logged stop visits driven past (GPS),4,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,row_time_off_gps,0.166,0.594,0.279,-0.428,10,6041,logged stop visits driven past (GPS),10,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,row_time_off_gps,0.223,0.594,0.376,-0.371,6,2688,logged stop visits driven past (GPS),6,14,0,1,1,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,row_time_off_gps,0.545,0.594,0.917,-0.049,24,4404,logged stop visits driven past (GPS),24,10,0,1,3,,2026-11-30,2026-12-13
+recent,5701,Drexel,row_time_off_gps,2.107,0.594,3.548,1.513,31,1471,logged stop visits driven past (GPS),31,10,5,6,7,low,2026-11-30,2026-12-13
+recent,1077,East,row_time_off_gps,0,0.594,0,-0.594,0,2756,logged stop visits driven past (GPS),0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,row_time_off_gps,0.324,0.594,0.546,-0.27,10,3084,logged stop visits driven past (GPS),10,10,0,0,0,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,row_time_off_gps,0.075,0.594,0.126,-0.519,3,4013,logged stop visits driven past (GPS),3,10,0,0,0,,2026-11-30,2026-12-13
+recent,1075,North,row_time_off_gps,0.15,0.594,0.253,-0.444,2,1332,logged stop visits driven past (GPS),2,14,1,2,2,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,row_time_off_gps,2.295,0.594,3.864,1.701,127,5533,logged stop visits driven past (GPS),127,10,9,10,10,low,2026-11-30,2026-12-13
+recent,5715,Regents Express,row_time_off_gps,0,0.594,0,-0.594,0,407,logged stop visits driven past (GPS),0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,row_time_off_gps,0.443,0.594,0.746,-0.151,11,2484,logged stop visits driven past (GPS),11,14,2,3,4,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,row_time_off_gps,0,0.594,0,-0.594,0,62,logged stop visits driven past (GPS),0,4,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,row_time_off_gps,0.594,0.594,1,0,239,40236,logged stop visits driven past (GPS),239,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,rows_outside_hours,0.024,0.523,0.046,-0.499,1,4174,arrival rows on days with a timetable,1,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,rows_outside_hours,1.502,0.523,2.873,0.979,40,2664,arrival rows on days with a timetable,40,10,3,3,3,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,rows_outside_hours,0,0.523,0,-0.523,0,7603,arrival rows on days with a timetable,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,rows_outside_hours,4.978,0.523,9.524,4.455,158,3174,arrival rows on days with a timetable,158,14,14,14,14,medium,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,rows_outside_hours,0,0.523,0,-0.523,0,6105,arrival rows on days with a timetable,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5701,Drexel,rows_outside_hours,0.224,0.523,0.429,-0.299,4,1786,arrival rows on days with a timetable,4,10,1,1,1,,2026-11-30,2026-12-13
+recent,1077,East,rows_outside_hours,0,0.523,0,-0.523,0,3088,arrival rows on days with a timetable,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,rows_outside_hours,0.676,0.523,1.293,0.153,25,3700,arrival rows on days with a timetable,25,10,1,1,1,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,rows_outside_hours,0.324,0.523,0.62,-0.199,15,4630,arrival rows on days with a timetable,15,10,2,2,2,,2026-11-30,2026-12-13
+recent,1075,North,rows_outside_hours,0,0.523,0,-0.523,0,1590,arrival rows on days with a timetable,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,rows_outside_hours,0,0.523,0,-0.523,0,5678,arrival rows on days with a timetable,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5715,Regents Express,rows_outside_hours,0.816,0.523,1.562,0.294,4,490,arrival rows on days with a timetable,4,10,1,1,1,,2026-11-30,2026-12-13
+recent,1076,South,rows_outside_hours,0.07,0.523,0.134,-0.453,2,2858,arrival rows on days with a timetable,2,14,0,1,1,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,rows_outside_hours,0,0.523,0,-0.523,0,100,arrival rows on days with a timetable,0,4,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,rows_outside_hours,0.523,0.523,1,0,249,47640,arrival rows on days with a timetable,249,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,service_under_other_label,0,0.928,0,-0.928,0,8194.7,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,service_under_other_label,0,0.928,0,-0.928,0,8240.3,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,service_under_other_label,1.194,0.928,1.287,0.266,220,18424.6,bus-minutes under the line's label,4,10,2,2,2,,2026-11-30,2026-12-13
+recent,1078,Central,service_under_other_label,4.446,0.928,4.792,3.518,360,8096.5,bus-minutes under the line's label,2,14,2,2,2,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,service_under_other_label,0.623,0.928,0.671,-0.305,300,48156.5,bus-minutes under the line's label,7,10,3,3,3,,2026-11-30,2026-12-13
+recent,5701,Drexel,service_under_other_label,0,0.928,0,-0.928,0,5788.8,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,service_under_other_label,0,0.928,0,-0.928,0,8257.2,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,service_under_other_label,2.066,0.928,2.227,1.138,200,9680,bus-minutes under the line's label,2,10,2,2,2,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,service_under_other_label,0,0.928,0,-0.928,0,8702.5,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1075,North,service_under_other_label,1.365,0.928,1.471,0.437,100,7327,bus-minutes under the line's label,2,14,2,2,2,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,service_under_other_label,0.686,0.928,0.739,-0.242,100,14586.8,bus-minutes under the line's label,2,10,2,2,2,,2026-11-30,2026-12-13
+recent,5715,Regents Express,service_under_other_label,6.6,0.928,7.113,5.672,150,2272.7,bus-minutes under the line's label,1,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,service_under_other_label,0.398,0.928,0.429,-0.53,30,7540.3,bus-minutes under the line's label,1,14,1,1,1,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,service_under_other_label,0,0.928,0,-0.928,0,2083.8,bus-minutes under the line's label,0,6,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,service_under_other_label,0.928,0.928,1,0,1460,157351.9,bus-minutes under the line's label,21,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,stops_missed,0,0.324,0,-0.324,0,3984,stop visits driven past (GPS),0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,stops_missed,0.802,0.324,2.472,0.478,16,1995,stop visits driven past (GPS),16,10,6,7,7,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,stops_missed,0.132,0.324,0.407,-0.192,8,6053,stop visits driven past (GPS),8,10,0,0,1,,2026-11-30,2026-12-13
+recent,1078,Central,stops_missed,0.186,0.324,0.572,-0.139,5,2693,stop visits driven past (GPS),5,14,1,2,4,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,stops_missed,0.52,0.324,1.601,0.195,23,4427,stop visits driven past (GPS),23,10,3,3,5,,2026-11-30,2026-12-13
+recent,5701,Drexel,stops_missed,0.541,0.324,1.667,0.216,8,1479,stop visits driven past (GPS),8,10,3,3,3,,2026-11-30,2026-12-13
+recent,1077,East,stops_missed,0,0.324,0,-0.324,0,2756,stop visits driven past (GPS),0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,stops_missed,0.065,0.324,0.2,-0.26,2,3086,stop visits driven past (GPS),2,10,0,0,0,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,stops_missed,0.545,0.324,1.68,0.221,22,4035,stop visits driven past (GPS),22,10,3,6,7,,2026-11-30,2026-12-13
+recent,1075,North,stops_missed,0,0.324,0,-0.324,0,1332,stop visits driven past (GPS),0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,stops_missed,0.252,0.324,0.778,-0.072,14,5547,stop visits driven past (GPS),14,10,0,1,1,,2026-11-30,2026-12-13
+recent,5715,Regents Express,stops_missed,0,0.324,0,-0.324,0,407,stop visits driven past (GPS),0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,stops_missed,1.233,0.324,3.799,0.908,31,2515,stop visits driven past (GPS),31,14,5,7,8,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,stops_missed,3.125,0.324,9.631,2.801,2,64,stop visits driven past (GPS),2,4,1,1,1,,2026-11-30,2026-12-13
+recent,ALL,All lines,stops_missed,0.324,0.324,1,0,131,40373,stop visits driven past (GPS),131,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5702,Apostolic,stops_rarely_logged,0,0,,0,0,10,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,1078,Central,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5701,Drexel,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,1077,East,stops_rarely_logged,0,0,,0,0,13,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,stops_rarely_logged,0,0,,0,0,12,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,stops_rarely_logged,0,0,,0,0,14,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,1075,North,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,stops_rarely_logged,0,0,,0,0,11,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5715,Regents Express,stops_rarely_logged,0,0,,0,0,7,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,1076,South,stops_rarely_logged,0,0,,0,0,16,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,stops_rarely_logged,0,0,,0,0,5,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,ALL,All lines,stops_rarely_logged,0,0,,0,0,158,stops the line's buses come within 120 m of (the line's route order),0,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,thin_line_days,7.143,1.299,5.5,5.844,1,14,listed service days,1,14,1,1,1,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5701,Drexel,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,thin_line_days,0,1.299,0,-1.299,0,14,listed service days,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,thin_line_days,0,1.299,0,-1.299,0,14,listed service days,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1075,North,thin_line_days,0,1.299,0,-1.299,0,14,listed service days,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,thin_line_days,0,1.299,0,-1.299,0,10,listed service days,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5715,Regents Express,thin_line_days,10,1.299,7.7,8.701,1,10,listed service days,1,10,1,1,1,,2026-11-30,2026-12-13
+recent,1076,South,thin_line_days,0,1.299,0,-1.299,0,14,listed service days,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,thin_line_days,0,1.299,0,-1.299,0,4,listed service days,0,4,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,thin_line_days,1.299,1.299,1,0,2,154,listed service days,2,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,trip_not_in_timetable,0,0,,0,0,4139,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5702,Apostolic,trip_not_in_timetable,0,0,,0,0,2586,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,trip_not_in_timetable,0,0,,0,0,7402,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1078,Central,trip_not_in_timetable,0,0,,0,0,2698,non-gps arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,trip_not_in_timetable,0,0,,0,0,5719,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5701,Drexel,trip_not_in_timetable,0,0,,0,0,1748,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,trip_not_in_timetable,0,0,,0,0,3003,non-gps arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,trip_not_in_timetable,0,0,,0,0,3593,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,trip_not_in_timetable,0,0,,0,0,4501,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1075,North,trip_not_in_timetable,0,0,,0,0,1512,non-gps arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,trip_not_in_timetable,0,0,,0,0,4104,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,5715,Regents Express,trip_not_in_timetable,0,0,,0,0,482,non-gps arrival rows,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,trip_not_in_timetable,0,0,,0,0,2579,non-gps arrival rows,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,trip_not_in_timetable,0,0,,0,0,84,non-gps arrival rows,0,4,0,0,0,,2026-11-30,2026-12-13
+recent,ALL,All lines,trip_not_in_timetable,0,0,,0,0,44150,non-gps arrival rows,0,14,,,,,2026-11-30,2026-12-13
+recent,4346,53rd Street Express,wrong_line_label,0.854,0.928,0.921,-0.074,70,8194.7,bus-minutes under the line's label,1,10,1,1,1,,2026-11-30,2026-12-13
+recent,5702,Apostolic,wrong_line_label,0.364,0.928,0.392,-0.564,30,8240.3,bus-minutes under the line's label,1,10,1,1,1,,2026-11-30,2026-12-13
+recent,6126,Apostolic/Drexel,wrong_line_label,3.582,0.928,3.861,2.654,660,18424.6,bus-minutes under the line's label,4,10,2,2,2,,2026-11-30,2026-12-13
+recent,1078,Central,wrong_line_label,0,0.928,0,-0.928,0,8096.5,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5704,Downtown Campus Connector,wrong_line_label,0.125,0.928,0.134,-0.803,60,48156.5,bus-minutes under the line's label,1,10,0,0,0,,2026-11-30,2026-12-13
+recent,5701,Drexel,wrong_line_label,0,0.928,0,-0.928,0,5788.8,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1077,East,wrong_line_label,0,0.928,0,-0.928,0,8257.2,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5700,Friend Center/Metra,wrong_line_label,2.273,0.928,2.449,1.345,220,9680,bus-minutes under the line's label,4,10,2,2,2,,2026-11-30,2026-12-13
+recent,5703,Midway Metra,wrong_line_label,2.643,0.928,2.848,1.715,230,8702.5,bus-minutes under the line's label,5,10,4,4,4,low,2026-11-30,2026-12-13
+recent,1075,North,wrong_line_label,0,0.928,0,-0.928,0,7327,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5699,Red Line/Arts Block,wrong_line_label,0.891,0.928,0.961,-0.037,130,14586.8,bus-minutes under the line's label,3,10,3,3,3,,2026-11-30,2026-12-13
+recent,5715,Regents Express,wrong_line_label,0,0.928,0,-0.928,0,2272.7,bus-minutes under the line's label,0,10,0,0,0,,2026-11-30,2026-12-13
+recent,1076,South,wrong_line_label,0,0.928,0,-0.928,0,7540.3,bus-minutes under the line's label,0,14,0,0,0,,2026-11-30,2026-12-13
+recent,5716,South Loop Shuttle,wrong_line_label,2.879,0.928,3.103,1.952,60,2083.8,bus-minutes under the line's label,2,6,1,1,1,,2026-11-30,2026-12-13
+recent,ALL,All lines,wrong_line_label,0.928,0.928,1,0,1460,157351.9,bus-minutes under the line's label,21,14,,,,,2026-11-30,2026-12-13
