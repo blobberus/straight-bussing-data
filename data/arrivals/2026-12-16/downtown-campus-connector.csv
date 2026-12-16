@@ -1,0 +1,6 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1797424658,2026-12-16T12:37:38Z,2026-12-16 06:37:38,2,6,397,5704,Downtown Campus Connector,874028,4314,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,3,,,,,,0,1797424022,1003,pass
+1797424815,2026-12-16T12:40:15Z,2026-12-16 06:40:15,2,6,400,5704,Downtown Campus Connector,874028,4314,151794,S Lake Park & E 53rd St,South Lake Park Avenue,41.79954,-87.58718,4,140009,1388.0,1797424658,157,8.84,0,1797424819,229,pass
+1797424865,2026-12-16T12:41:05Z,2026-12-16 06:41:05,2,6,401,5704,Downtown Campus Connector,874028,4314,155005,S Lake Park Ave & E Hyde Park Blvd,South Lake Park Avenue,41.80297,-87.58791,5,151794,381.4,1797424815,50,7.63,0,1797424913,213,pass
+1797425153,2026-12-16T12:45:53Z,2026-12-16 06:45:53,2,6,405,5704,Downtown Campus Connector,874028,4328,151793,S (Upper) Wacker Dr & W Adams St,South Lower Wacker Service Drive,41.87949,-87.63705,11,,,,,,0,,,transition
+1797425155,2026-12-16T12:45:55Z,2026-12-16 06:45:55,2,6,405,5704,Downtown Campus Connector,874028,12645,132963,Gleacher Center,North Cityfront Plaza Drive,41.88965,-87.62198,8,,,,,,105,,,pass
