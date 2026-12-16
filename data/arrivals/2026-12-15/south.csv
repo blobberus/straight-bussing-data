@@ -131,3 +131,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797400240,2026-12-16T05:50:40Z,2026-12-15 23:50:40,1,23,1430,1076,South,501635,4320,8658,59th St & Metra,East 59th Street,41.78792,-87.5888,12,,,,,,,,,gps
 1797400355,2026-12-16T05:52:35Z,2026-12-15 23:52:35,1,23,1432,1076,South,501635,4320,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,,,,gps
 1797400439,2026-12-16T05:53:59Z,2026-12-15 23:53:59,1,23,1433,1076,South,501635,4320,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,14,,,,,,,,,gps
+1797400829,2026-12-16T06:00:29Z,2026-12-16 00:00:29,2,0,0,1076,South,501635,4320,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,14,,,,,,0,,,pass
