@@ -211,3 +211,12 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797399132,2026-12-16T05:32:12Z,2026-12-15 23:32:12,1,23,1412,1078,Central,501746,4538,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,1,,,,,,,,,gps
 1797399209,2026-12-16T05:33:29Z,2026-12-15 23:33:29,1,23,1413,1078,Central,501746,4538,8658,59th St & Metra,East 59th Street,41.78792,-87.5888,2,,,,,,,,,gps
 1797399242,2026-12-16T05:34:02Z,2026-12-15 23:34:02,1,23,1414,1078,Central,,4538,9593,International House,South Dorchester Avenue,41.78786,-87.59148,3,,,,,,,,,gps
+1797399338,2026-12-16T05:35:38Z,2026-12-15 23:35:38,1,23,1415,1078,Central,,4538,8584,Keller Center WB,East 60th Street,41.78611,-87.59405,4,,,,,,,,,gps
+1797399402,2026-12-16T05:36:42Z,2026-12-15 23:36:42,1,23,1416,1078,Central,,4538,8644,Burton-Judson Courts (NE Corner),East 60th Street,41.78599,-87.60102,5,,,,,,,,,gps
+1797399503,2026-12-16T05:38:23Z,2026-12-15 23:38:23,1,23,1418,1078,Central,,4538,8597,Levi Hall (E),South Ellis Avenue,41.7895,-87.6012,6,,,,,,,,,gps
+1797399575,2026-12-16T05:39:35Z,2026-12-15 23:39:35,1,23,1419,1078,Central,,4538,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,7,,,,,,,,,gps
+1797399599,2026-12-16T05:39:59Z,2026-12-15 23:39:59,1,23,1419,1078,Central,,4538,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,8,,,,,,,,,gps
+1797399691,2026-12-16T05:41:31Z,2026-12-15 23:41:31,1,23,1421,1078,Central,,4538,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,9,,,,,,,,,gps
+1797399924,2026-12-16T05:45:24Z,2026-12-15 23:45:24,1,23,1425,1078,Central,,4538,141862,Blackstone & 53rd,1439 East 53rd Street,41.79938,-87.5903,11,,,,,,,,,gps
+1797399986,2026-12-16T05:46:26Z,2026-12-15 23:46:26,1,23,1426,1078,Central,,4538,140012,53 & Kimbark (WB),East 53rd Street,41.79956,-87.59485,12,,,,,,,,,gps
+1797400218,2026-12-16T05:50:18Z,2026-12-15 23:50:18,1,23,1430,1078,Central,,4538,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,,,,gps
