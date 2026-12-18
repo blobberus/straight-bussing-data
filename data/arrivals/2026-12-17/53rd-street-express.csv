@@ -363,4 +363,6 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797558569,2026-12-18T01:49:29Z,2026-12-17 19:49:29,3,19,1189,4346,53rd Street Express,681016,4326,8811,53rd St & Kenwood,East 53rd Street,41.79955,-87.59251,1,,,,,,6,,,proximity
 1797558620,2026-12-18T01:50:20Z,2026-12-17 19:50:20,3,19,1190,4346,53rd Street Express,681016,4326,8628,Kimbark Plaza (NE Corner),South Woodlawn Avenue,41.79953,-87.5965,2,8811,331.4,1797558569,51,7.36,25,,,proximity
 1797559592,2026-12-18T02:06:32Z,2026-12-17 20:06:32,3,20,1206,4346,53rd Street Express,681016,4326,8632,60th St. & Woodlawn Ave (SE Corner),East 60th Street,41.78594,-87.59653,10,8628,3088.2,1797558620,972,3.26,5,,,proximity
+1797559723,2026-12-18T02:08:43Z,2026-12-17 20:08:43,3,20,1208,4346,53rd Street Express,681016,4326,8630,Levi Hall (W),970 East 58th Street,41.78966,-87.6013,6,,,,,,15,,,proximity
 1797559825,2026-12-18T02:10:25Z,2026-12-17 20:10:25,3,20,1210,4346,53rd Street Express,681016,4326,8629,Ellis Garage & Ratner Athletic (West),South Ellis Avenue,41.79463,-87.60148,4,,,,,,23,,,proximity
+1797561638,2026-12-18T02:40:38Z,2026-12-17 20:40:38,3,20,1240,4346,53rd Street Express,681016,4326,138837,Ellis Ave & 57th St,East 57th Street,41.79145,-87.60134,5,,,,,,8,,,proximity
