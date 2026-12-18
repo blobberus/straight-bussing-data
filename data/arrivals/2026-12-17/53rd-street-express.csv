@@ -368,5 +368,6 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797561638,2026-12-18T02:40:38Z,2026-12-17 20:40:38,3,20,1240,4346,53rd Street Express,681016,4326,138837,Ellis Ave & 57th St,East 57th Street,41.79145,-87.60134,5,,,,,,8,,,proximity
 1797561977,2026-12-18T02:46:17Z,2026-12-17 20:46:17,3,20,1246,4346,53rd Street Express,681016,4326,8811,53rd St & Kenwood,East 53rd Street,41.79955,-87.59251,1,,,,,,,,,gps
 1797562024,2026-12-18T02:47:04Z,2026-12-17 20:47:04,3,20,1247,4346,53rd Street Express,681016,4326,8628,Kimbark Plaza (NE Corner),South Woodlawn Avenue,41.79953,-87.5965,2,,,,,,,,,gps
+1797563482,2026-12-18T03:11:22Z,2026-12-17 21:11:22,3,21,1271,4346,53rd Street Express,681016,4326,8631,60th St. & Ellis (SE Corner),East 60th Street,41.78583,-87.60109,9,,,,,,12,,,proximity
 1797563930,2026-12-18T03:18:50Z,2026-12-17 21:18:50,3,21,1278,4346,53rd Street Express,681016,4326,8811,53rd St & Kenwood,East 53rd Street,41.79955,-87.59251,1,,,,,,,,,gps
-1797563985,2026-12-18T03:19:45Z,2026-12-17 21:19:45,3,21,1279,4346,53rd Street Express,681016,4326,8628,Kimbark Plaza (NE Corner),South Woodlawn Avenue,41.79953,-87.5965,2,,,,,,,,,gps
+1797563985,2026-12-18T03:19:45Z,2026-12-17 21:19:45,3,21,1279,4346,53rd Street Express,681016,4326,8628,Kimbark Plaza (NE Corner),South Woodlawn Avenue,41.79953,-87.5965,2,,,,,,22,,,transition
