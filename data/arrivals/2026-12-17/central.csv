@@ -96,4 +96,9 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797558701,2026-12-18T01:51:41Z,2026-12-17 19:51:41,3,19,1191,1078,Central,540737,4313,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,,,,gps
 1797558822,2026-12-18T01:53:42Z,2026-12-17 19:53:42,3,19,1193,1078,Central,540737,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,14,,,,,,,,,gps
 1797560421,2026-12-18T02:20:21Z,2026-12-17 20:20:21,3,20,1220,1078,Central,,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,14,,,,,,,,,gps
+1797561098,2026-12-18T02:31:38Z,2026-12-17 20:31:38,3,20,1231,1078,Central,540737,4313,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,7,,,,,,,,,gps
+1797561121,2026-12-18T02:32:01Z,2026-12-17 20:32:01,3,20,1232,1078,Central,540737,4313,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,8,,,,,,,,,gps
+1797561160,2026-12-18T02:32:40Z,2026-12-17 20:32:40,3,20,1232,1078,Central,501734,4313,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,9,,,,,,,,,gps
 1797562002,2026-12-18T02:46:42Z,2026-12-17 20:46:42,3,20,1246,1078,Central,501734,4313,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,0,1797562698,200,pass
+1797562137,2026-12-18T02:48:57Z,2026-12-17 20:48:57,3,20,1248,1078,Central,540737,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,14,,,,,,,,,gps
+1797563886,2026-12-18T03:18:06Z,2026-12-17 21:18:06,3,21,1278,1078,Central,501736,4313,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,0,1797564681,163,pass
