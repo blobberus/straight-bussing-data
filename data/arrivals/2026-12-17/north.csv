@@ -30,3 +30,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797552089,2026-12-18T00:01:29Z,2026-12-17 18:01:29,3,18,1081,1075,North,501591,4320,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8633,336.0,1797552025,64,5.25,0,,,transition
 1797552111,2026-12-18T00:01:51Z,2026-12-17 18:01:51,3,18,1081,1075,North,501591,4320,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,8634,132.5,1797552089,22,6.02,0,,,transition
 1797552320,2026-12-18T00:05:20Z,2026-12-17 18:05:20,3,18,1085,1075,North,501591,4320,140008,S. Drexel Ave & E 53rd St,5327 South Drexel Avenue,41.79853,-87.60374,4,8635,685.0,1797552111,209,3.28,0,,,transition
+1797554203,2026-12-18T00:36:43Z,2026-12-17 18:36:43,3,18,1116,1075,North,501591,4320,8637,Alumni House (NW Corner),South Woodlawn Avenue,41.79331,-87.59658,6,,,,,,0,,,pass
