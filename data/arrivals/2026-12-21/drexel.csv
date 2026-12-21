@@ -1,0 +1,2 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1797850359,2026-12-21T10:52:39Z,2026-12-21 04:52:39,0,4,292,5701,Drexel,676408,4324,8611,Drexel Garage,850 East 61st Street,41.78443,-87.60444,0,,,,,,0,,,transition
