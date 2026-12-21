@@ -1,0 +1,3 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1797890420,2026-12-21T22:00:20Z,2026-12-21 16:00:20,0,16,960,1078,Central,501716,4318,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,35,,,proximity
+1797890677,2026-12-21T22:04:37Z,2026-12-21 16:04:37,0,16,964,1078,Central,501716,4318,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,1,8579,1034.6,1797890420,257,4.66,0,1797890485,206,transition
