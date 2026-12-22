@@ -1,49 +1,49 @@
 route,day_type,hour,leaves,leaves_not_layover,adds,break,shift_end,route_switch,feed_drop,layover_swap,added_from_garage,added_from_break,added_from_route,unknown,days_with_leave,days_of_type,leaves_per_day,top_leave_spot,top_add_spot,passio_predicted_leaving_bus,phantom_stops
-53rd Street Express,weekday,7,2,2,14,1,0,1,0,0,12,0,0,2,2,45,0.04,Ellis Garage & Ratner Athletic (West),60th St. & Woodlawn Ave (SE Corner),2,31
-53rd Street Express,weekday,8,1,0,27,0,0,0,0,1,26,0,0,1,0,45,0.0,,Press Building,0,0
-53rd Street Express,weekday,9,1,1,2,0,0,1,0,1,1,0,0,0,1,45,0.02,near 59th St Metra,Wyler Pavilion,1,16
-53rd Street Express,weekday,10,26,26,0,2,4,17,3,0,0,0,0,0,26,45,0.58,Press Building,,25,305
-53rd Street Express,weekday,11,15,15,5,2,2,9,2,1,1,1,2,0,14,45,0.33,Midway Plaisance & Cottage Grove,Keller Center WB,14,166
-53rd Street Express,weekday,12,6,6,4,0,4,1,1,0,1,3,0,0,6,45,0.13,Press Building,Press Building,5,44
-53rd Street Express,weekday,13,1,1,0,1,0,0,0,0,0,0,0,0,1,45,0.02,Burton-Judson Courts (NE Corner),,1,14
-53rd Street Express,weekday,15,1,1,2,0,0,1,0,0,0,2,0,0,1,45,0.02,"Unnamed (41.8220, -87.6231)",Operator garage,1,0
-53rd Street Express,weekday,16,1,0,1,0,0,0,0,1,1,0,0,0,0,45,0.0,,Ellis & 53rd St.,0,0
-53rd Street Express,weekday,18,1,1,0,0,1,0,0,0,0,0,0,0,1,45,0.02,Midway Plaisance & Cottage Grove,,0,0
-Apostolic,weekday,4,0,0,1,0,0,0,0,0,1,0,0,0,0,45,0.0,,60th St. & Woodlawn Ave (SE Corner),0,0
-Apostolic,weekday,5,22,0,79,0,0,0,0,33,59,0,3,6,0,45,0.0,,Apostolic Lot,0,0
-Apostolic,weekday,6,47,1,53,1,0,0,0,84,10,1,0,4,1,45,0.02,South Campus Resident Hall,Apostolic Lot,1,7
-Apostolic,weekday,7,47,0,48,0,0,0,0,92,2,1,0,0,0,45,0.0,,Woodlawn Ave & 61st St,0,0
-Apostolic,weekday,8,37,12,36,11,0,1,0,61,0,0,0,0,11,45,0.27,South Campus Resident Hall,,11,36
-Apostolic,weekday,9,45,15,51,4,4,2,5,72,0,7,0,2,15,45,0.33,S Drexel Ave & 57th St,Apostolic Lot,13,64
-Apostolic,weekday,10,68,62,7,2,14,34,12,12,0,1,0,0,39,45,1.38,S Drexel Ave & 57th St,59th & Ellis,21,96
-Apostolic,weekday,11,9,8,4,1,2,5,0,2,0,3,0,0,5,45,0.18,Goldblatt Pavilion,Operator garage,0,0
-Apostolic,weekday,15,1,1,1,0,0,1,0,0,1,0,0,0,1,45,0.02,240 m from Garfield & Wabash (WB),Operator garage,0,0
-Apostolic/Drexel,weekday,4,0,0,1,0,0,0,0,0,1,0,0,0,0,45,0.0,,Operator garage,0,0
-Apostolic/Drexel,weekday,6,1,1,0,0,0,1,0,0,0,0,0,0,1,45,0.02,"Unnamed (41.8148, -87.6262)",,1,4
-Apostolic/Drexel,weekday,9,0,0,1,0,0,0,0,0,0,0,1,0,0,45,0.0,,Apostolic Lot,0,0
-Apostolic/Drexel,weekday,10,3,2,36,0,0,2,0,2,2,0,31,2,2,45,0.04,Burton-Judson Courts (NE Corner),Goldblatt Pavilion,2,19
-Apostolic/Drexel,weekday,11,8,5,15,0,3,0,2,6,2,0,10,0,5,45,0.11,Goldblatt Pavilion,Kenwood & 63rd,5,50
-Apostolic/Drexel,weekday,12,4,3,2,3,0,0,0,2,0,1,0,0,3,45,0.07,S Drexel Ave & 57th St,Logan Center for Arts,3,16
-Apostolic/Drexel,weekday,13,4,3,7,2,0,1,0,4,1,0,0,3,3,45,0.07,Operator garage,Goldblatt Pavilion,3,25
-Apostolic/Drexel,weekday,14,4,1,9,1,0,0,0,6,3,3,0,0,1,45,0.02,Ellis/57th,Goldblatt Pavilion,1,9
-Apostolic/Drexel,weekday,15,11,8,30,0,0,7,1,4,6,19,1,3,7,45,0.18,Goldblatt Pavilion,Goldblatt Pavilion,8,50
-Apostolic/Drexel,weekday,16,9,5,9,0,0,5,0,6,1,5,0,1,5,45,0.11,Goldblatt Pavilion,59th & Ellis,5,49
-Apostolic/Drexel,weekday,17,11,9,21,1,0,8,0,5,0,2,16,0,9,45,0.2,Goldblatt Pavilion,Goldblatt Pavilion,7,65
-Apostolic/Drexel,weekday,18,35,32,24,2,6,22,2,8,0,0,19,0,25,45,0.71,Goldblatt Pavilion,Goldblatt Pavilion,31,275
-Apostolic/Drexel,weekday,19,12,11,4,2,2,5,2,2,0,1,2,0,9,45,0.24,Goldblatt Pavilion,Bernard Mitchell Hospital,11,91
-Apostolic/Drexel,weekday,20,42,37,26,22,4,8,3,6,0,7,16,2,26,45,0.82,Goldblatt Pavilion,Goldblatt Pavilion,37,258
-Apostolic/Drexel,weekday,21,32,30,35,1,7,1,21,6,0,25,2,4,27,45,0.67,59th & Ellis,Goldblatt Pavilion,30,273
-Apostolic/Drexel,weekday,22,4,3,2,1,0,2,0,2,1,0,0,0,2,45,0.07,Goldblatt Pavilion,Operator garage,3,27
-Apostolic/Drexel,weekday,23,13,12,4,0,9,1,2,2,0,1,1,1,12,45,0.27,Goldblatt Pavilion,Levi Hall (W),10,78
-Apostolic/Drexel,weekday,0,9,9,0,0,4,0,4,0,0,0,0,1,8,45,0.2,Goldblatt Pavilion,,7,28
-Central,weekday,15,0,0,1,0,0,0,0,0,0,0,1,0,0,45,0.0,,Reynolds Club,0,0
-Central,weekday,16,0,0,4,0,0,0,0,0,4,0,0,0,0,45,0.0,,Reynolds Club,0,0
-Central,weekday,17,1,0,0,0,0,0,0,1,0,0,0,0,0,45,0.0,,,0,0
-Central,weekday,18,6,5,16,3,2,0,0,2,0,1,9,5,5,45,0.11,Reynolds Club,Reynolds Club,4,48
-Central,weekday,19,12,10,8,5,0,4,1,3,0,4,2,1,8,45,0.22,Reynolds Club,Reynolds Club,5,33
-Central,weekday,20,3,3,6,1,1,1,0,1,0,2,3,0,3,45,0.07,Booth School,55th Street & Blackstone,3,30
-Central,weekday,21,9,9,3,0,3,1,5,0,1,0,2,0,9,45,0.2,Ellis Ave & 57th St,Ellis/57th,7,80
-Central,weekday,22,7,7,0,0,3,0,4,0,0,0,0,0,7,45,0.16,Ellis Ave & 57th St,,5,68
+53rd Street Express,weekday,7,2,2,14,1,0,1,0,0,12,0,0,2,2,50,0.04,Ellis Garage & Ratner Athletic (West),60th St. & Woodlawn Ave (SE Corner),2,31
+53rd Street Express,weekday,8,1,0,27,0,0,0,0,1,26,0,0,1,0,50,0.0,,Press Building,0,0
+53rd Street Express,weekday,9,1,1,2,0,0,1,0,1,1,0,0,0,1,50,0.02,near 59th St Metra,Wyler Pavilion,1,16
+53rd Street Express,weekday,10,26,26,0,2,4,17,3,0,0,0,0,0,26,50,0.52,Press Building,,25,305
+53rd Street Express,weekday,11,15,15,5,2,2,9,2,1,1,1,2,0,14,50,0.3,Midway Plaisance & Cottage Grove,Keller Center WB,14,166
+53rd Street Express,weekday,12,6,6,4,0,4,1,1,0,1,3,0,0,6,50,0.12,Press Building,Press Building,5,44
+53rd Street Express,weekday,13,1,1,0,1,0,0,0,0,0,0,0,0,1,50,0.02,Burton-Judson Courts (NE Corner),,1,14
+53rd Street Express,weekday,15,1,1,2,0,0,1,0,0,0,2,0,0,1,50,0.02,"Unnamed (41.8220, -87.6231)",Operator garage,1,0
+53rd Street Express,weekday,16,1,0,1,0,0,0,0,1,1,0,0,0,0,50,0.0,,Ellis & 53rd St.,0,0
+53rd Street Express,weekday,18,1,1,0,0,1,0,0,0,0,0,0,0,1,50,0.02,Midway Plaisance & Cottage Grove,,0,0
+Apostolic,weekday,4,0,0,2,0,0,0,0,0,2,0,0,0,0,50,0.0,,60th St. & Woodlawn Ave (SE Corner),0,0
+Apostolic,weekday,5,28,0,90,0,0,0,0,42,67,0,3,6,0,50,0.0,,Apostolic Lot,0,0
+Apostolic,weekday,6,53,1,61,1,0,0,0,97,11,1,0,4,1,50,0.02,South Campus Resident Hall,Apostolic Lot,1,7
+Apostolic,weekday,7,51,0,52,0,0,0,0,99,2,1,0,1,0,50,0.0,,Woodlawn Ave & 61st St,0,0
+Apostolic,weekday,8,41,15,41,14,0,1,0,67,0,0,0,0,13,50,0.3,South Campus Resident Hall,,14,45
+Apostolic,weekday,9,53,20,55,5,5,5,5,78,0,8,0,2,18,50,0.4,S Drexel Ave & 57th St,Apostolic Lot,18,98
+Apostolic,weekday,10,73,67,7,2,14,37,14,12,0,1,0,0,43,50,1.34,S Drexel Ave & 57th St,59th & Ellis,24,112
+Apostolic,weekday,11,9,8,4,1,2,5,0,2,0,3,0,0,5,50,0.16,Goldblatt Pavilion,Operator garage,0,0
+Apostolic,weekday,15,1,1,1,0,0,1,0,0,1,0,0,0,1,50,0.02,240 m from Garfield & Wabash (WB),Operator garage,0,0
+Apostolic/Drexel,weekday,4,0,0,1,0,0,0,0,0,1,0,0,0,0,50,0.0,,Operator garage,0,0
+Apostolic/Drexel,weekday,6,1,1,0,0,0,1,0,0,0,0,0,0,1,50,0.02,"Unnamed (41.8148, -87.6262)",,1,4
+Apostolic/Drexel,weekday,9,0,0,1,0,0,0,0,0,0,0,1,0,0,50,0.0,,Apostolic Lot,0,0
+Apostolic/Drexel,weekday,10,4,3,42,0,0,2,1,2,2,0,36,3,3,50,0.06,Burton-Judson Courts (NE Corner),Goldblatt Pavilion,3,30
+Apostolic/Drexel,weekday,11,10,6,16,0,4,0,2,8,2,0,10,0,6,50,0.12,Goldblatt Pavilion,Kenwood & 63rd,6,60
+Apostolic/Drexel,weekday,12,6,3,4,3,0,0,0,6,0,1,0,0,3,50,0.06,S Drexel Ave & 57th St,Logan Center for Arts,3,16
+Apostolic/Drexel,weekday,13,7,3,9,2,0,1,0,9,1,0,0,3,3,50,0.06,Operator garage,Goldblatt Pavilion,3,25
+Apostolic/Drexel,weekday,14,5,1,13,1,0,0,0,9,4,4,0,0,1,50,0.02,Ellis/57th,Goldblatt Pavilion,1,9
+Apostolic/Drexel,weekday,15,14,10,33,0,0,9,1,6,6,20,2,3,9,50,0.2,Goldblatt Pavilion,Goldblatt Pavilion,10,54
+Apostolic/Drexel,weekday,16,9,5,9,0,0,5,0,6,1,5,0,1,5,50,0.1,Goldblatt Pavilion,59th & Ellis,5,49
+Apostolic/Drexel,weekday,17,13,11,24,1,0,10,0,5,0,2,18,1,11,50,0.22,Goldblatt Pavilion,Goldblatt Pavilion,9,84
+Apostolic/Drexel,weekday,18,38,35,26,2,8,23,2,8,0,0,21,0,28,50,0.7,Goldblatt Pavilion,Goldblatt Pavilion,34,302
+Apostolic/Drexel,weekday,19,14,13,5,2,2,6,3,2,0,1,3,0,11,50,0.26,Goldblatt Pavilion,Bernard Mitchell Hospital,13,109
+Apostolic/Drexel,weekday,20,49,44,32,28,5,8,3,6,0,8,21,2,30,50,0.88,Goldblatt Pavilion,Goldblatt Pavilion,44,315
+Apostolic/Drexel,weekday,21,38,36,41,1,9,1,25,6,0,31,2,4,32,50,0.72,59th & Ellis,Goldblatt Pavilion,35,310
+Apostolic/Drexel,weekday,22,4,3,2,1,0,2,0,2,1,0,0,0,2,50,0.06,Goldblatt Pavilion,Operator garage,3,27
+Apostolic/Drexel,weekday,23,13,12,4,0,9,1,2,2,0,1,1,1,12,50,0.24,Goldblatt Pavilion,Levi Hall (W),10,78
+Apostolic/Drexel,weekday,0,10,10,0,0,4,0,5,0,0,0,0,1,9,50,0.2,Goldblatt Pavilion,,7,28
+Central,weekday,15,0,0,1,0,0,0,0,0,0,0,1,0,0,50,0.0,,Reynolds Club,0,0
+Central,weekday,16,0,0,4,0,0,0,0,0,4,0,0,0,0,50,0.0,,Reynolds Club,0,0
+Central,weekday,17,1,0,0,0,0,0,0,1,0,0,0,0,0,50,0.0,,,0,0
+Central,weekday,18,6,5,16,3,2,0,0,2,0,1,9,5,5,50,0.1,Reynolds Club,Reynolds Club,4,48
+Central,weekday,19,12,10,8,5,0,4,1,3,0,4,2,1,8,50,0.2,Reynolds Club,Reynolds Club,5,33
+Central,weekday,20,3,3,6,1,1,1,0,1,0,2,3,0,3,50,0.06,Booth School,55th Street & Blackstone,3,30
+Central,weekday,21,10,10,4,0,3,2,5,0,1,0,3,0,10,50,0.2,Ellis Ave & 57th St,Ellis/57th,8,93
+Central,weekday,22,7,7,0,0,3,0,4,0,0,0,0,0,7,50,0.14,Ellis Ave & 57th St,,5,68
 Central,weekend,15,0,0,1,0,0,0,0,0,1,0,0,0,0,16,0.0,,Reynolds Club,0,0
 Central,weekend,16,1,0,11,0,0,0,0,2,9,0,1,0,0,16,0.0,,Reynolds Club,0,0
 Central,weekend,18,0,0,2,0,0,0,0,0,0,0,1,1,0,16,0.0,,Reynolds Club,0,0
@@ -51,38 +51,38 @@ Central,weekend,19,3,3,2,2,0,1,0,0,1,1,0,0,2,16,0.19,Reynolds Club,Levi Hall (E)
 Central,weekend,20,4,2,2,1,0,1,0,2,0,1,1,0,2,16,0.12,Reynolds Club,55th Street & University,1,11
 Central,weekend,21,11,11,4,1,3,0,7,2,0,2,0,0,10,16,0.69,Ellis Ave & 57th St,Reynolds Club,8,77
 Central,weekend,22,3,3,0,0,3,0,0,0,0,0,0,0,3,16,0.19,Reynolds Club,,2,27
-Downtown Campus Connector,weekday,6,3,2,145,0,0,2,0,2,139,0,1,4,2,45,0.04,Logan Center,Gleacher Center,2,0
-Downtown Campus Connector,weekday,7,11,7,69,4,3,0,0,8,55,0,2,8,7,45,0.16,S Michigan Ave/Roosevelt,Rockefeller Chapel,4,15
-Downtown Campus Connector,weekday,8,22,18,18,10,7,0,1,9,9,2,0,2,14,45,0.4,"Unnamed (41.8098, -87.5917)",Roosevelt Station,13,94
-Downtown Campus Connector,weekday,9,19,12,27,6,2,0,4,14,4,9,0,7,10,45,0.27,Goldblatt Pavilion,UCHICAGO Medicine - River East,4,17
-Downtown Campus Connector,weekday,10,150,134,117,67,24,0,43,29,5,19,69,11,43,45,2.98,Midway Plaisance & Cottage Grove,Rockefeller Chapel,82,542
-Downtown Campus Connector,weekday,11,131,128,124,99,15,1,13,10,1,69,44,3,41,45,2.84,Midway Plaisance & Cottage Grove,Rockefeller Chapel,94,363
-Downtown Campus Connector,weekday,12,118,110,109,28,44,1,37,24,0,87,1,5,40,45,2.44,Midway Plaisance & Cottage Grove,Rockefeller Chapel,97,315
-Downtown Campus Connector,weekday,13,98,86,104,58,14,6,8,28,40,34,0,14,41,45,1.91,Midway Plaisance & Cottage Grove,59th & Ellis,74,147
-Downtown Campus Connector,weekday,14,31,17,65,9,4,4,0,38,23,14,0,4,12,45,0.38,Gleacher Center,Gleacher Center,12,66
-Downtown Campus Connector,weekday,15,34,27,46,6,2,19,0,14,8,22,0,9,16,45,0.6,Rockefeller Chapel,Operator garage,14,48
-Downtown Campus Connector,weekday,16,31,21,27,9,3,8,1,21,5,5,2,4,18,45,0.47,Midway Plaisance & Cottage Grove,Operator garage,16,105
-Downtown Campus Connector,weekday,17,24,19,19,9,2,6,2,14,1,5,0,4,13,45,0.42,Gleacher Center,Rockefeller Chapel,15,101
-Downtown Campus Connector,weekday,18,73,65,21,8,19,3,35,19,0,6,3,1,41,45,1.44,Gleacher Center,Gleacher Center,61,449
-Downtown Campus Connector,weekday,19,47,40,26,14,17,1,8,19,0,10,1,3,25,45,0.89,Gleacher Center,Gleacher Center,33,217
-Downtown Campus Connector,weekday,20,35,32,24,12,14,0,6,9,1,15,0,2,24,45,0.71,Gleacher Center,Gleacher Center,21,170
-Downtown Campus Connector,weekday,21,33,25,23,0,12,0,13,19,0,11,0,1,18,45,0.56,Operator garage,Rockefeller Chapel,17,109
-Downtown Campus Connector,weekday,22,107,100,3,0,27,0,73,9,0,1,0,0,43,45,2.22,59th & Ellis,270 m from UCHICAGO Medicine - River East,69,411
-Drexel,weekday,4,0,0,10,0,0,0,0,0,9,0,0,1,0,45,0.0,,Logan Center for Arts,0,0
-Drexel,weekday,5,3,0,27,0,0,0,0,6,21,0,2,1,0,45,0.0,,Drexel Garage,0,0
-Drexel,weekday,6,6,3,9,0,0,3,0,6,4,0,1,1,3,45,0.07,"Unnamed (41.8806, -87.6172)",Logan Center for Arts,2,10
-Drexel,weekday,7,2,1,2,0,0,1,0,2,1,0,0,0,1,45,0.02,Goldblatt Pavilion,Goldblatt Pavilion,1,5
-Drexel,weekday,8,1,0,0,0,0,0,0,1,0,0,0,0,0,45,0.0,,,0,0
-Drexel,weekday,9,26,25,2,2,3,19,1,2,0,0,1,0,25,45,0.56,S Drexel Ave & 57th St,Goldblatt Pavilion,13,92
-Drexel,weekday,10,15,12,0,3,1,8,0,3,0,0,0,0,11,45,0.27,Burton-Judson Courts (NE Corner),,4,35
-East,weekday,4,0,0,1,0,0,0,0,0,1,0,0,0,0,45,0.0,,Operator garage,0,0
-East,weekday,5,1,1,0,1,0,0,0,0,0,0,0,0,1,45,0.02,Operator garage,,0,0
-East,weekday,16,1,1,1,0,0,0,1,0,1,0,0,0,1,45,0.02,Ellis/57th,Reynolds Club,1,10
-East,weekday,18,3,3,8,1,0,1,1,0,1,1,4,2,2,45,0.07,Ellis Ave & 57th St,Reynolds Club,2,22
-East,weekday,19,3,3,9,3,0,0,0,0,0,1,7,1,3,45,0.07,Reynolds Club,Reynolds Club,1,13
-East,weekday,20,9,8,8,3,2,2,1,2,0,4,2,1,7,45,0.18,Reynolds Club,Reynolds Club,6,49
-East,weekday,21,11,10,6,0,3,2,5,2,0,3,1,1,10,45,0.22,Reynolds Club,Reynolds Club,9,69
-East,weekday,22,6,6,1,0,2,0,4,0,0,1,0,0,6,45,0.13,Ellis Ave & 57th St,Reynolds Club,4,42
+Downtown Campus Connector,weekday,6,3,2,162,0,0,2,0,2,154,0,1,6,2,50,0.04,Logan Center,Gleacher Center,2,0
+Downtown Campus Connector,weekday,7,12,7,75,4,3,0,0,10,60,0,2,8,7,50,0.14,S Michigan Ave/Roosevelt,Rockefeller Chapel,4,15
+Downtown Campus Connector,weekday,8,24,19,21,11,7,0,1,11,11,2,0,2,15,50,0.38,"Unnamed (41.8098, -87.5917)",Roosevelt Station,13,94
+Downtown Campus Connector,weekday,9,23,15,30,9,2,0,4,16,4,10,1,7,12,50,0.3,Goldblatt Pavilion,UCHICAGO Medicine - River East,6,29
+Downtown Campus Connector,weekday,10,171,155,135,88,24,0,43,31,6,23,77,14,48,50,3.1,Midway Plaisance & Cottage Grove,Rockefeller Chapel,94,573
+Downtown Campus Connector,weekday,11,144,139,149,105,16,1,17,13,2,89,47,3,46,50,2.78,Midway Plaisance & Cottage Grove,Rockefeller Chapel,101,364
+Downtown Campus Connector,weekday,12,135,123,120,31,48,2,42,31,0,95,1,5,45,50,2.46,Midway Plaisance & Cottage Grove,Midway Plaisance & Cottage Grove,108,315
+Downtown Campus Connector,weekday,13,109,93,111,64,14,7,8,39,40,34,0,14,45,50,1.86,Midway Plaisance & Cottage Grove,59th & Ellis,79,154
+Downtown Campus Connector,weekday,14,35,19,71,10,4,4,1,43,23,17,0,4,14,50,0.38,Gleacher Center,Gleacher Center,14,76
+Downtown Campus Connector,weekday,15,39,30,50,6,2,22,0,17,9,23,0,10,18,50,0.6,Rockefeller Chapel,Operator garage,14,48
+Downtown Campus Connector,weekday,16,35,23,29,10,3,9,1,25,5,5,2,4,19,50,0.46,Rockefeller Chapel,Operator garage,16,105
+Downtown Campus Connector,weekday,17,28,21,22,11,2,6,2,17,1,7,0,4,15,50,0.42,Gleacher Center,Rockefeller Chapel,15,101
+Downtown Campus Connector,weekday,18,77,67,26,10,19,3,35,25,0,7,3,1,43,50,1.34,Gleacher Center,Gleacher Center,63,467
+Downtown Campus Connector,weekday,19,50,43,27,17,17,1,8,19,0,11,1,3,27,50,0.86,Gleacher Center,Gleacher Center,35,241
+Downtown Campus Connector,weekday,20,39,34,29,14,14,0,6,12,1,19,0,2,26,50,0.68,Gleacher Center,Gleacher Center,21,170
+Downtown Campus Connector,weekday,21,38,28,28,0,14,0,14,24,0,13,0,1,21,50,0.56,Rockefeller Chapel,Rockefeller Chapel,18,119
+Downtown Campus Connector,weekday,22,127,118,4,0,30,0,88,12,0,1,0,0,48,50,2.36,Gleacher Center,270 m from UCHICAGO Medicine - River East,78,471
+Drexel,weekday,4,0,0,12,0,0,0,0,0,11,0,0,1,0,50,0.0,,Logan Center for Arts,0,0
+Drexel,weekday,5,3,0,28,0,0,0,0,6,22,0,2,1,0,50,0.0,,Drexel Garage,0,0
+Drexel,weekday,6,6,3,9,0,0,3,0,6,4,0,1,1,3,50,0.06,"Unnamed (41.8806, -87.6172)",Logan Center for Arts,2,10
+Drexel,weekday,7,2,1,3,0,0,1,0,2,2,0,0,0,1,50,0.02,Goldblatt Pavilion,Goldblatt Pavilion,1,5
+Drexel,weekday,8,1,0,0,0,0,0,0,1,0,0,0,0,0,50,0.0,,,0,0
+Drexel,weekday,9,29,27,2,2,3,21,1,3,0,0,1,0,27,50,0.54,S Drexel Ave & 57th St,Goldblatt Pavilion,13,99
+Drexel,weekday,10,16,13,0,3,1,9,0,3,0,0,0,0,12,50,0.26,Burton-Judson Courts (NE Corner),,4,35
+East,weekday,4,0,0,1,0,0,0,0,0,1,0,0,0,0,50,0.0,,Operator garage,0,0
+East,weekday,5,1,1,0,1,0,0,0,0,0,0,0,0,1,50,0.02,Operator garage,,0,0
+East,weekday,16,1,1,1,0,0,0,1,0,1,0,0,0,1,50,0.02,Ellis/57th,Reynolds Club,1,10
+East,weekday,18,3,3,8,1,0,1,1,0,1,1,4,2,2,50,0.06,Ellis Ave & 57th St,Reynolds Club,2,22
+East,weekday,19,3,3,9,3,0,0,0,0,0,1,7,1,3,50,0.06,Reynolds Club,Reynolds Club,1,13
+East,weekday,20,9,8,8,3,2,2,1,2,0,4,2,1,7,50,0.16,Reynolds Club,Reynolds Club,6,49
+East,weekday,21,11,10,6,0,3,2,5,2,0,3,1,1,10,50,0.2,Reynolds Club,Reynolds Club,9,69
+East,weekday,22,6,6,1,0,2,0,4,0,0,1,0,0,6,50,0.12,Ellis Ave & 57th St,Reynolds Club,4,42
 East,weekend,15,0,0,1,0,0,0,0,0,1,0,0,0,0,16,0.0,,Reynolds Club,0,0
 East,weekend,16,3,1,10,0,0,1,0,3,8,0,0,1,1,16,0.06,Reynolds Club,Reynolds Club,1,12
 East,weekend,17,1,0,2,0,0,0,0,3,0,0,0,0,0,16,0.0,,,0,0
@@ -92,39 +92,39 @@ East,weekend,20,8,3,6,0,0,2,1,8,0,2,1,0,3,16,0.19,Reynolds Club,Reynolds Club,3,
 East,weekend,21,9,9,3,1,4,2,2,2,0,1,0,0,7,16,0.56,Ellis Garage & Ratner Athletic (West),Reynolds Club,8,81
 East,weekend,22,4,3,2,0,2,0,1,2,0,1,0,0,3,16,0.19,Ellis Garage & Ratner Athletic (West),Smart Museum of Arts,2,24
 East,weekend,23,1,1,0,0,1,0,0,0,0,0,0,0,1,16,0.06,Operator garage,,0,0
-Friend Center/Metra,weekday,5,1,1,1,0,0,1,0,0,1,0,0,0,1,45,0.02,Bernard Mitchell Hospital,Ronald McDonald House & Friend Center,1,8
-Friend Center/Metra,weekday,6,1,1,1,0,0,1,0,0,0,0,1,0,1,45,0.02,Logan Center for Arts,Logan Center for Arts,1,12
-Friend Center/Metra,weekday,7,1,1,1,0,0,0,1,0,0,0,1,0,1,45,0.02,Goldblatt Pavilion,Goldblatt Pavilion,1,12
-Friend Center/Metra,weekday,9,1,1,1,0,1,0,0,0,0,1,0,0,1,45,0.02,Wyler Pavilion,Goldblatt Pavilion,1,10
-Friend Center/Metra,weekday,10,4,4,6,0,3,1,0,1,3,1,1,0,3,45,0.09,Operator garage,Goldblatt Pavilion,3,19
-Friend Center/Metra,weekday,11,4,4,2,0,2,1,1,0,2,0,0,0,4,45,0.09,Goldblatt Pavilion,Bernard Mitchell Hospital,4,40
-Friend Center/Metra,weekday,12,1,1,2,1,0,0,0,0,1,1,0,0,1,45,0.02,Goldblatt Pavilion,Goldblatt Pavilion,1,12
-Friend Center/Metra,weekday,13,3,3,2,1,0,1,1,0,0,1,0,1,3,45,0.07,Goldblatt Pavilion,Goldblatt Pavilion,3,23
-Friend Center/Metra,weekday,17,4,4,7,0,0,4,0,0,0,0,7,0,4,45,0.09,Goldblatt Pavilion,Goldblatt Pavilion,4,35
-Friend Center/Metra,weekday,18,4,4,2,0,0,4,0,0,0,0,1,1,4,45,0.09,Goldblatt Pavilion,Wyler Pavilion,4,22
-Friend Center/Metra,weekday,19,1,1,3,0,0,1,0,0,0,0,3,0,1,45,0.02,S Drexel Ave & 57th St,Bernard Mitchell Hospital,1,9
-Friend Center/Metra,weekday,20,2,1,1,1,0,0,0,1,0,0,1,0,1,45,0.02,S Drexel Ave & 57th St,Bernard Mitchell Hospital,1,6
-Friend Center/Metra,weekday,21,1,1,0,0,1,0,0,0,0,0,0,0,1,45,0.02,Operator garage,,1,10
-Friend Center/Metra,weekday,22,1,1,0,0,1,0,0,0,0,0,0,0,1,45,0.02,Hyde Park Shopping Center (S),,1,2
-Midway Metra,weekday,6,3,1,38,0,0,1,0,4,34,0,0,2,1,45,0.02,Operator garage,Stony Island Parking Lot,0,0
-Midway Metra,weekday,7,5,3,12,0,1,2,0,4,10,0,0,0,3,45,0.07,Logan Center,Bernard Mitchell Hospital,3,33
-Midway Metra,weekday,8,8,1,5,0,0,1,0,9,1,0,2,0,1,45,0.02,59th & Ellis,Logan Center for Arts,1,14
-Midway Metra,weekday,9,36,30,8,5,0,22,3,13,0,0,1,0,29,45,0.67,Midway Plaisance & Cottage Grove,near 59th St Metra,26,305
-Midway Metra,weekday,10,12,12,1,0,0,12,0,0,0,1,0,0,12,45,0.27,Midway Plaisance & Cottage Grove,Midway Plaisance & Cottage Grove,5,44
-Midway Metra,weekday,15,0,0,25,0,0,0,0,0,12,8,1,4,0,45,0.0,,Goldblatt Pavilion,0,0
-Midway Metra,weekday,16,1,1,14,0,0,0,1,0,6,1,4,3,1,45,0.02,59th & Ellis,Goldblatt Pavilion,1,12
-Midway Metra,weekday,17,2,2,2,1,1,0,0,0,0,0,2,0,2,45,0.04,300 m from Stony Island Parking Lot,57th St. & Metra (SB),2,25
-Midway Metra,weekday,18,35,24,6,2,1,15,6,14,2,0,0,1,24,45,0.53,Rockefeller Chapel,Press Building,16,132
-Midway Metra,weekday,19,13,13,4,1,6,4,2,3,0,0,0,1,13,45,0.29,Midway Plaisance & Cottage Grove,60th & Cottage Grove,10,76
-Midway Metra,weekday,20,0,0,1,0,0,0,0,0,0,1,0,0,0,45,0.0,,Operator garage,0,0
-Midway Metra,weekday,21,1,1,0,0,0,1,0,0,0,0,0,0,1,45,0.02,Rockefeller Chapel,,0,0
-North,weekday,16,1,1,1,0,0,0,1,0,1,0,0,0,1,45,0.02,Ellis Ave & 57th St,Reynolds Club,1,3
-North,weekday,18,2,1,5,1,0,0,0,1,1,0,2,2,1,45,0.02,Reynolds Club,Reynolds Club,1,4
-North,weekday,19,8,7,9,4,1,2,0,2,0,3,5,0,7,45,0.16,Reynolds Club,Reynolds Club,7,24
-North,weekday,20,5,4,5,0,0,3,1,2,0,0,2,2,4,45,0.09,55th Street & University,Reynolds Club,3,18
-North,weekday,21,4,4,2,0,0,3,1,0,1,0,1,0,4,45,0.09,Rockefeller Chapel,"Unnamed (41.8077, -87.5976)",3,18
-North,weekday,22,2,2,2,0,0,1,1,0,0,1,1,0,2,45,0.04,Ellis Garage & Ratner Athletic (West),Ellis Ave & 57th St,2,8
-North,weekday,23,2,2,0,0,1,0,1,0,0,0,0,0,2,45,0.04,Ellis Ave & 57th St,,2,8
+Friend Center/Metra,weekday,5,1,1,1,0,0,1,0,0,1,0,0,0,1,50,0.02,Bernard Mitchell Hospital,Ronald McDonald House & Friend Center,1,8
+Friend Center/Metra,weekday,6,1,1,1,0,0,1,0,0,0,0,1,0,1,50,0.02,Logan Center for Arts,Logan Center for Arts,1,12
+Friend Center/Metra,weekday,7,1,1,1,0,0,0,1,0,0,0,1,0,1,50,0.02,Goldblatt Pavilion,Goldblatt Pavilion,1,12
+Friend Center/Metra,weekday,9,1,1,1,0,1,0,0,0,0,1,0,0,1,50,0.02,Wyler Pavilion,Goldblatt Pavilion,1,10
+Friend Center/Metra,weekday,10,4,4,6,0,3,1,0,1,3,1,1,0,3,50,0.08,Operator garage,Goldblatt Pavilion,3,19
+Friend Center/Metra,weekday,11,4,4,2,0,2,1,1,0,2,0,0,0,4,50,0.08,Goldblatt Pavilion,Bernard Mitchell Hospital,4,40
+Friend Center/Metra,weekday,12,2,2,3,2,0,0,0,0,1,2,0,0,2,50,0.04,Goldblatt Pavilion,Goldblatt Pavilion,2,24
+Friend Center/Metra,weekday,13,3,3,2,1,0,1,1,0,0,1,0,1,3,50,0.06,Goldblatt Pavilion,Goldblatt Pavilion,3,23
+Friend Center/Metra,weekday,17,5,4,9,0,0,4,0,1,0,0,9,0,4,50,0.08,Goldblatt Pavilion,Goldblatt Pavilion,4,35
+Friend Center/Metra,weekday,18,4,4,2,0,0,4,0,0,0,0,1,1,4,50,0.08,Goldblatt Pavilion,Wyler Pavilion,4,22
+Friend Center/Metra,weekday,19,2,2,3,0,0,2,0,0,0,0,3,0,2,50,0.04,S Drexel Ave & 57th St,Bernard Mitchell Hospital,2,17
+Friend Center/Metra,weekday,20,2,1,1,1,0,0,0,1,0,0,1,0,1,50,0.02,S Drexel Ave & 57th St,Bernard Mitchell Hospital,1,6
+Friend Center/Metra,weekday,21,1,1,0,0,1,0,0,0,0,0,0,0,1,50,0.02,Operator garage,,1,10
+Friend Center/Metra,weekday,22,1,1,0,0,1,0,0,0,0,0,0,0,1,50,0.02,Hyde Park Shopping Center (S),,1,2
+Midway Metra,weekday,6,3,1,43,0,0,1,0,4,38,0,0,3,1,50,0.02,Operator garage,Stony Island Parking Lot,0,0
+Midway Metra,weekday,7,5,3,12,0,1,2,0,4,10,0,0,0,3,50,0.06,Logan Center,Bernard Mitchell Hospital,3,33
+Midway Metra,weekday,8,8,1,5,0,0,1,0,9,1,0,2,0,1,50,0.02,59th & Ellis,Logan Center for Arts,1,14
+Midway Metra,weekday,9,40,33,9,6,0,24,3,15,0,0,1,0,32,50,0.66,Midway Plaisance & Cottage Grove,near 59th St Metra,29,343
+Midway Metra,weekday,10,14,14,1,0,0,14,0,0,0,1,0,0,14,50,0.28,Midway Plaisance & Cottage Grove,Midway Plaisance & Cottage Grove,6,54
+Midway Metra,weekday,15,0,0,30,0,0,0,0,0,16,9,1,4,0,50,0.0,,Goldblatt Pavilion,0,0
+Midway Metra,weekday,16,1,1,14,0,0,0,1,0,6,1,4,3,1,50,0.02,59th & Ellis,Goldblatt Pavilion,1,12
+Midway Metra,weekday,17,2,2,2,1,1,0,0,0,0,0,2,0,2,50,0.04,300 m from Stony Island Parking Lot,57th St. & Metra (SB),2,25
+Midway Metra,weekday,18,41,27,7,2,1,18,6,18,2,0,0,1,27,50,0.54,Rockefeller Chapel,Press Building,18,147
+Midway Metra,weekday,19,13,13,4,1,6,4,2,3,0,0,0,1,13,50,0.26,Midway Plaisance & Cottage Grove,60th & Cottage Grove,10,76
+Midway Metra,weekday,20,0,0,1,0,0,0,0,0,0,1,0,0,0,50,0.0,,Operator garage,0,0
+Midway Metra,weekday,21,1,1,0,0,0,1,0,0,0,0,0,0,1,50,0.02,Rockefeller Chapel,,0,0
+North,weekday,16,1,1,1,0,0,0,1,0,1,0,0,0,1,50,0.02,Ellis Ave & 57th St,Reynolds Club,1,3
+North,weekday,18,2,1,5,1,0,0,0,1,1,0,2,2,1,50,0.02,Reynolds Club,Reynolds Club,1,4
+North,weekday,19,8,7,9,4,1,2,0,2,0,3,5,0,7,50,0.14,Reynolds Club,Reynolds Club,7,24
+North,weekday,20,5,4,5,0,0,3,1,2,0,0,2,2,4,50,0.08,55th Street & University,Reynolds Club,3,18
+North,weekday,21,4,4,2,0,0,3,1,0,1,0,1,0,4,50,0.08,Rockefeller Chapel,"Unnamed (41.8077, -87.5976)",3,18
+North,weekday,22,2,2,2,0,0,1,1,0,0,1,1,0,2,50,0.04,Ellis Garage & Ratner Athletic (West),Ellis Ave & 57th St,2,8
+North,weekday,23,2,2,0,0,1,0,1,0,0,0,0,0,2,50,0.04,Ellis Ave & 57th St,,2,8
 North,weekend,16,0,0,7,0,0,0,0,0,6,0,0,1,0,16,0.0,,Reynolds Club,0,0
 North,weekend,17,2,1,2,1,0,0,0,2,1,0,0,0,1,16,0.06,Booth School,Reynolds Club,1,4
 North,weekend,18,2,1,1,0,0,0,1,2,0,0,0,0,1,16,0.06,Reynolds Club,,1,1
@@ -132,35 +132,35 @@ North,weekend,19,1,1,0,0,0,1,0,0,0,0,0,0,1,16,0.06,55th Street & University,,0,0
 North,weekend,20,2,1,2,1,0,0,0,2,1,0,0,0,1,16,0.06,Booth School,310 m from Kimbark Plaza (NE Corner),1,2
 North,weekend,21,5,5,1,0,3,1,1,0,0,0,1,0,5,16,0.31,420 m from Ellis & 53rd St.,"Unnamed (41.8076, -87.6039)",4,24
 North,weekend,22,2,2,1,0,0,1,1,0,0,1,0,0,2,16,0.12,Reynolds Club,Ronald McDonald House & Friend Center,2,8
-Red Line/Arts Block,weekday,6,0,0,35,0,0,0,0,0,29,0,0,6,0,45,0.0,,Garfield Red Line Station (WB),0,0
-Red Line/Arts Block,weekday,7,2,2,9,1,0,0,1,0,8,0,1,0,2,45,0.04,Logan Center for Arts,near Washington Park Arts Incubator,2,18
-Red Line/Arts Block,weekday,8,0,0,1,0,0,0,0,0,0,1,0,0,0,45,0.0,,Logan Center,0,0
-Red Line/Arts Block,weekday,9,0,0,1,0,0,0,0,0,0,0,1,0,0,45,0.0,,Logan Center,0,0
-Red Line/Arts Block,weekday,10,48,43,46,32,4,5,2,11,0,0,21,19,34,45,0.96,Logan Center,Logan Center,41,342
-Red Line/Arts Block,weekday,11,74,70,36,8,14,28,20,19,0,18,1,2,37,45,1.56,Garfield Green Line Station,Garfield Green Line Station,60,406
-Red Line/Arts Block,weekday,12,5,5,3,0,0,5,0,0,0,3,0,0,5,45,0.11,Ellis Garage & Ratner Athletic (West),Midway Plaisance & Cottage Grove,5,42
-Red Line/Arts Block,weekday,13,14,14,29,12,1,0,1,0,1,27,0,1,13,45,0.31,160 m from Garfield & Wabash (WB),Operator garage,11,43
-Red Line/Arts Block,weekday,14,23,23,11,15,1,7,0,9,0,2,0,0,20,45,0.51,170 m from Garfield & Wabash (WB),520 m from Ronald McDonald House & Friend Center,22,146
-Red Line/Arts Block,weekday,15,5,3,36,0,0,3,0,4,20,10,0,4,2,45,0.07,Burton-Judson Courts (NE Corner),Operator garage,1,10
-Red Line/Arts Block,weekday,16,12,6,22,2,0,4,0,12,11,2,0,3,4,45,0.13,Levi Hall (E),Garfield Red Line Station (WB),6,46
-Red Line/Arts Block,weekday,17,15,4,11,1,0,3,0,19,0,1,0,2,3,45,0.09,Logan Center,Logan Center,4,41
-Red Line/Arts Block,weekday,18,7,6,6,4,0,1,1,5,0,0,1,1,6,45,0.13,Logan Center for Arts,60th & Cottage Grove,2,19
-Red Line/Arts Block,weekday,19,11,9,34,3,1,5,0,4,1,5,25,1,9,45,0.2,59th & Ellis,60th & Cottage Grove,5,47
-Red Line/Arts Block,weekday,20,49,40,11,1,12,13,14,13,0,7,0,0,30,45,0.89,Garfield Green Line Station,59th & Ellis,33,214
-Red Line/Arts Block,weekday,21,30,30,4,0,11,2,17,4,0,0,0,0,21,45,0.67,Garfield & Wabash (WB),,26,173
-Regents Express,weekday,18,1,1,1,0,1,0,0,0,0,0,1,0,1,45,0.02,59th & Ellis,59th & Ellis,1,7
-South,weekday,15,0,0,1,0,0,0,0,0,1,0,0,0,0,45,0.0,,60th St. & Woodlawn Ave (SE Corner),0,0
-South,weekday,16,0,0,1,0,0,0,0,0,0,0,0,1,0,45,0.0,,Burton-Judson Courts (NE Corner),0,0
-South,weekday,17,1,1,1,1,0,0,0,0,1,0,0,0,1,45,0.02,Reynolds Club,Burton-Judson Courts (NE Corner),1,15
-South,weekday,18,3,3,2,0,1,2,0,0,0,0,1,1,3,45,0.07,Reynolds Club,Burton-Judson Courts (NE Corner),2,32
-South,weekday,20,1,1,0,0,1,0,0,0,0,0,0,0,1,45,0.02,Burton-Judson Courts (NE Corner),,1,10
-South,weekday,21,12,8,32,0,7,0,1,7,2,1,17,9,8,45,0.18,Burton-Judson Courts (NE Corner),Burton-Judson Courts (NE Corner),8,109
-South,weekday,22,23,21,4,0,3,0,18,3,0,1,0,2,21,45,0.47,59th & Ellis,Reynolds Club,21,265
-South,weekday,23,3,3,2,0,1,1,1,1,0,0,1,0,3,45,0.07,Ellis/57th,Rockefeller Chapel,3,32
-South,weekday,0,0,0,1,0,0,0,0,1,0,0,0,0,0,45,0.0,,,0,0
+Red Line/Arts Block,weekday,6,0,0,40,0,0,0,0,0,34,0,0,6,0,50,0.0,,Garfield Red Line Station (WB),0,0
+Red Line/Arts Block,weekday,7,3,3,10,2,0,0,1,0,9,0,1,0,3,50,0.06,Logan Center for Arts,near Washington Park Arts Incubator,3,28
+Red Line/Arts Block,weekday,8,1,0,1,0,0,0,0,1,0,1,0,0,0,50,0.0,,Logan Center,0,0
+Red Line/Arts Block,weekday,9,0,0,2,0,0,0,0,1,0,0,1,0,0,50,0.0,,Logan Center,0,0
+Red Line/Arts Block,weekday,10,53,48,51,36,4,5,3,11,1,0,24,20,38,50,0.96,Logan Center,Logan Center,46,384
+Red Line/Arts Block,weekday,11,84,80,42,9,15,31,25,20,1,22,1,2,42,50,1.6,Garfield Green Line Station,Garfield Green Line Station,66,453
+Red Line/Arts Block,weekday,12,5,5,3,0,0,5,0,0,0,3,0,0,5,50,0.1,Ellis Garage & Ratner Athletic (West),Midway Plaisance & Cottage Grove,5,42
+Red Line/Arts Block,weekday,13,17,17,31,15,1,0,1,0,2,28,0,1,16,50,0.34,160 m from Garfield & Wabash (WB),Operator garage,13,54
+Red Line/Arts Block,weekday,14,23,23,12,15,1,7,0,9,0,2,0,1,20,50,0.46,170 m from Garfield & Wabash (WB),520 m from Ronald McDonald House & Friend Center,22,146
+Red Line/Arts Block,weekday,15,6,4,42,0,0,4,0,4,22,14,0,4,3,50,0.08,Burton-Judson Courts (NE Corner),Operator garage,2,19
+Red Line/Arts Block,weekday,16,12,6,22,2,0,4,0,12,11,2,0,3,4,50,0.12,Levi Hall (E),Garfield Red Line Station (WB),6,46
+Red Line/Arts Block,weekday,17,16,5,11,1,0,4,0,19,0,1,0,2,4,50,0.1,Logan Center,Logan Center,5,51
+Red Line/Arts Block,weekday,18,7,6,6,4,0,1,1,5,0,0,1,1,6,50,0.12,Logan Center for Arts,60th & Cottage Grove,2,19
+Red Line/Arts Block,weekday,19,14,11,39,3,1,7,0,5,1,5,30,1,11,50,0.22,59th & Ellis,60th & Cottage Grove,7,67
+Red Line/Arts Block,weekday,20,55,46,12,1,13,16,16,14,0,7,0,0,35,50,0.92,Garfield Green Line Station,59th & Ellis,37,238
+Red Line/Arts Block,weekday,21,32,32,4,0,11,2,19,4,0,0,0,0,23,50,0.64,Garfield & Wabash (WB),,27,177
+Regents Express,weekday,18,1,1,1,0,1,0,0,0,0,0,1,0,1,50,0.02,59th & Ellis,59th & Ellis,1,7
+South,weekday,15,0,0,1,0,0,0,0,0,1,0,0,0,0,50,0.0,,60th St. & Woodlawn Ave (SE Corner),0,0
+South,weekday,16,1,1,2,0,0,1,0,0,1,0,0,1,1,50,0.02,Reynolds Club,Burton-Judson Courts (NE Corner),1,16
+South,weekday,17,1,1,1,1,0,0,0,0,1,0,0,0,1,50,0.02,Reynolds Club,Burton-Judson Courts (NE Corner),1,15
+South,weekday,18,4,4,3,0,2,2,0,0,0,0,1,2,4,50,0.08,Burton-Judson Courts (NE Corner),Burton-Judson Courts (NE Corner),3,39
+South,weekday,20,1,1,0,0,1,0,0,0,0,0,0,0,1,50,0.02,Burton-Judson Courts (NE Corner),,1,10
+South,weekday,21,12,8,33,0,7,0,1,7,2,1,18,9,8,50,0.16,Burton-Judson Courts (NE Corner),Burton-Judson Courts (NE Corner),8,109
+South,weekday,22,24,22,4,0,3,0,19,3,0,1,0,2,22,50,0.44,59th & Ellis,Reynolds Club,22,280
+South,weekday,23,3,3,2,0,1,1,1,1,0,0,1,0,3,50,0.06,Ellis/57th,Rockefeller Chapel,3,32
+South,weekday,0,0,0,1,0,0,0,0,1,0,0,0,0,0,50,0.0,,,0,0
 South,weekend,20,0,0,1,0,0,0,0,0,0,0,1,0,0,16,0.0,,Burton-Judson Courts (NE Corner),0,0
 South,weekend,21,2,2,1,0,0,0,2,0,0,0,1,0,2,16,0.12,Reynolds Club,South Campus Resident Hall,2,31
-South Loop Shuttle,weekday,19,1,1,1,0,0,0,1,0,0,0,1,0,1,45,0.02,Reynolds Club,Reynolds Club,1,2
-South Loop Shuttle,weekday,21,1,1,1,0,1,0,0,0,0,0,0,1,1,45,0.02,Reynolds Club,Reynolds Club,1,4
+South Loop Shuttle,weekday,19,1,1,1,0,0,0,1,0,0,0,1,0,1,50,0.02,Reynolds Club,Reynolds Club,1,2
+South Loop Shuttle,weekday,21,1,1,1,0,1,0,0,0,0,0,0,1,1,50,0.02,Reynolds Club,Reynolds Club,1,4
 South Loop Shuttle,weekend,6,1,1,1,0,1,0,0,0,1,0,0,0,1,16,0.06,Operator garage,Operator garage,0,0
 South Loop Shuttle,weekend,21,1,1,1,0,1,0,0,0,1,0,0,0,1,16,0.06,Reynolds Club,300 m from E 56th St & S Hyde Park Blvd (SW Corner),1,3
