@@ -274,3 +274,8 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1797979372,2026-12-22T22:42:52Z,2026-12-22 16:42:52,1,16,1002,5700,Friend Center/Metra,499506,4314,8645,Hyde Park Shopping Center (S),55th Street Bikeway,41.7951,-87.58775,9,,,,,,,,,gps
 1797979885,2026-12-22T22:51:25Z,2026-12-22 16:51:25,1,16,1011,5700,Friend Center/Metra,,4314,8658,59th St & Metra,East 59th Street,41.78792,-87.5888,11,,,,,,,,,gps
 1797980087,2026-12-22T22:54:47Z,2026-12-22 16:54:47,1,16,1014,5700,Friend Center/Metra,499506,4314,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,0,,,,,,22,,,proximity
+1797982216,2026-12-22T23:30:16Z,2026-12-22 17:30:16,1,17,1050,5700,Friend Center/Metra,,4314,8613,Wyler Pavilion,South Maryland Avenue,41.7888,-87.60487,1,,,,,,,,,gps
+1797982235,2026-12-22T23:30:35Z,2026-12-22 17:30:35,1,17,1050,5700,Friend Center/Metra,499506,4314,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,2,,,,,,44,,,pass
+1797982297,2026-12-22T23:31:37Z,2026-12-22 17:31:37,1,17,1051,5700,Friend Center/Metra,,4314,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,3,,,,,,,,,gps
+1797982324,2026-12-22T23:32:04Z,2026-12-22 17:32:04,1,17,1052,5700,Friend Center/Metra,499515,4314,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,,,,,,,,,gps
+1797982333,2026-12-22T23:32:13Z,2026-12-22 17:32:13,1,17,1052,5700,Friend Center/Metra,499515,4314,138838,S Drexel Ave & 57th St,South Drexel Avenue,41.79114,-87.60365,5,,,,,,0,,,transition
