@@ -1,0 +1,4 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798029172,2026-12-23T12:32:52Z,2026-12-23 06:32:52,2,6,392,5704,Downtown Campus Connector,874028,4327,8654,59th & Ellis,East 59th Street,41.78778,-87.60105,1,,,,,,0,1798028972,227,transition
+1798029203,2026-12-23T12:33:23Z,2026-12-23 06:33:23,2,6,393,5704,Downtown Campus Connector,874028,4327,8612,Goldblatt Pavilion,5801 South Ellis Avenue,41.78774,-87.60361,2,8654,206.7,1798029172,31,6.67,0,1798029075,204,transition
+1798029490,2026-12-23T12:38:10Z,2026-12-23 06:38:10,2,6,398,5704,Downtown Campus Connector,874028,4327,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,3,8612,1686.8,1798029203,287,5.88,0,1798029492,165,transition
