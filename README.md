@@ -41,11 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-23 14:54 UTC · 236,903 arrivals · 77 service days · newest arrival 2026-12-23 08:40:06 (Chicago time)_
+_Last sync: 2026-12-23 15:20 UTC · 237,053 arrivals · 77 service days · newest arrival 2026-12-23 09:12:05 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
-| 2026-12-23 | 800 | 7 | [data/arrivals/2026-12-23/](data/arrivals/2026-12-23) |
+| 2026-12-23 | 950 | 7 | [data/arrivals/2026-12-23/](data/arrivals/2026-12-23) |
 | 2026-12-22 | 4,393 | 12 | [data/arrivals/2026-12-22/](data/arrivals/2026-12-22) |
 | 2026-12-21 | 4,353 | 12 | [data/arrivals/2026-12-21/](data/arrivals/2026-12-21) |
 | 2026-12-20 | 708 | 4 | [data/arrivals/2026-12-20/](data/arrivals/2026-12-20) |
@@ -64,11 +64,11 @@ Routes on 2026-12-23:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| Apostolic | 212 | [apostolic.csv](data/arrivals/2026-12-23/apostolic.csv) |
-| Midway Metra | 168 | [midway-metra.csv](data/arrivals/2026-12-23/midway-metra.csv) |
-| Red Line/Arts Block | 114 | [red-line-arts-block.csv](data/arrivals/2026-12-23/red-line-arts-block.csv) |
-| Downtown Campus Connector | 93 | [downtown-campus-connector.csv](data/arrivals/2026-12-23/downtown-campus-connector.csv) |
-| Friend Center/Metra | 79 | [friend-center-metra.csv](data/arrivals/2026-12-23/friend-center-metra.csv) |
-| Drexel | 77 | [drexel.csv](data/arrivals/2026-12-23/drexel.csv) |
-| 53rd Street Express | 57 | [53rd-street-express.csv](data/arrivals/2026-12-23/53rd-street-express.csv) |
+| Apostolic | 243 | [apostolic.csv](data/arrivals/2026-12-23/apostolic.csv) |
+| Midway Metra | 207 | [midway-metra.csv](data/arrivals/2026-12-23/midway-metra.csv) |
+| Red Line/Arts Block | 143 | [red-line-arts-block.csv](data/arrivals/2026-12-23/red-line-arts-block.csv) |
+| Downtown Campus Connector | 111 | [downtown-campus-connector.csv](data/arrivals/2026-12-23/downtown-campus-connector.csv) |
+| Friend Center/Metra | 92 | [friend-center-metra.csv](data/arrivals/2026-12-23/friend-center-metra.csv) |
+| Drexel | 84 | [drexel.csv](data/arrivals/2026-12-23/drexel.csv) |
+| 53rd Street Express | 70 | [53rd-street-express.csv](data/arrivals/2026-12-23/53rd-street-express.csv) |
 <!-- SYNC:END -->
