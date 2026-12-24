@@ -303,9 +303,9 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798140224,2026-12-24T19:23:44Z,2026-12-24 13:23:44,3,13,803,5699,Red Line/Arts Block,,4331,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
 1798140307,2026-12-24T19:25:07Z,2026-12-24 13:25:07,3,13,805,5699,Red Line/Arts Block,,4331,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
 1798140399,2026-12-24T19:26:39Z,2026-12-24 13:26:39,3,13,806,5699,Red Line/Arts Block,,4331,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,,,,,,,,,gps
-1798140471,2026-12-24T19:27:51Z,2026-12-24 13:27:51,3,13,807,5699,Red Line/Arts Block,,4331,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,,,,gps
-1798140618,2026-12-24T19:30:18Z,2026-12-24 13:30:18,3,13,810,5699,Red Line/Arts Block,,4331,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
-1798140689,2026-12-24T19:31:29Z,2026-12-24 13:31:29,3,13,811,5699,Red Line/Arts Block,,4331,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,,,,,,,,,gps
+1798140471,2026-12-24T19:27:51Z,2026-12-24 13:27:51,3,13,807,5699,Red Line/Arts Block,690464,4331,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,0,1798140567,182,pass
+1798140624,2026-12-24T19:30:24Z,2026-12-24 13:30:24,3,13,810,5699,Red Line/Arts Block,690464,4331,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,67603,1590.1,1798140471,153,10.39,0,,,pass
+1798140690,2026-12-24T19:31:30Z,2026-12-24 13:31:30,3,13,811,5699,Red Line/Arts Block,690464,4331,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,138836,286.7,1798140624,66,4.34,0,1798140619,154,pass
 1798140827,2026-12-24T19:33:47Z,2026-12-24 13:33:47,3,13,813,5699,Red Line/Arts Block,,4331,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
 1798140897,2026-12-24T19:34:57Z,2026-12-24 13:34:57,3,13,814,5699,Red Line/Arts Block,,4331,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
 1798140947,2026-12-24T19:35:47Z,2026-12-24 13:35:47,3,13,815,5699,Red Line/Arts Block,,4331,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
@@ -313,3 +313,20 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798141299,2026-12-24T19:41:39Z,2026-12-24 13:41:39,3,13,821,5699,Red Line/Arts Block,,4331,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
 1798141397,2026-12-24T19:43:17Z,2026-12-24 13:43:17,3,13,823,5699,Red Line/Arts Block,,4331,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
 1798141568,2026-12-24T19:46:08Z,2026-12-24 13:46:08,3,13,826,5699,Red Line/Arts Block,,4331,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
+1798141937,2026-12-24T19:52:17Z,2026-12-24 13:52:17,3,13,832,5699,Red Line/Arts Block,672392,4315,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,,,,gps
+1798142108,2026-12-24T19:55:08Z,2026-12-24 13:55:08,3,13,835,5699,Red Line/Arts Block,672392,4315,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
+1798142185,2026-12-24T19:56:25Z,2026-12-24 13:56:25,3,13,836,5699,Red Line/Arts Block,672392,4315,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,,,,,,,,,gps
+1798142278,2026-12-24T19:57:58Z,2026-12-24 13:57:58,3,13,837,5699,Red Line/Arts Block,672392,4315,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
+1798142305,2026-12-24T19:58:25Z,2026-12-24 13:58:25,3,13,838,5699,Red Line/Arts Block,672392,4315,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
+1798142358,2026-12-24T19:59:18Z,2026-12-24 13:59:18,3,13,839,5699,Red Line/Arts Block,672392,4315,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
+1798142579,2026-12-24T20:02:59Z,2026-12-24 14:02:59,3,14,842,5699,Red Line/Arts Block,672392,4315,67601,Garfield Green Line Station,East Garfield Boulevard,41.79494,-87.61833,4,,,,,,,,,gps
+1798142643,2026-12-24T20:04:03Z,2026-12-24 14:04:03,3,14,844,5699,Red Line/Arts Block,672392,4315,161393,Garfield & Wabash (WB),48 East Garfield Boulevard,41.79478,-87.62367,5,,,,,,,,,gps
+1798142746,2026-12-24T20:05:46Z,2026-12-24 14:05:46,3,14,845,5699,Red Line/Arts Block,672392,4315,67602,Garfield Red Line Station (WB),West Garfield Boulevard,41.79467,-87.63111,6,,,,,,,,,gps
+1798142834,2026-12-24T20:07:14Z,2026-12-24 14:07:14,3,14,847,5699,Red Line/Arts Block,,4315,69624,Garfield Red Line Station (EB),West Garfield Boulevard,41.79416,-87.63123,7,,,,,,,,,gps
+1798142943,2026-12-24T20:09:03Z,2026-12-24 14:09:03,3,14,849,5699,Red Line/Arts Block,,4315,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,,,,,,,,,gps
+1798143016,2026-12-24T20:10:16Z,2026-12-24 14:10:16,3,14,850,5699,Red Line/Arts Block,,4315,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,,,,,,,,,gps
+1798143203,2026-12-24T20:13:23Z,2026-12-24 14:13:23,3,14,853,5699,Red Line/Arts Block,,4315,138836,Midway Plaisance & Cottage Grove,East Midway Plaisance,41.78635,-87.60624,10,,,,,,,,,gps
+1798143282,2026-12-24T20:14:42Z,2026-12-24 14:14:42,3,14,854,5699,Red Line/Arts Block,,4315,67598,Logan Center for Arts,East 60th Street,41.78586,-87.6038,11,,,,,,,,,gps
+1798143383,2026-12-24T20:16:23Z,2026-12-24 14:16:23,3,14,856,5699,Red Line/Arts Block,,4315,67599,Institute for Study of Ancient Cultures,South Ellis Avenue,41.78956,-87.60124,1,,,,,,,,,gps
+1798143404,2026-12-24T20:16:44Z,2026-12-24 14:16:44,3,14,856,5699,Red Line/Arts Block,,4315,8650,Ellis/57th,East 57th Street,41.79129,-87.60125,2,,,,,,,,,gps
+1798143470,2026-12-24T20:17:50Z,2026-12-24 14:17:50,3,14,857,5699,Red Line/Arts Block,,4315,67600,Smart Museum of Arts,South Ellis Avenue,41.79412,-87.60125,3,,,,,,,,,gps
