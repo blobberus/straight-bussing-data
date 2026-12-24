@@ -1,7 +1,7 @@
 {
- "synced": "2026-12-24 06:24",
+ "synced": "2026-12-24 06:50",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 240407,
+ "rows": 240408,
  "newest": "2026-12-24 00:00:48",
  "cutoff_hour": 4,
  "days": [
@@ -4393,7 +4393,7 @@
   },
   {
    "day": "2026-12-23",
-   "rows": 4304,
+   "rows": 4305,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-23/53rd-street-express.csv",
@@ -4407,7 +4407,7 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-23/apostolic-drexel.csv",
-     "rows": 724,
+     "rows": 725,
      "route_id": "6126"
     },
     "Central": {
