@@ -1,0 +1,2 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798244925,2026-12-26T00:28:45Z,2026-12-25 18:28:45,4,18,1108,1076,South,501633,4314,8631,60th St. & Ellis (SE Corner),East 60th Street,41.78583,-87.60109,0,,,,,,,,,proximity
