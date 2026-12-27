@@ -38,3 +38,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798340727,2026-12-27T03:05:27Z,2026-12-26 21:05:27,5,21,1265,1075,North,,4313,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,5,,,,,,,,,gps
 1798340799,2026-12-27T03:06:39Z,2026-12-26 21:06:39,5,21,1266,1075,North,501601,4313,8637,Alumni House (NW Corner),South Woodlawn Avenue,41.79331,-87.59658,6,,,,,,0,1798340782,149,pass
 1798340956,2026-12-27T03:09:16Z,2026-12-26 21:09:16,5,21,1269,1075,North,501603,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,94,,,proximity
+1798344113,2026-12-27T04:01:53Z,2026-12-26 22:01:53,5,22,1321,1075,North,501603,4313,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,,,,,,8,,,proximity
