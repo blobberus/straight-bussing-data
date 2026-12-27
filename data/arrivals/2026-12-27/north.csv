@@ -1,0 +1,4 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798409852,2026-12-27T22:17:32Z,2026-12-27 16:17:32,6,16,977,1075,North,501582,4328,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,5,,,,,,0,1798409915,206,transition
+1798409897,2026-12-27T22:18:17Z,2026-12-27 16:18:17,6,16,978,1075,North,501582,4328,8637,Alumni House (NW Corner),South Woodlawn Avenue,41.79331,-87.59658,6,140009,334.6,1798409852,45,7.43,0,1798409932,188,transition
+1798410054,2026-12-27T22:20:54Z,2026-12-27 16:20:54,6,16,980,1075,North,501582,4328,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,7,8637,1138.1,1798409897,157,7.25,0,1798409893,231,transition
