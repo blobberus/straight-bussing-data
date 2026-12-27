@@ -1,0 +1,8 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798327324,2026-12-26T23:22:04Z,2026-12-26 17:22:04,5,17,1042,1075,North,501587,4313,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,5,,,,,,,,,gps
+1798327367,2026-12-26T23:22:47Z,2026-12-26 17:22:47,5,17,1042,1075,North,501587,4313,8637,Alumni House (NW Corner),South Woodlawn Avenue,41.79331,-87.59658,6,,,,,,0,,,transition
+1798327551,2026-12-26T23:25:51Z,2026-12-26 17:25:51,5,17,1045,1075,North,501587,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,7,8637,1138.1,1798327367,184,6.19,0,1798327412,208,transition
+1798327781,2026-12-26T23:29:41Z,2026-12-26 17:29:41,5,17,1049,1075,North,501589,4313,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,8579,133.6,1798327551,230,0.58,8,,,transition
+1798327836,2026-12-26T23:30:36Z,2026-12-26 17:30:36,5,17,1050,1075,North,501589,4313,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8633,336.0,1798327781,55,7.15,0,,,transition
+1798327866,2026-12-26T23:31:06Z,2026-12-26 17:31:06,5,17,1051,1075,North,501589,4313,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,8634,132.5,1798327836,30,4.42,0,,,transition
+1798328031,2026-12-26T23:33:51Z,2026-12-26 17:33:51,5,17,1053,1075,North,501589,4313,140008,S. Drexel Ave & E 53rd St,5327 South Drexel Avenue,41.79853,-87.60374,4,8635,685.0,1798327866,165,4.15,0,1798328058,635,transition
