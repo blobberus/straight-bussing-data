@@ -1,0 +1,3 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798461452,2026-12-28T12:37:32Z,2026-12-28 06:37:32,0,6,397,5699,Red Line/Arts Block,672389,12644,161392,Garfield & Wabash (EB),East Garfield Boulevard,41.79424,-87.62365,8,,,,,,0,1798461304,157,transition
+1798461519,2026-12-28T12:38:39Z,2026-12-28 06:38:39,0,6,398,5699,Red Line/Arts Block,672389,12644,67603,Washington Park Arts Incubator,East Garfield Boulevard,41.79439,-87.6182,9,161392,464.2,1798461452,67,6.93,0,1798461357,159,transition
