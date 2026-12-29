@@ -41,10 +41,11 @@ no rider data. Official service information: 773.702.8181.
 
 ## Latest
 <!-- SYNC:BEGIN -->
-_Last sync: 2026-12-29 06:49 UTC · 250,445 arrivals · 82 service days · newest arrival 2026-12-29 00:01:14 (Chicago time)_
+_Last sync: 2026-12-29 11:38 UTC · 250,476 arrivals · 83 service days · newest arrival 2026-12-29 05:26:29 (Chicago time)_
 
 | Service day | Arrivals | Routes | Files |
 |---|---:|---:|---|
+| 2026-12-29 | 31 | 3 | [data/arrivals/2026-12-29/](data/arrivals/2026-12-29) |
 | 2026-12-28 | 3,866 | 12 | [data/arrivals/2026-12-28/](data/arrivals/2026-12-28) |
 | 2026-12-27 | 735 | 4 | [data/arrivals/2026-12-27/](data/arrivals/2026-12-27) |
 | 2026-12-26 | 604 | 4 | [data/arrivals/2026-12-26/](data/arrivals/2026-12-26) |
@@ -58,22 +59,12 @@ _Last sync: 2026-12-29 06:49 UTC · 250,445 arrivals · 82 service days · newes
 | 2026-12-18 | 4,318 | 12 | [data/arrivals/2026-12-18/](data/arrivals/2026-12-18) |
 | 2026-12-17 | 4,363 | 12 | [data/arrivals/2026-12-17/](data/arrivals/2026-12-17) |
 | 2026-12-16 | 3,853 | 12 | [data/arrivals/2026-12-16/](data/arrivals/2026-12-16) |
-| 2026-12-15 | 4,258 | 12 | [data/arrivals/2026-12-15/](data/arrivals/2026-12-15) |
 
-Routes on 2026-12-28:
+Routes on 2026-12-29:
 
 | Route | Arrivals | File |
 |---|---:|---|
-| Apostolic/Drexel | 764 | [apostolic-drexel.csv](data/arrivals/2026-12-28/apostolic-drexel.csv) |
-| Red Line/Arts Block | 567 | [red-line-arts-block.csv](data/arrivals/2026-12-28/red-line-arts-block.csv) |
-| Downtown Campus Connector | 526 | [downtown-campus-connector.csv](data/arrivals/2026-12-28/downtown-campus-connector.csv) |
-| Midway Metra | 424 | [midway-metra.csv](data/arrivals/2026-12-28/midway-metra.csv) |
-| Friend Center/Metra | 353 | [friend-center-metra.csv](data/arrivals/2026-12-28/friend-center-metra.csv) |
-| 53rd Street Express | 352 | [53rd-street-express.csv](data/arrivals/2026-12-28/53rd-street-express.csv) |
-| Apostolic | 236 | [apostolic.csv](data/arrivals/2026-12-28/apostolic.csv) |
-| East | 206 | [east.csv](data/arrivals/2026-12-28/east.csv) |
-| Central | 133 | [central.csv](data/arrivals/2026-12-28/central.csv) |
-| South | 122 | [south.csv](data/arrivals/2026-12-28/south.csv) |
-| Drexel | 111 | [drexel.csv](data/arrivals/2026-12-28/drexel.csv) |
-| North | 72 | [north.csv](data/arrivals/2026-12-28/north.csv) |
+| Apostolic | 16 | [apostolic.csv](data/arrivals/2026-12-29/apostolic.csv) |
+| Friend Center/Metra | 11 | [friend-center-metra.csv](data/arrivals/2026-12-29/friend-center-metra.csv) |
+| Drexel | 4 | [drexel.csv](data/arrivals/2026-12-29/drexel.csv) |
 <!-- SYNC:END -->
