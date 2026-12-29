@@ -129,3 +129,6 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798522500,2026-12-29T05:35:00Z,2026-12-28 23:35:00,0,23,1415,1078,Central,,4322,9593,International House,South Dorchester Avenue,41.78786,-87.59148,3,,,,,,,,,gps
 1798522588,2026-12-29T05:36:28Z,2026-12-28 23:36:28,0,23,1416,1078,Central,,4322,8584,Keller Center WB,East 60th Street,41.78611,-87.59405,4,,,,,,,,,gps
 1798522667,2026-12-29T05:37:47Z,2026-12-28 23:37:47,0,23,1417,1078,Central,,4322,8644,Burton-Judson Courts (NE Corner),East 60th Street,41.78599,-87.60102,5,,,,,,,,,gps
+1798522886,2026-12-29T05:41:26Z,2026-12-28 23:41:26,0,23,1421,1078,Central,,4322,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,9,,,,,,,,,gps
+1798523093,2026-12-29T05:44:53Z,2026-12-28 23:44:53,0,23,1424,1078,Central,,4322,141862,Blackstone & 53rd,1439 East 53rd Street,41.79938,-87.5903,11,,,,,,,,,gps
+1798523408,2026-12-29T05:50:08Z,2026-12-28 23:50:08,0,23,1430,1078,Central,,4322,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,,,,gps
