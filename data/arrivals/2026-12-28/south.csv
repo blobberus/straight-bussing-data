@@ -1,0 +1,3 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798506484,2026-12-29T01:08:04Z,2026-12-28 19:08:04,0,19,1148,1076,South,501635,4326,161849,Woodlawn Ave & 61st St,East 61st Street,41.78429,-87.59638,1,,,,,,25,,,proximity
+1798506562,2026-12-29T01:09:22Z,2026-12-28 19:09:22,0,19,1149,1076,South,501635,4326,8659,63rd & Woodlawn,East 63rd Street,41.78066,-87.59638,2,161849,404.1,1798506484,78,7.62,37,,,proximity
