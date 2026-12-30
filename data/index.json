@@ -1,8 +1,8 @@
 {
- "synced": "2026-12-30 20:39",
+ "synced": "2026-12-30 21:31",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 256515,
- "newest": "2026-12-30 14:36:58",
+ "rows": 256604,
+ "newest": "2026-12-30 15:17:12",
  "cutoff_hour": 4,
  "days": [
   {
@@ -4735,11 +4735,11 @@
   },
   {
    "day": "2026-12-30",
-   "rows": 2088,
+   "rows": 2177,
    "routes": {
     "53rd Street Express": {
      "file": "data/arrivals/2026-12-30/53rd-street-express.csv",
-     "rows": 247,
+     "rows": 269,
      "route_id": "4346"
     },
     "Apostolic": {
@@ -4749,12 +4749,12 @@
     },
     "Apostolic/Drexel": {
      "file": "data/arrivals/2026-12-30/apostolic-drexel.csv",
-     "rows": 210,
+     "rows": 234,
      "route_id": "6126"
     },
     "Downtown Campus Connector": {
      "file": "data/arrivals/2026-12-30/downtown-campus-connector.csv",
-     "rows": 381,
+     "rows": 408,
      "route_id": "5704"
     },
     "Drexel": {
@@ -4764,7 +4764,7 @@
     },
     "Friend Center/Metra": {
      "file": "data/arrivals/2026-12-30/friend-center-metra.csv",
-     "rows": 231,
+     "rows": 247,
      "route_id": "5700"
     },
     "Midway Metra": {
