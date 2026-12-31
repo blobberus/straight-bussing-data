@@ -1,0 +1,6 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798754566,2026-12-31T22:02:46Z,2026-12-31 16:02:46,3,16,962,1078,Central,501716,4314,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,1,,,,,,22,,,proximity
+1798754696,2026-12-31T22:04:56Z,2026-12-31 16:04:56,3,16,964,1078,Central,501716,4314,8658,59th St & Metra,East 59th Street,41.78792,-87.5888,2,141882,574.2,1798754566,130,5.32,0,1798754663,202,transition
+1798754735,2026-12-31T22:05:35Z,2026-12-31 16:05:35,3,16,965,1078,Central,501716,4314,9593,International House,South Dorchester Avenue,41.78786,-87.59148,3,8658,222.5,1798754696,39,5.71,0,1798754665,241,transition
+1798754796,2026-12-31T22:06:36Z,2026-12-31 16:06:36,3,16,966,1078,Central,501716,4314,8584,Keller Center WB,East 60th Street,41.78611,-87.59405,4,9593,403.2,1798754735,61,6.61,0,1798754743,233,transition
+1798754868,2026-12-31T22:07:48Z,2026-12-31 16:07:48,3,16,967,1078,Central,501716,4314,8644,Burton-Judson Courts (NE Corner),East 60th Street,41.78599,-87.60102,5,8584,590.5,1798754796,72,8.2,0,1798754859,180,transition
