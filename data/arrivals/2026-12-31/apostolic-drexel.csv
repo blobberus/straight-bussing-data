@@ -1,0 +1,9 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798732905,2026-12-31T16:01:45Z,2026-12-31 10:01:45,3,10,601,6126,Apostolic/Drexel,501457,12642,8613,Wyler Pavilion,South Maryland Avenue,41.7888,-87.60487,1,8612,197.8,1798732399,506,4.21,0,,,transition
+1798732913,2026-12-31T16:01:53Z,2026-12-31 10:01:53,3,10,601,6126,Apostolic/Drexel,501457,12642,8615,Bernard Mitchell Hospital,South Maryland Avenue,41.78943,-87.60487,2,8613,95.8,1798732905,8,11.98,0,,,transition
+1798732935,2026-12-31T16:02:15Z,2026-12-31 10:02:15,3,10,602,6126,Apostolic/Drexel,501457,12642,8616,58th Street & Drexel,850 East 58th Street,41.78951,-87.60392,3,8615,96.5,1798732913,22,4.39,0,,,transition
+1798732959,2026-12-31T16:02:39Z,2026-12-31 10:02:39,3,10,602,6126,Apostolic/Drexel,501457,12642,8617,Comer Children's Hospital,South Drexel Avenue,41.79051,-87.60365,4,8616,127.0,1798732935,24,5.29,0,,,transition
+1798732988,2026-12-31T16:03:08Z,2026-12-31 10:03:08,3,10,603,6126,Apostolic/Drexel,501457,12642,8609,57th Street & Drexel (NB),South Drexel Avenue,41.79131,-87.60367,5,8617,89.1,1798732959,29,3.07,8,,,proximity
+1798733059,2026-12-31T16:04:19Z,2026-12-31 10:04:19,3,10,604,6126,Apostolic/Drexel,501457,12642,8630,Levi Hall (W),970 East 58th Street,41.78966,-87.6013,6,8609,374.2,1798732988,71,5.94,0,1798733859,164,transition
+1798733203,2026-12-31T16:06:43Z,2026-12-31 10:06:43,3,10,606,6126,Apostolic/Drexel,501457,12642,8611,Drexel Garage,850 East 61st Street,41.78443,-87.60444,7,8630,874.3,1798733059,144,6.07,26,1798733208,182,transition
+1798733365,2026-12-31T16:09:25Z,2026-12-31 10:09:25,3,10,609,6126,Apostolic/Drexel,501457,12642,225834,61st & Kimbark,61st & Kimbark,41.78412,-87.59492,8,8611,829.1,1798733203,162,6.1,0,1798733336,161,transition
