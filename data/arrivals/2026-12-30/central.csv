@@ -139,3 +139,6 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798695096,2026-12-31T05:31:36Z,2026-12-30 23:31:36,2,23,1411,1078,Central,501746,4322,141882,57th St. & Metra (SB),South Stony Island Avenue,41.79121,-87.5868,1,,,,,,,,,gps
 1798695313,2026-12-31T05:35:13Z,2026-12-30 23:35:13,2,23,1415,1078,Central,501746,4322,8584,Keller Center WB,East 60th Street,41.78611,-87.59405,4,,,,,,,,,gps
 1798695376,2026-12-31T05:36:16Z,2026-12-30 23:36:16,2,23,1416,1078,Central,501746,4322,8644,Burton-Judson Courts (NE Corner),East 60th Street,41.78599,-87.60102,5,,,,,,,,,gps
+1798695477,2026-12-31T05:37:57Z,2026-12-30 23:37:57,2,23,1417,1078,Central,501746,4322,8597,Levi Hall (E),South Ellis Avenue,41.7895,-87.6012,6,,,,,,,,,gps
+1798695651,2026-12-31T05:40:51Z,2026-12-30 23:40:51,2,23,1420,1078,Central,501746,4322,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,9,,,,,,,,,gps
+1798696125,2026-12-31T05:48:45Z,2026-12-30 23:48:45,2,23,1428,1078,Central,,4322,8652,Booth School,South Woodlawn Avenue,41.78955,-87.59636,13,,,,,,,,,gps
