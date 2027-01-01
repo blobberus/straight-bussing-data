@@ -1,6 +1,6 @@
 epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
 1798840392,2027-01-01T21:53:12Z,2027-01-01 15:53:12,4,15,953,1077,East,501707,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,325,,,proximity
-1798840824,2027-01-01T22:00:24Z,2027-01-01 16:00:24,4,16,960,1077,East,,4313,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,,,,,,,,,gps
+1798840824,2027-01-01T22:00:24Z,2027-01-01 16:00:24,4,16,960,1077,East,501707,4313,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,,,,,,,,,gps
 1798840884,2027-01-01T22:01:24Z,2027-01-01 16:01:24,4,16,961,1077,East,501707,4313,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8579,464.5,1798840392,492,2.78,0,,,pass
 1798840909,2027-01-01T22:01:49Z,2027-01-01 16:01:49,4,16,961,1077,East,501673,4313,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,,,,,,0,,,pass
 1798841922,2027-01-01T22:18:42Z,2027-01-01 16:18:42,4,16,978,1077,East,501673,4313,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,4,8635,334.4,1798840909,1013,0.33,0,,,transition
@@ -8,3 +8,8 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798842630,2027-01-01T22:30:30Z,2027-01-01 16:30:30,4,16,990,1077,East,501677,4313,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,8579,128.5,1798842160,470,3.67,0,,,transition
 1798842680,2027-01-01T22:31:20Z,2027-01-01 16:31:20,4,16,991,1077,East,501677,4313,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8633,336.0,1798842630,50,6.72,0,,,transition
 1798842699,2027-01-01T22:31:39Z,2027-01-01 16:31:39,4,16,991,1077,East,501677,4313,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,8634,132.5,1798842680,19,6.97,0,,,transition
+1798843655,2027-01-01T22:47:35Z,2027-01-01 16:47:35,4,16,1007,1077,East,501677,4313,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,4,8635,334.4,1798842699,956,0.35,0,1798843732,207,transition
+1798843868,2027-01-01T22:51:08Z,2027-01-01 16:51:08,4,16,1011,1077,East,501681,4313,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,0,,,,,,495,,,proximity
+1798844394,2027-01-01T22:59:54Z,2027-01-01 16:59:54,4,16,1019,1077,East,501681,4313,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,8579,128.5,1798843868,526,4.15,0,,,transition
+1798844470,2027-01-01T23:01:10Z,2027-01-01 17:01:10,4,17,1021,1077,East,501681,4313,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8633,336.0,1798844394,76,4.42,0,,,transition
+1798844491,2027-01-01T23:01:31Z,2027-01-01 17:01:31,4,17,1021,1077,East,501681,4313,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,8634,132.5,1798844470,21,6.31,0,,,transition
