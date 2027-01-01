@@ -584,4 +584,4 @@ epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehic
 1798776356,2027-01-01T04:05:56Z,2026-12-31 22:05:56,3,22,1325,5704,Downtown Campus Connector,874028,4327,8591,Rockefeller Chapel,South Woodlawn Avenue,41.78787,-87.59649,14,132968,11726.3,1798775282,1074,12.23,,1798775423,940,transition
 1798776599,2027-01-01T04:09:59Z,2026-12-31 22:09:59,3,22,1329,5704,Downtown Campus Connector,874028,4327,8654,59th & Ellis,East 59th Street,41.78778,-87.60105,1,,,,,,0,1798776386,209,transition
 1798781330,2027-01-01T05:28:50Z,2026-12-31 23:28:50,3,23,1408,5704,Downtown Campus Connector,874028,4315,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,3,,,,,,,,,gps
-1798781465,2027-01-01T05:31:05Z,2026-12-31 23:31:05,3,23,1411,5704,Downtown Campus Connector,,4315,151794,S Lake Park & E 53rd St,South Lake Park Avenue,41.79954,-87.58718,4,,,,,,,,,gps
+1798781465,2027-01-01T05:31:05Z,2026-12-31 23:31:05,3,23,1411,5704,Downtown Campus Connector,874028,4315,151794,S Lake Park & E 53rd St,South Lake Park Avenue,41.79954,-87.58718,4,,,,,,,,,gps
