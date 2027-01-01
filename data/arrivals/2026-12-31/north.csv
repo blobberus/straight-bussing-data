@@ -1,0 +1,8 @@
+epoch,ts_utc,local_time,dow,hour,minute_of_day,route_id,route_name,trip_id,vehicle_id,stop_id,stop_name,stop_address,stop_lat,stop_lon,stop_index,prev_stop_id,dist_prev_m,prev_arrival_epoch,segment_s,speed_mps,dwell_s,passio_pred_epoch,passio_pred_lead_s,source
+1798761940,2027-01-01T00:05:40Z,2026-12-31 18:05:40,3,18,1085,1075,North,501591,4326,8633,Regenstein Library (N),East 57th Street,41.79147,-87.59961,1,,,,,,0,,,transition
+1798761995,2027-01-01T00:06:35Z,2026-12-31 18:06:35,3,18,1086,1075,North,501591,4326,8634,Max Palevsky Residential Commons (NE Corner),5625 South Ellis Avenue,41.79313,-87.60129,2,8633,336.0,1798761940,55,6.11,0,,,transition
+1798762023,2027-01-01T00:07:03Z,2026-12-31 18:07:03,3,18,1087,1075,North,501591,4326,8635,Ellis Garage & Ratner Athletic Center (East),South Ellis Avenue,41.79432,-87.6013,3,8634,132.5,1798761995,28,4.73,40,,,transition
+1798762529,2027-01-01T00:15:29Z,2026-12-31 18:15:29,3,18,1095,1075,North,501591,4326,140008,S. Drexel Ave & E 53rd St,5327 South Drexel Avenue,41.79853,-87.60374,4,8635,685.0,1798762023,506,1.47,0,1798762448,185,transition
+1798763755,2027-01-01T00:35:55Z,2026-12-31 18:35:55,3,18,1115,1075,North,501591,4326,140009,55th Street & University,55th Street Bikeway,41.79501,-87.598,5,140008,708.5,1798762529,1226,0.58,0,1798763724,147,transition
+1798763807,2027-01-01T00:36:47Z,2026-12-31 18:36:47,3,18,1116,1075,North,501591,4326,8637,Alumni House (NW Corner),South Woodlawn Avenue,41.79331,-87.59658,6,140009,334.6,1798763755,52,6.43,0,1798763743,199,transition
+1798764023,2027-01-01T00:40:23Z,2026-12-31 18:40:23,3,18,1120,1075,North,501591,4326,8579,Reynolds Club,South University Avenue,41.79134,-87.59802,7,8637,1138.1,1798763807,216,5.27,,1798763855,228,transition
