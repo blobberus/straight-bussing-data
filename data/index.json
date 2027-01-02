@@ -1,8 +1,8 @@
 {
- "synced": "2027-01-02 04:06",
+ "synced": "2027-01-02 04:32",
  "source": "https://github.com/blobberus/straight-bussing",
- "rows": 263197,
- "newest": "2027-01-01 21:42:08",
+ "rows": 263258,
+ "newest": "2027-01-01 22:19:15",
  "cutoff_hour": 4,
  "days": [
   {
@@ -4867,26 +4867,26 @@
   },
   {
    "day": "2027-01-01",
-   "rows": 481,
+   "rows": 542,
    "routes": {
     "Central": {
      "file": "data/arrivals/2027-01-01/central.csv",
-     "rows": 146,
+     "rows": 166,
      "route_id": "1078"
     },
     "East": {
      "file": "data/arrivals/2027-01-01/east.csv",
-     "rows": 139,
+     "rows": 156,
      "route_id": "1077"
     },
     "North": {
      "file": "data/arrivals/2027-01-01/north.csv",
-     "rows": 65,
+     "rows": 75,
      "route_id": "1075"
     },
     "South": {
      "file": "data/arrivals/2027-01-01/south.csv",
-     "rows": 131,
+     "rows": 145,
      "route_id": "1076"
     }
    }
